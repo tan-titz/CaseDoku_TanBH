@@ -1,0 +1,477 @@
+{
+ "CaseId": "nextdoor_medium_24",
+ "StoryId": "nextdoor",
+ "Difficulty": "Medium",
+ "CaseNumber": 24,
+ "GridSize": 6,
+ "Teaser": {
+  "en": "The cake had three layers. The mystery in the music room has more.",
+  "vi": "Chiếc bánh có ba tầng. Bí ẩn ở phòng nhạc còn nhiều tầng hơn."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "H",
+   "Name": {
+    "en": "Hall",
+    "vi": "Sảnh"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "1",
+   "Name": {
+    "en": "Home Gym",
+    "vi": "Phòng tập"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "3",
+   "Name": {
+    "en": "Attic",
+    "vi": "Gác mái"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "L",
+   "Name": {
+    "en": "Library",
+    "vi": "Thư viện"
+   }
+  },
+  {
+   "RoomId": 5,
+   "Floor": "2",
+   "Name": {
+    "en": "Music Room",
+    "vi": "Phòng nhạc"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 2,
+   "ObjectId": "pouf"
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": "fan"
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 5,
+   "RoomId": 3,
+   "ObjectId": "dresser"
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 2,
+   "ObjectId": "treadmill"
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 5,
+   "RoomId": 3,
+   "ObjectId": "dresser"
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 5,
+   "ObjectId": "drums"
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 5,
+   "RoomId": 1,
+   "ObjectId": "table"
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 5,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 5,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": "lamp"
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 5,
+   "ObjectId": "pouf"
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 5,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": "bookshelf"
+  },
+  {
+   "Row": 5,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 2,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 3,
+   "RoomId": 5,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 5,
+   "Col": 4,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 5,
+   "RoomId": 1,
+   "ObjectId": "clock"
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "victim",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "lou",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "max",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "ivy",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "fizz",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "gus",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "victim",
+   "Row": 4,
+   "Col": 2
+  },
+  {
+   "CharacterId": "lou",
+   "Row": 5,
+   "Col": 3
+  },
+  {
+   "CharacterId": "max",
+   "Row": 0,
+   "Col": 1
+  },
+  {
+   "CharacterId": "ivy",
+   "Row": 2,
+   "Col": 0
+  },
+  {
+   "CharacterId": "fizz",
+   "Row": 1,
+   "Col": 4
+  },
+  {
+   "CharacterId": "gus",
+   "Row": 3,
+   "Col": 5
+  }
+ ],
+ "MurdererId": "lou",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "OnFloor",
+     "Subject": "lou",
+     "Target": "rug",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "max",
+     "Target": "pouf",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "OnSeat",
+     "Subject": "ivy",
+     "Target": "armchair",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "NotInRoom",
+     "Subject": "fizz",
+     "Target": "1",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c6",
+   "Parts": [
+    {
+     "Type": "SameLineObject",
+     "Subject": "gus",
+     "Target": "armchair",
+     "Axis": "Row",
+     "Count": 0,
+     "Say": 2
+    }
+   ]
+  },
+  {
+   "ClueId": "c7",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "1",
+     "Axis": "",
+     "Count": 1,
+     "Say": 1
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "gus",
+     "Target": "5",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "max",
+     "Target": "0",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "ivy",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "fizz",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  }
+ ]
+}

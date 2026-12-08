@@ -1,0 +1,347 @@
+{
+ "CaseId": "daily_easy_053",
+ "StoryId": "daily",
+ "Difficulty": "Easy",
+ "CaseNumber": 53,
+ "GridSize": 5,
+ "Teaser": {
+  "en": "The boat was tied up at the jetty. Its passenger was going nowhere.",
+  "vi": "Chiếc thuyền buộc ở cầu tàu. Hành khách của nó chẳng đi đâu nữa."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "O",
+   "Name": {
+    "en": "Office",
+    "vi": "Văn phòng"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "J",
+   "Name": {
+    "en": "Jetty",
+    "vi": "Cầu tàu"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "H",
+   "Name": {
+    "en": "Hall",
+    "vi": "Sảnh"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "B",
+   "Name": {
+    "en": "Bedroom",
+    "vi": "Phòng ngủ"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "computer"
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "boat"
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": "bench"
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "boat"
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "chair"
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "computer"
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": "rock"
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "boat"
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": "clock"
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": "wardrobe"
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": "bed"
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": "doormat"
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": "lamp"
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": ""
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "victim",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "mona",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "dot",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "hank",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "nana",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "victim",
+   "Row": 0,
+   "Col": 2
+  },
+  {
+   "CharacterId": "mona",
+   "Row": 3,
+   "Col": 0
+  },
+  {
+   "CharacterId": "dot",
+   "Row": 1,
+   "Col": 1
+  },
+  {
+   "CharacterId": "hank",
+   "Row": 4,
+   "Col": 3
+  },
+  {
+   "CharacterId": "nana",
+   "Row": 2,
+   "Col": 4
+  }
+ ],
+ "MurdererId": "nana",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "Alone",
+     "Subject": "mona",
+     "Target": "",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "dot",
+     "Target": "computer",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "hank",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "OnSeat",
+     "Subject": "nana",
+     "Target": "boat",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "hank",
+     "Target": "3",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "mona",
+     "Target": "3",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "dot",
+     "Target": "1",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "CaseId": "daily_easy_035",
+ "StoryId": "daily",
+ "Difficulty": "Easy",
+ "CaseNumber": 35,
+ "GridSize": 5,
+ "Teaser": {
+  "en": "A lemon drizzle, a quarrel, and a body in the bedroom.",
+  "vi": "Một chiếc bánh chanh, một trận cãi vã, và một cái xác ở phòng ngủ."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "H",
+   "Name": {
+    "en": "Hall",
+    "vi": "Sảnh"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "B",
+   "Name": {
+    "en": "Bedroom",
+    "vi": "Phòng ngủ"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "C",
+   "Name": {
+    "en": "Cellar",
+    "vi": "Hầm rượu"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "D",
+   "Name": {
+    "en": "Dining Room",
+    "vi": "Phòng ăn"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "doormat"
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "clock"
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": "bed"
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "wardrobe"
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "lamp"
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": "barrel"
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": "table"
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": "stool"
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": ""
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "victim",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "lou",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "ivy",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "gus",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "rosa",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "victim",
+   "Row": 1,
+   "Col": 3
+  },
+  {
+   "CharacterId": "lou",
+   "Row": 0,
+   "Col": 0
+  },
+  {
+   "CharacterId": "ivy",
+   "Row": 3,
+   "Col": 2
+  },
+  {
+   "CharacterId": "gus",
+   "Row": 2,
+   "Col": 4
+  },
+  {
+   "CharacterId": "rosa",
+   "Row": 4,
+   "Col": 1
+  }
+ ],
+ "MurdererId": "gus",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "lou",
+     "Target": "clock",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "WithPerson",
+     "Subject": "ivy",
+     "Target": "rosa",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "OnFloor",
+     "Subject": "gus",
+     "Target": "rug",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "OnSeat",
+     "Subject": "rosa",
+     "Target": "stool",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "lou",
+     "Target": "0",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "ivy",
+     "Target": "3",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "rosa",
+     "Target": "3",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ]
+}

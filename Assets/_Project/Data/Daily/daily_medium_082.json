@@ -1,0 +1,466 @@
+{
+ "CaseId": "daily_medium_082",
+ "StoryId": "daily",
+ "Difficulty": "Medium",
+ "CaseNumber": 82,
+ "GridSize": 6,
+ "Teaser": {
+  "en": "A lemon drizzle, a quarrel, and a body in the lounge.",
+  "vi": "Một chiếc bánh chanh, một trận cãi vã, và một cái xác ở phòng nghỉ."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "C",
+   "Name": {
+    "en": "Cellar",
+    "vi": "Hầm rượu"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "U",
+   "Name": {
+    "en": "Lounge",
+    "vi": "Phòng nghỉ"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "L",
+   "Name": {
+    "en": "Library",
+    "vi": "Thư viện"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "P",
+   "Name": {
+    "en": "Parlor",
+    "vi": "Phòng khách"
+   }
+  },
+  {
+   "RoomId": 5,
+   "Floor": "H",
+   "Name": {
+    "en": "Hall",
+    "vi": "Sảnh"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": "piano"
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 5,
+   "ObjectId": "clock"
+  },
+  {
+   "Row": 0,
+   "Col": 5,
+   "RoomId": 5,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": "bookshelf"
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 5,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": "bookshelf"
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": "tv"
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 5,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 2,
+   "Col": 5,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": "tv"
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "crate"
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": "crate"
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": "piano"
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": "barrel"
+  },
+  {
+   "Row": 5,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": "plant"
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "victim",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "max",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "mona",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "dot",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "sid",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "ivy",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "victim",
+   "Row": 3,
+   "Col": 4
+  },
+  {
+   "CharacterId": "max",
+   "Row": 2,
+   "Col": 3
+  },
+  {
+   "CharacterId": "mona",
+   "Row": 5,
+   "Col": 0
+  },
+  {
+   "CharacterId": "dot",
+   "Row": 0,
+   "Col": 1
+  },
+  {
+   "CharacterId": "sid",
+   "Row": 4,
+   "Col": 5
+  },
+  {
+   "CharacterId": "ivy",
+   "Row": 1,
+   "Col": 2
+  }
+ ],
+ "MurdererId": "sid",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "WithPerson",
+     "Subject": "max",
+     "Target": "ivy",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "mona",
+     "Target": "1",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "OnFloor",
+     "Subject": "dot",
+     "Target": "rug",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "sid",
+     "Target": "tv",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c6",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "ivy",
+     "Target": "piano",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "5",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "mona",
+     "Target": "0",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "dot",
+     "Target": "0",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "ivy",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h5",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "max",
+     "Target": "3",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ]
+}

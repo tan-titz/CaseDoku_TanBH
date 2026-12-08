@@ -1,0 +1,667 @@
+{
+ "CaseId": "nextdoor_hard_05",
+ "StoryId": "nextdoor",
+ "Difficulty": "Hard",
+ "CaseNumber": 5,
+ "GridSize": 7,
+ "Teaser": {
+  "en": "For his final trick, Ozzy the magician disappeared in the bedroom. For good.",
+  "vi": "Màn ảo thuật cuối của Ozzy: biến mất trong phòng ngủ. Mãi mãi."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "P",
+   "Name": {
+    "en": "Parlor",
+    "vi": "Phòng khách"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "H",
+   "Name": {
+    "en": "Hall",
+    "vi": "Sảnh"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "B",
+   "Name": {
+    "en": "Bedroom",
+    "vi": "Phòng ngủ"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "G",
+   "Name": {
+    "en": "Gallery",
+    "vi": "Phòng tranh"
+   }
+  },
+  {
+   "RoomId": 5,
+   "Floor": "3",
+   "Name": {
+    "en": "Attic",
+    "vi": "Gác mái"
+   }
+  },
+  {
+   "RoomId": 6,
+   "Floor": "I",
+   "Name": {
+    "en": "Nursery",
+    "vi": "Phòng trẻ"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 2,
+   "ObjectId": "petbed"
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 5,
+   "ObjectId": "easel"
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 6,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 5,
+   "RoomId": 6,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 6,
+   "RoomId": 6,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 2,
+   "ObjectId": "clock"
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 6,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 5,
+   "RoomId": 6,
+   "ObjectId": "gifts"
+  },
+  {
+   "Row": 1,
+   "Col": 6,
+   "RoomId": 6,
+   "ObjectId": "rockinghorse"
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 5,
+   "ObjectId": "lamp"
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 6,
+   "ObjectId": "toychest"
+  },
+  {
+   "Row": 2,
+   "Col": 5,
+   "RoomId": 6,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 6,
+   "RoomId": 6,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": "chaise"
+  },
+  {
+   "Row": 3,
+   "Col": 5,
+   "RoomId": 4,
+   "ObjectId": "statue"
+  },
+  {
+   "Row": 3,
+   "Col": 6,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "balloons"
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": "chaise"
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": "bed"
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 5,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 6,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "balloons"
+  },
+  {
+   "Row": 5,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "petbed"
+  },
+  {
+   "Row": 5,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 5,
+   "RoomId": 4,
+   "ObjectId": "bench"
+  },
+  {
+   "Row": 5,
+   "Col": 6,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 6,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 6,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 6,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 6,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 6,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": "mirror"
+  },
+  {
+   "Row": 6,
+   "Col": 5,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 6,
+   "Col": 6,
+   "RoomId": 4,
+   "ObjectId": ""
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "ozzy",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "fizz",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "omar",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "rosa",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "ivy",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "mona",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "theo",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "ozzy",
+   "Row": 6,
+   "Col": 3
+  },
+  {
+   "CharacterId": "fizz",
+   "Row": 0,
+   "Col": 2
+  },
+  {
+   "CharacterId": "omar",
+   "Row": 3,
+   "Col": 4
+  },
+  {
+   "CharacterId": "rosa",
+   "Row": 2,
+   "Col": 5
+  },
+  {
+   "CharacterId": "ivy",
+   "Row": 4,
+   "Col": 0
+  },
+  {
+   "CharacterId": "mona",
+   "Row": 1,
+   "Col": 6
+  },
+  {
+   "CharacterId": "theo",
+   "Row": 5,
+   "Col": 1
+  }
+ ],
+ "MurdererId": "omar",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "NotBesideObject",
+     "Subject": "fizz",
+     "Target": "mirror",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    },
+    {
+     "Type": "NotBesideObject",
+     "Subject": "fizz",
+     "Target": "petbed",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    },
+    {
+     "Type": "BesideObject",
+     "Subject": "fizz",
+     "Target": "easel",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "RoomCorner",
+     "Subject": "omar",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "rosa",
+     "Target": "toychest",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    },
+    {
+     "Type": "WithObject",
+     "Subject": "rosa",
+     "Target": "rockinghorse",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "SameLineObject",
+     "Subject": "ivy",
+     "Target": "balloons",
+     "Axis": "Row",
+     "Count": 0,
+     "Say": 3
+    },
+    {
+     "Type": "Position",
+     "Subject": "ivy",
+     "Target": "OuterWall",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c6",
+   "Parts": [
+    {
+     "Type": "NotBesideObject",
+     "Subject": "mona",
+     "Target": "easel",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    },
+    {
+     "Type": "WithPerson",
+     "Subject": "mona",
+     "Target": "rosa",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c7",
+   "Parts": [
+    {
+     "Type": "OnFloor",
+     "Subject": "theo",
+     "Target": "petbed",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    },
+    {
+     "Type": "NotBesideObject",
+     "Subject": "theo",
+     "Target": "toychest",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    },
+    {
+     "Type": "NotRoomCorner",
+     "Subject": "theo",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "2",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "fizz",
+     "Target": "2",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "theo",
+     "Target": "5",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h5",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "rosa",
+     "Target": "5",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h6",
+   "Parts": [
+    {
+     "Type": "WithPerson",
+     "Subject": "ivy",
+     "Target": "theo",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h7",
+   "Parts": [
+    {
+     "Type": "ColOrder",
+     "Subject": "mona",
+     "Target": "rosa",
+     "Axis": "Right",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  }
+ ]
+}

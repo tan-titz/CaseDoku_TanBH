@@ -1,0 +1,359 @@
+{
+ "CaseId": "daily_easy_083",
+ "StoryId": "daily",
+ "Difficulty": "Easy",
+ "CaseNumber": 83,
+ "GridSize": 5,
+ "Teaser": {
+  "en": "One party, 5 neighbours, one very bad night.",
+  "vi": "Một bữa tiệc, 5 người hàng xóm, một đêm rất tệ."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "G",
+   "Name": {
+    "en": "Gallery",
+    "vi": "Phòng tranh"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "S",
+   "Name": {
+    "en": "Study",
+    "vi": "Thư phòng"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "Y",
+   "Name": {
+    "en": "Courtyard",
+    "vi": "Sân trong"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "U",
+   "Name": {
+    "en": "Lounge",
+    "vi": "Phòng nghỉ"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "statue"
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": "statue"
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "computer"
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": "statue"
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": "fountain"
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": "tv"
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "victim",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "max",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "mona",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "bram",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "dot",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "victim",
+   "Row": 2,
+   "Col": 1
+  },
+  {
+   "CharacterId": "max",
+   "Row": 4,
+   "Col": 2
+  },
+  {
+   "CharacterId": "mona",
+   "Row": 0,
+   "Col": 0
+  },
+  {
+   "CharacterId": "bram",
+   "Row": 3,
+   "Col": 3
+  },
+  {
+   "CharacterId": "dot",
+   "Row": 1,
+   "Col": 4
+  }
+ ],
+ "MurdererId": "mona",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "WithPerson",
+     "Subject": "max",
+     "Target": "bram",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "OnFloor",
+     "Subject": "mona",
+     "Target": "rug",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "bram",
+     "Target": "rug",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "Alone",
+     "Subject": "dot",
+     "Target": "",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "3",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "max",
+     "Target": "2",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "bram",
+     "Target": "3",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "dot",
+     "Target": "2",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ]
+}

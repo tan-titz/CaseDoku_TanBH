@@ -1,0 +1,359 @@
+{
+ "CaseId": "daily_easy_003",
+ "StoryId": "daily",
+ "Difficulty": "Easy",
+ "CaseNumber": 3,
+ "GridSize": 5,
+ "Teaser": {
+  "en": "The street party moved indoors. Trouble followed it to the library.",
+  "vi": "Tiệc đường phố dời vào trong nhà. Rắc rối theo vào tận thư viện."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "G",
+   "Name": {
+    "en": "Gallery",
+    "vi": "Phòng tranh"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "L",
+   "Name": {
+    "en": "Library",
+    "vi": "Thư viện"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "U",
+   "Name": {
+    "en": "Lounge",
+    "vi": "Phòng nghỉ"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "R",
+   "Name": {
+    "en": "Garage",
+    "vi": "Nhà xe"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": "sofa"
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": "tv"
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": "crate"
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": "statue"
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": "bookshelf"
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": "statue"
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": "bookshelf"
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "victim",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "rosa",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "nana",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "dot",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "otto",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "victim",
+   "Row": 4,
+   "Col": 4
+  },
+  {
+   "CharacterId": "rosa",
+   "Row": 3,
+   "Col": 3
+  },
+  {
+   "CharacterId": "nana",
+   "Row": 0,
+   "Col": 2
+  },
+  {
+   "CharacterId": "dot",
+   "Row": 1,
+   "Col": 1
+  },
+  {
+   "CharacterId": "otto",
+   "Row": 2,
+   "Col": 0
+  }
+ ],
+ "MurdererId": "rosa",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "OnSeat",
+     "Subject": "rosa",
+     "Target": "armchair",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "WithPerson",
+     "Subject": "nana",
+     "Target": "dot",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "dot",
+     "Target": "armchair",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "Alone",
+     "Subject": "otto",
+     "Target": "",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "nana",
+     "Target": "2",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "dot",
+     "Target": "1",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "otto",
+     "Target": "2",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ]
+}

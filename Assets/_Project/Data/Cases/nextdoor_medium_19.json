@@ -1,0 +1,490 @@
+{
+ "CaseId": "nextdoor_medium_19",
+ "StoryId": "nextdoor",
+ "Difficulty": "Medium",
+ "CaseNumber": 19,
+ "GridSize": 6,
+ "Teaser": {
+  "en": "The cake had three layers. The mystery in the cellar has more.",
+  "vi": "Chiếc bánh có ba tầng. Bí ẩn ở hầm rượu còn nhiều tầng hơn."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "S",
+   "Name": {
+    "en": "Study",
+    "vi": "Thư phòng"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "C",
+   "Name": {
+    "en": "Cellar",
+    "vi": "Hầm rượu"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "G",
+   "Name": {
+    "en": "Gallery",
+    "vi": "Phòng tranh"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "D",
+   "Name": {
+    "en": "Dining Room",
+    "vi": "Phòng ăn"
+   }
+  },
+  {
+   "RoomId": 5,
+   "Floor": "Q",
+   "Name": {
+    "en": "Laundry",
+    "vi": "Phòng giặt"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "computer"
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 1,
+   "ObjectId": "computer"
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 1,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 0,
+   "Col": 5,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "computer"
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": "computer"
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 5,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": "table"
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": "statue"
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": "crate"
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "barrel"
+  },
+  {
+   "Row": 3,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": "bench"
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": "bench"
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 0,
+   "RoomId": 5,
+   "ObjectId": "washer"
+  },
+  {
+   "Row": 5,
+   "Col": 1,
+   "RoomId": 5,
+   "ObjectId": "stool"
+  },
+  {
+   "Row": 5,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "stool"
+  },
+  {
+   "Row": 5,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": ""
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "victim",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "theo",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "otto",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "omar",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "pip",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "hank",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "victim",
+   "Row": 4,
+   "Col": 5
+  },
+  {
+   "CharacterId": "theo",
+   "Row": 0,
+   "Col": 1
+  },
+  {
+   "CharacterId": "otto",
+   "Row": 5,
+   "Col": 4
+  },
+  {
+   "CharacterId": "omar",
+   "Row": 3,
+   "Col": 3
+  },
+  {
+   "CharacterId": "pip",
+   "Row": 1,
+   "Col": 0
+  },
+  {
+   "CharacterId": "hank",
+   "Row": 2,
+   "Col": 2
+  }
+ ],
+ "MurdererId": "otto",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "SameLineObject",
+     "Subject": "theo",
+     "Target": "stool",
+     "Axis": "Col",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "OnSeat",
+     "Subject": "otto",
+     "Target": "stool",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "omar",
+     "Target": "bench",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "WithOneOther",
+     "Subject": "pip",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    }
+   ]
+  },
+  {
+   "ClueId": "c6",
+   "Parts": [
+    {
+     "Type": "WithPerson",
+     "Subject": "hank",
+     "Target": "omar",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    }
+   ]
+  },
+  {
+   "ClueId": "c7",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "omar",
+     "Target": "3",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "pip",
+     "Target": "0",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "hank",
+     "Target": "2",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "5",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h5",
+   "Parts": [
+    {
+     "Type": "ColOrder",
+     "Subject": "theo",
+     "Target": "omar",
+     "Axis": "Left",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "CaseId": "nextdoor_easy_15",
+ "StoryId": "nextdoor",
+ "Difficulty": "Easy",
+ "CaseNumber": 15,
+ "GridSize": 5,
+ "Teaser": {
+  "en": "Everyone came to dinner. Not everyone left the table.",
+  "vi": "Ai cũng tới dự bữa tối. Không phải ai cũng rời bàn ăn."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "O",
+   "Name": {
+    "en": "Office",
+    "vi": "Văn phòng"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "U",
+   "Name": {
+    "en": "Lounge",
+    "vi": "Phòng nghỉ"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "D",
+   "Name": {
+    "en": "Dining Room",
+    "vi": "Phòng ăn"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "J",
+   "Name": {
+    "en": "Jetty",
+    "vi": "Cầu tàu"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": "chair"
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": "table"
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 1,
+   "ObjectId": "computer"
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 1,
+   "ObjectId": "bookshelf"
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": "chair"
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 1,
+   "ObjectId": "chair"
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 1,
+   "ObjectId": "computer"
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": "boat"
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": "bench"
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": "tv"
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "victim",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "bram",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "gus",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "ivy",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "max",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "victim",
+   "Row": 0,
+   "Col": 0
+  },
+  {
+   "CharacterId": "bram",
+   "Row": 4,
+   "Col": 4
+  },
+  {
+   "CharacterId": "gus",
+   "Row": 2,
+   "Col": 1
+  },
+  {
+   "CharacterId": "ivy",
+   "Row": 1,
+   "Col": 2
+  },
+  {
+   "CharacterId": "max",
+   "Row": 3,
+   "Col": 3
+  }
+ ],
+ "MurdererId": "gus",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "WithPerson",
+     "Subject": "bram",
+     "Target": "max",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "gus",
+     "Target": "chair",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "Alone",
+     "Subject": "ivy",
+     "Target": "",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "OnSeat",
+     "Subject": "max",
+     "Target": "armchair",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "max",
+     "Target": "3",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "bram",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "ivy",
+     "Target": "1",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ]
+}

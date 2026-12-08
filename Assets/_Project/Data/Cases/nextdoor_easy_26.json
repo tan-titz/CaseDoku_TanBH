@@ -1,0 +1,368 @@
+{
+ "CaseId": "nextdoor_easy_26",
+ "StoryId": "nextdoor",
+ "Difficulty": "Easy",
+ "CaseNumber": 26,
+ "GridSize": 5,
+ "Teaser": {
+  "en": "The bake-off practice round ended in the jetty.",
+  "vi": "Vòng tập dượt thi bánh kết thúc ở cầu tàu."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "B",
+   "Name": {
+    "en": "Bedroom",
+    "vi": "Phòng ngủ"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "J",
+   "Name": {
+    "en": "Jetty",
+    "vi": "Cầu tàu"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "C",
+   "Name": {
+    "en": "Cellar",
+    "vi": "Hầm rượu"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "3",
+   "Name": {
+    "en": "Attic",
+    "vi": "Gác mái"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "bed"
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": "crate"
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": "barrel"
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": "crate"
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 2,
+   "ObjectId": "bench"
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": "crate"
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": "dresser"
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 2,
+   "ObjectId": "boat"
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 2,
+   "ObjectId": "boat"
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 4,
+   "ObjectId": ""
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "victim",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "gus",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "bea",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "sid",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "otto",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "victim",
+   "Row": 4,
+   "Col": 0
+  },
+  {
+   "CharacterId": "gus",
+   "Row": 1,
+   "Col": 2
+  },
+  {
+   "CharacterId": "bea",
+   "Row": 0,
+   "Col": 4
+  },
+  {
+   "CharacterId": "sid",
+   "Row": 3,
+   "Col": 1
+  },
+  {
+   "CharacterId": "otto",
+   "Row": 2,
+   "Col": 3
+  }
+ ],
+ "MurdererId": "sid",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "WithObject",
+     "Subject": "gus",
+     "Target": "barrel",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "bea",
+     "Target": "rug",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "SameLineObject",
+     "Subject": "sid",
+     "Target": "boat",
+     "Axis": "Col",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "Alone",
+     "Subject": "otto",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "1",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "gus",
+     "Target": "2",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "bea",
+     "Target": "0",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "otto",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  }
+ ]
+}

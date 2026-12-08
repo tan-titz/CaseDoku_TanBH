@@ -1,0 +1,640 @@
+{
+ "CaseId": "nextdoor_hard_03",
+ "StoryId": "nextdoor",
+ "Difficulty": "Hard",
+ "CaseNumber": 3,
+ "GridSize": 7,
+ "Teaser": {
+  "en": "Hugo the lawyer had a word with everyone in the hall. Someone had the last word.",
+  "vi": "Luật sư Hugo nói chuyện với từng người ở sảnh. Có người đã nói câu cuối cùng."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "W",
+   "Name": {
+    "en": "Bathroom",
+    "vi": "Phòng tắm"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "B",
+   "Name": {
+    "en": "Bedroom",
+    "vi": "Phòng ngủ"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "2",
+   "Name": {
+    "en": "Music Room",
+    "vi": "Phòng nhạc"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "H",
+   "Name": {
+    "en": "Hall",
+    "vi": "Sảnh"
+   }
+  },
+  {
+   "RoomId": 5,
+   "Floor": "U",
+   "Name": {
+    "en": "Lounge",
+    "vi": "Phòng nghỉ"
+   }
+  },
+  {
+   "RoomId": 6,
+   "Floor": "O",
+   "Name": {
+    "en": "Office",
+    "vi": "Văn phòng"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 5,
+   "ObjectId": "gifts"
+  },
+  {
+   "Row": 0,
+   "Col": 5,
+   "RoomId": 5,
+   "ObjectId": "gifts"
+  },
+  {
+   "Row": 0,
+   "Col": 6,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 5,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 6,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "sink"
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": "mirror"
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": "bed"
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 6,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 5,
+   "RoomId": 6,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 6,
+   "RoomId": 6,
+   "ObjectId": "safe"
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "sink"
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 6,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 5,
+   "RoomId": 6,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 6,
+   "RoomId": 6,
+   "ObjectId": "globe"
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": "guitar"
+  },
+  {
+   "Row": 4,
+   "Col": 5,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 6,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 5,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 5,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 6,
+   "RoomId": 4,
+   "ObjectId": "mirror"
+  },
+  {
+   "Row": 6,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "bathtub"
+  },
+  {
+   "Row": 6,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 6,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": "rug"
+  },
+  {
+   "Row": 6,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": "gramophone"
+  },
+  {
+   "Row": 6,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": "guitar"
+  },
+  {
+   "Row": 6,
+   "Col": 5,
+   "RoomId": 4,
+   "ObjectId": "mirror"
+  },
+  {
+   "Row": 6,
+   "Col": 6,
+   "RoomId": 4,
+   "ObjectId": ""
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "hugo",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "lou",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "max",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "nana",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "ivy",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "dot",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "mona",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "hugo",
+   "Row": 4,
+   "Col": 5
+  },
+  {
+   "CharacterId": "lou",
+   "Row": 1,
+   "Col": 4
+  },
+  {
+   "CharacterId": "max",
+   "Row": 0,
+   "Col": 1
+  },
+  {
+   "CharacterId": "nana",
+   "Row": 5,
+   "Col": 2
+  },
+  {
+   "CharacterId": "ivy",
+   "Row": 6,
+   "Col": 6
+  },
+  {
+   "CharacterId": "dot",
+   "Row": 3,
+   "Col": 0
+  },
+  {
+   "CharacterId": "mona",
+   "Row": 2,
+   "Col": 3
+  }
+ ],
+ "MurdererId": "ivy",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "RoomCorner",
+     "Subject": "lou",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    },
+    {
+     "Type": "BesideObject",
+     "Subject": "lou",
+     "Target": "gifts",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    },
+    {
+     "Type": "NotBesideObject",
+     "Subject": "lou",
+     "Target": "sink",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "OnFloor",
+     "Subject": "max",
+     "Target": "rug",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    },
+    {
+     "Type": "NoObjectBeside",
+     "Subject": "max",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "NotBesideObject",
+     "Subject": "nana",
+     "Target": "bed",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "NotBesideObject",
+     "Subject": "ivy",
+     "Target": "rug",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    }
+   ]
+  },
+  {
+   "ClueId": "c6",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "dot",
+     "Target": "1",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    },
+    {
+     "Type": "BesideObject",
+     "Subject": "dot",
+     "Target": "rug",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    },
+    {
+     "Type": "NotBesideObject",
+     "Subject": "dot",
+     "Target": "gifts",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c7",
+   "Parts": [
+    {
+     "Type": "OnSeat",
+     "Subject": "mona",
+     "Target": "bed",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    },
+    {
+     "Type": "Alone",
+     "Subject": "mona",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "6",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "lou",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "max",
+     "Target": "0",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "WithPerson",
+     "Subject": "dot",
+     "Target": "max",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h5",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "mona",
+     "Target": "2",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h6",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "nana",
+     "Target": "5",
+     "Axis": "",
+     "Count": 0
+    }
+   ]
+  }
+ ]
+}

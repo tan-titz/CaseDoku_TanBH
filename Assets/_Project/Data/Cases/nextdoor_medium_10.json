@@ -1,0 +1,477 @@
+{
+ "CaseId": "nextdoor_medium_10",
+ "StoryId": "nextdoor",
+ "Difficulty": "Medium",
+ "CaseNumber": 10,
+ "GridSize": 6,
+ "Teaser": {
+  "en": "Hazel won the bake-off last year. This year she was found in the library.",
+  "vi": "Hazel thắng hội thi năm ngoái. Năm nay người ta tìm thấy bà trong thư viện."
+ },
+ "Rooms": [
+  {
+   "RoomId": 1,
+   "Floor": "Q",
+   "Name": {
+    "en": "Laundry",
+    "vi": "Phòng giặt"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "L",
+   "Name": {
+    "en": "Library",
+    "vi": "Thư viện"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "U",
+   "Name": {
+    "en": "Lounge",
+    "vi": "Phòng nghỉ"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "V",
+   "Name": {
+    "en": "Sunroom",
+    "vi": "Phòng kính"
+   }
+  },
+  {
+   "RoomId": 5,
+   "Floor": "1",
+   "Name": {
+    "en": "Home Gym",
+    "vi": "Phòng tập"
+   }
+  }
+ ],
+ "Cells": [
+  {
+   "Row": 0,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "petbed"
+  },
+  {
+   "Row": 0,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": "petbed"
+  },
+  {
+   "Row": 0,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 0,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": "bookshelf"
+  },
+  {
+   "Row": 0,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": "bookshelf"
+  },
+  {
+   "Row": 0,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 0,
+   "RoomId": 1,
+   "ObjectId": "washer"
+  },
+  {
+   "Row": 1,
+   "Col": 1,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": "bookshelf"
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": "easel"
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": "flowers"
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": "balloons"
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 5,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 0,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 1,
+   "RoomId": 5,
+   "ObjectId": "pouf"
+  },
+  {
+   "Row": 4,
+   "Col": 2,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": "aquarium"
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": "armchair"
+  },
+  {
+   "Row": 4,
+   "Col": 5,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 0,
+   "RoomId": 5,
+   "ObjectId": "playmat"
+  },
+  {
+   "Row": 5,
+   "Col": 1,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 2,
+   "RoomId": 5,
+   "ObjectId": "treadmill"
+  },
+  {
+   "Row": 5,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 5,
+   "RoomId": 3,
+   "ObjectId": "balloons"
+  }
+ ],
+ "Suspects": [
+  {
+   "CharacterId": "hazel",
+   "IsVictim": true
+  },
+  {
+   "CharacterId": "ivy",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "dot",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "hank",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "june",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "bea",
+   "IsVictim": false
+  }
+ ],
+ "Solution": [
+  {
+   "CharacterId": "hazel",
+   "Row": 2,
+   "Col": 3
+  },
+  {
+   "CharacterId": "ivy",
+   "Row": 3,
+   "Col": 2
+  },
+  {
+   "CharacterId": "dot",
+   "Row": 5,
+   "Col": 1
+  },
+  {
+   "CharacterId": "hank",
+   "Row": 1,
+   "Col": 4
+  },
+  {
+   "CharacterId": "june",
+   "Row": 0,
+   "Col": 0
+  },
+  {
+   "CharacterId": "bea",
+   "Row": 4,
+   "Col": 5
+  }
+ ],
+ "MurdererId": "hank",
+ "Clues": [
+  {
+   "ClueId": "c1",
+   "Parts": [
+    {
+     "Type": "ColOrder",
+     "Subject": "ivy",
+     "Target": "bea",
+     "Axis": "Left",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "dot",
+     "Target": "treadmill",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "SameLineObject",
+     "Subject": "hank",
+     "Target": "bookshelf",
+     "Axis": "Row",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "OnFloor",
+     "Subject": "june",
+     "Target": "petbed",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    }
+   ]
+  },
+  {
+   "ClueId": "c6",
+   "Parts": [
+    {
+     "Type": "DifferentRooms",
+     "Subject": "bea",
+     "Target": "dot",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    }
+   ]
+  },
+  {
+   "ClueId": "c7",
+   "Parts": [
+    {
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "4",
+     "Axis": "",
+     "Count": 1,
+     "Say": 2
+    }
+   ]
+  }
+ ],
+ "Hints": [
+  {
+   "ClueId": "h1",
+   "Parts": [
+    {
+     "Type": "InRoom",
+     "Subject": "ivy",
+     "Target": "4",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h2",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "dot",
+     "Target": "1",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h3",
+   "Parts": [
+    {
+     "Type": "InRow",
+     "Subject": "june",
+     "Target": "0",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "bea",
+     "Target": "5",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+    "name": "CaseDoku.AdsKit",
+    "rootNamespace": "CaseDoku.AdsKit",
+    "references": [
+        "CaseDoku.Core",
+        "NineDTech.AdsKit.Core",
+        "NineDTech.AdsKit.Ads"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "CASEDOKU_ADSKIT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.ninedtech.adskit",
+            "expression": "0.6.0",
+            "define": "CASEDOKU_ADSKIT"
+        }
+    ],
+    "noEngineReferences": false
+}

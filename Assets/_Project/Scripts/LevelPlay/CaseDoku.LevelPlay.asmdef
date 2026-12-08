@@ -1,0 +1,25 @@
+{
+    "name": "CaseDoku.LevelPlay",
+    "rootNamespace": "CaseDoku.LevelPlayAds",
+    "references": [
+        "CaseDoku.Core",
+        "Unity.LevelPlay"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "CASEDOKU_LEVELPLAY"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.services.levelplay",
+            "expression": "9.0.0",
+            "define": "CASEDOKU_LEVELPLAY"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,24 @@
+{
+    "name": "CaseDoku.Firebase",
+    "rootNamespace": "CaseDoku.Tracking",
+    "references": [
+        "CaseDoku.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "CASEDOKU_FIREBASE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.google.firebase.analytics",
+            "expression": "12.0.0",
+            "define": "CASEDOKU_FIREBASE"
+        }
+    ],
+    "noEngineReferences": false
+}

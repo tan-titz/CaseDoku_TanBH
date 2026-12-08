@@ -1,0 +1,500 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d6ba1dc2dcff7849b15ebcd0cd8b550, type: 3}
+  m_Name: Theme
+  m_EditorClassIdentifier: CaseDoku.UI::CaseDoku.UI.Theme
+  colors:
+    bg: {r: 0.91764706, g: 0.85882354, b: 0.72156864, a: 1}
+    surface: {r: 0.9843137, g: 0.9607843, b: 0.9019608, a: 1}
+    paper2: {r: 0.9529412, g: 0.9098039, b: 0.8117647, a: 1}
+    ink: {r: 0.12156863, g: 0.16470589, b: 0.26666668, a: 1}
+    ink2: {r: 0.22745098, g: 0.27058825, b: 0.3764706, a: 1}
+    muted: {r: 0.43529412, g: 0.4, b: 0.3137255, a: 1}
+    line: {r: 0.8039216, g: 0.74509805, b: 0.59607846, a: 1}
+    accent: {r: 0.78431374, g: 0.2784314, b: 0.22745098, a: 1}
+    sel: {r: 0.9137255, g: 0.7254902, b: 0.28627452, a: 1}
+    folder: {r: 0.84313726, g: 0.70980394, b: 0.46666667, a: 1}
+    folderDk: {r: 0.7882353, g: 0.64705884, b: 0.38431373, a: 1}
+    green: {r: 0.30980393, g: 0.49019608, b: 0.2901961, a: 1}
+    heart: {r: 0.78431374, g: 0.2784314, b: 0.22745098, a: 1}
+    bulb: {r: 0.8509804, g: 0.63529414, b: 0.12156863, a: 1}
+    blue: {r: 0.6156863, g: 0.7176471, b: 0.8352941, a: 1}
+  title: {fileID: 11400000, guid: 340067e2b0ffe2e4f9da2ae8ed93238a, type: 2}
+  body: {fileID: 11400000, guid: 6b7cf7b16aecdb44daf95afd93dc2bdf, type: 2}
+  bodySemiBold: {fileID: 11400000, guid: baa01b89531629a44bbd9f283183693f, type: 2}
+  bodyBold: {fileID: 11400000, guid: 3fc07fdc21ceddb4b80408a01bc6de8a, type: 2}
+  bodyItalic: {fileID: 11400000, guid: 01ec2a590c6e5364093f148752c69287, type: 2}
+  label: {fileID: 11400000, guid: 830a8e1d8b82d2e4dbac6a607f15504a, type: 2}
+  viBody: {fileID: 11400000, guid: f57161963fba31147a205d34ebbd7026, type: 2}
+  viBodySemiBold: {fileID: 11400000, guid: 404b2631512ae33498ce50b6a69204dc, type: 2}
+  viBodyBold: {fileID: 11400000, guid: 2de64a07e720a644c83aa791efc7da60, type: 2}
+  viLabel: {fileID: 11400000, guid: d98157e0c9f80e249bc6935b7c82378d, type: 2}
+  characters:
+  - key: abe
+    sprite: {fileID: 21300000, guid: 3714108d437a44d4097d31524941a1a9, type: 3}
+  - key: ada
+    sprite: {fileID: 21300000, guid: 3a25dc09878831249ae141455487e1ec, type: 3}
+  - key: alf
+    sprite: {fileID: 21300000, guid: 2ec4fc5d2e70429498a6aa2629c0aa5f, type: 3}
+  - key: basil
+    sprite: {fileID: 21300000, guid: 2e102d4e1d3d8134faa39ae40189239f, type: 3}
+  - key: bea
+    sprite: {fileID: 21300000, guid: c6bd62a96809f35468d0417ef954e0b4, type: 3}
+  - key: benny
+    sprite: {fileID: 21300000, guid: 0766425e30085dc47a732bf1a0a2d72c, type: 3}
+  - key: bess
+    sprite: {fileID: 21300000, guid: b1f1ba22d20904644982e0842ddde327, type: 3}
+  - key: bram
+    sprite: {fileID: 21300000, guid: 5130a57690c52de47b727c3cc624aff6, type: 3}
+  - key: clem
+    sprite: {fileID: 21300000, guid: c9f941ae962651f4eaa94c99c8b71d33, type: 3}
+  - key: cy
+    sprite: {fileID: 21300000, guid: e8e978acb5f620445867e7fb4b97ccdd, type: 3}
+  - key: dex
+    sprite: {fileID: 21300000, guid: 5d7bdbe6fb5739c4f9acc8665db20863, type: 3}
+  - key: dot
+    sprite: {fileID: 21300000, guid: 973781c49386e6f41aa80a836a3b3390, type: 3}
+  - key: edie
+    sprite: {fileID: 21300000, guid: e98bc25eb52df4c4fbc68a27c2e754c7, type: 3}
+  - key: felix
+    sprite: {fileID: 21300000, guid: 73f1d0437e756414c9ed1ebd8a1f1ee1, type: 3}
+  - key: fern
+    sprite: {fileID: 21300000, guid: abc8137015857514eb4c080128666762, type: 3}
+  - key: fizz
+    sprite: {fileID: 21300000, guid: 9d01bde6c7ee53a428b4dff4ac7df975, type: 3}
+  - key: gigi
+    sprite: {fileID: 21300000, guid: 25f2ff36929846a45a3e39364fe59654, type: 3}
+  - key: gil
+    sprite: {fileID: 21300000, guid: 38c706bcd781c7d499a60340801b3f7a, type: 3}
+  - key: gus
+    sprite: {fileID: 21300000, guid: 893c3c20ea861e84f898638ee9e06048, type: 3}
+  - key: hank
+    sprite: {fileID: 21300000, guid: a46e2fae6a623cd49acab7a887efb3eb, type: 3}
+  - key: hazel
+    sprite: {fileID: 21300000, guid: a04e536bf5e639d40a90e418ed8a6fb9, type: 3}
+  - key: hugo
+    sprite: {fileID: 21300000, guid: 1bb3d8057cac834429f4a689d3d96fb6, type: 3}
+  - key: ivy
+    sprite: {fileID: 21300000, guid: e6f82c1e40af99840a05584d3414946a, type: 3}
+  - key: june
+    sprite: {fileID: 21300000, guid: 57414ad305f038b48b67af72dd8db78a, type: 3}
+  - key: kit
+    sprite: {fileID: 21300000, guid: 4fee67d1169e0834bbfcba04f547c539, type: 3}
+  - key: lena
+    sprite: {fileID: 21300000, guid: 3008ab9f292170d4cb473de142751fe3, type: 3}
+  - key: lou
+    sprite: {fileID: 21300000, guid: 9ae43a6a3b6f64f41aedc1de86730844, type: 3}
+  - key: max
+    sprite: {fileID: 21300000, guid: 06c1106399417784da2b6af7491d9d30, type: 3}
+  - key: milo
+    sprite: {fileID: 21300000, guid: b1dabe4834c7823499116ee2a202ee00, type: 3}
+  - key: moe
+    sprite: {fileID: 21300000, guid: 81545cdce4a10ca449a8fa3bda2bd4e1, type: 3}
+  - key: mona
+    sprite: {fileID: 21300000, guid: bbda8d1d1c9f5e94ea2acbfe21ba7d60, type: 3}
+  - key: nana
+    sprite: {fileID: 21300000, guid: 9e41cc8d0a6446d40af941a2f507b7b7, type: 3}
+  - key: ned
+    sprite: {fileID: 21300000, guid: c458374ae9937e4479df24804548b418, type: 3}
+  - key: omar
+    sprite: {fileID: 21300000, guid: a74e7f511da7d5640b9c9efc7a15dba2, type: 3}
+  - key: opal
+    sprite: {fileID: 21300000, guid: bfe401f2f75450649a37becd0e5f8ac5, type: 3}
+  - key: otto
+    sprite: {fileID: 21300000, guid: b618b2cc1995c0d4590be19638c39566, type: 3}
+  - key: ozzy
+    sprite: {fileID: 21300000, guid: e9785abfa55ec70429710cfa8d4c91fe, type: 3}
+  - key: peg
+    sprite: {fileID: 21300000, guid: 8ff3e64c15c055341ac46d3bdc028102, type: 3}
+  - key: pip
+    sprite: {fileID: 21300000, guid: 9c5b4b4e7cb38fa48855b4b37a607564, type: 3}
+  - key: prue
+    sprite: {fileID: 21300000, guid: 8bddf25255c81bb41804acd7272a3a3f, type: 3}
+  - key: rosa
+    sprite: {fileID: 21300000, guid: a910ce4f80dc80c4fb4cb08201687df1, type: 3}
+  - key: rufus
+    sprite: {fileID: 21300000, guid: 8f879825302b98c43a78c55702fd38fb, type: 3}
+  - key: ruth
+    sprite: {fileID: 21300000, guid: f57cd387bc2307f438e34eaeb13583b0, type: 3}
+  - key: sid
+    sprite: {fileID: 21300000, guid: 8d7cf6cf3e7f4be41ac07ee6ace9e56e, type: 3}
+  - key: theo
+    sprite: {fileID: 21300000, guid: 5a8dbefa32281e24599d9481c135e1a2, type: 3}
+  - key: tilly
+    sprite: {fileID: 21300000, guid: e446b3521a12e714fbf7fbc6342ce8df, type: 3}
+  - key: vera
+    sprite: {fileID: 21300000, guid: 7f406da562e923b448d92173024f5b91, type: 3}
+  - key: victim
+    sprite: {fileID: 21300000, guid: 04bbec95989ec1143b60a2283961ef0c, type: 3}
+  - key: walt
+    sprite: {fileID: 21300000, guid: a36e6934a7967cb44835d0c094768b11, type: 3}
+  - key: wren
+    sprite: {fileID: 21300000, guid: a8eebbe7dd1d86f428f3d26d0c34162d, type: 3}
+  floors:
+  - key: 1
+    sprite: {fileID: 21300000, guid: 7cbd203131e08f944a0129dc4c90fe24, type: 3}
+  - key: 2
+    sprite: {fileID: 21300000, guid: a37fc1ee6e76ebc4e93fce310c16f539, type: 3}
+  - key: 3
+    sprite: {fileID: 21300000, guid: 84066afc755aea640971a5d8d8c01193, type: 3}
+  - key: 4
+    sprite: {fileID: 21300000, guid: f40925b88cb71634a8f5cdcd50b339e8, type: 3}
+  - key: A
+    sprite: {fileID: 21300000, guid: d466961ca71b1e745b2fa992e5a1fcaf, type: 3}
+  - key: B
+    sprite: {fileID: 21300000, guid: 3c81f97dc2cffa84ebe651b167ca1550, type: 3}
+  - key: C
+    sprite: {fileID: 21300000, guid: 0e364355e0da18d4c91489c77db22f3f, type: 3}
+  - key: D
+    sprite: {fileID: 21300000, guid: 5f86288b37991ea44b5abdb1b5883a7f, type: 3}
+  - key: E
+    sprite: {fileID: 21300000, guid: 13566f37d0adec34db753704067e2fa7, type: 3}
+  - key: F
+    sprite: {fileID: 21300000, guid: bae4f3333e529834ab6a4de38f98eda9, type: 3}
+  - key: G
+    sprite: {fileID: 21300000, guid: 113c249f28ee64447b2a8b1303b6094d, type: 3}
+  - key: H
+    sprite: {fileID: 21300000, guid: f580ac04c6de82245bdda1b3c2566c47, type: 3}
+  - key: I
+    sprite: {fileID: 21300000, guid: 0aa0a4368a867fe4e9feb1f8d9e53a90, type: 3}
+  - key: J
+    sprite: {fileID: 21300000, guid: de96a6392001aeb42b2ab4964307e0ee, type: 3}
+  - key: K
+    sprite: {fileID: 21300000, guid: 87ffe2d1656bd8745877345eeea91989, type: 3}
+  - key: L
+    sprite: {fileID: 21300000, guid: c8a7cb5273421f140a77a75aefbbfe09, type: 3}
+  - key: M
+    sprite: {fileID: 21300000, guid: 9362a69fa1ab34043b00e472dce671fa, type: 3}
+  - key: N
+    sprite: {fileID: 21300000, guid: 0c6bac8edefdfc84d9bc2a3e1519cfe4, type: 3}
+  - key: O
+    sprite: {fileID: 21300000, guid: a9e13ff404cd8774d9b3b0bd4e4b60a4, type: 3}
+  - key: P
+    sprite: {fileID: 21300000, guid: 3125bdbbd358b6344b88d4b32fc0f9e5, type: 3}
+  - key: Q
+    sprite: {fileID: 21300000, guid: 239fc32f7c281c14d8d02a4d5fa8e49a, type: 3}
+  - key: R
+    sprite: {fileID: 21300000, guid: bf0439ac4c5dd8f439c352f0159690d9, type: 3}
+  - key: S
+    sprite: {fileID: 21300000, guid: d8e5bcc666d033a4e8fbea18d8aef7d1, type: 3}
+  - key: T
+    sprite: {fileID: 21300000, guid: 5b442122105195d4ab0318cade6f8bc7, type: 3}
+  - key: U
+    sprite: {fileID: 21300000, guid: f8505fbd7ce4a164fb59b9eca98e8e14, type: 3}
+  - key: V
+    sprite: {fileID: 21300000, guid: 275320fc763e7894cae22c4d4fc37536, type: 3}
+  - key: W
+    sprite: {fileID: 21300000, guid: b7c8570d0583676419474ad57183260f, type: 3}
+  - key: X
+    sprite: {fileID: 21300000, guid: 65a8aa58688e1d544be5b15a5c580061, type: 3}
+  - key: Y
+    sprite: {fileID: 21300000, guid: 0466ec6cf5e02264abf3a03a1b4f9086, type: 3}
+  - key: Z
+    sprite: {fileID: 21300000, guid: f755be93ee48d68428db45765884a8c5, type: 3}
+  items:
+  - key: aquarium
+    sprite: {fileID: 21300000, guid: 0c9aa2aa46faebb479c381f18b14541d, type: 3}
+  - key: armchair
+    sprite: {fileID: 21300000, guid: dc20ccb9ae7862d4b9b18129d3fda043, type: 3}
+  - key: balloons
+    sprite: {fileID: 21300000, guid: 47c3d9735e387f240835c56ed04fc4cc, type: 3}
+  - key: barrel
+    sprite: {fileID: 21300000, guid: b8de633b40ca8fe4ca43c1015d0deb44, type: 3}
+  - key: bathmat
+    sprite: {fileID: 21300000, guid: 7ba2b770d2df2b944a6b58d2baa5864b, type: 3}
+  - key: bathtub
+    sprite: {fileID: 21300000, guid: 01921da34cc8b9b489b5e9725a634961, type: 3}
+  - key: beanbag
+    sprite: {fileID: 21300000, guid: 748e371ce85dc0b47a2cff21674ede68, type: 3}
+  - key: bed
+    sprite: {fileID: 21300000, guid: 9d3e320001b756b4fad2af34e7997ead, type: 3}
+  - key: bench
+    sprite: {fileID: 21300000, guid: 923e4c936ed7e8b489286c1d8b0f9bb0, type: 3}
+  - key: bicycle
+    sprite: {fileID: 21300000, guid: ac0d9759fac6e504cb193d830cfd9776, type: 3}
+  - key: birdbath
+    sprite: {fileID: 21300000, guid: 097a8a65559783c4497ba4735da12542, type: 3}
+  - key: birdcage
+    sprite: {fileID: 21300000, guid: 684d07985b434764a82080af7799b590, type: 3}
+  - key: boat
+    sprite: {fileID: 21300000, guid: b25b1a8f8d4a442468be56e09352d4e9, type: 3}
+  - key: bookshelf
+    sprite: {fileID: 21300000, guid: ef1ef66acd689eb4b95a7eaa599e7390, type: 3}
+  - key: buffet
+    sprite: {fileID: 21300000, guid: fed0bf93076bfee42aeea48580cde3e1, type: 3}
+  - key: bush
+    sprite: {fileID: 21300000, guid: 044b6ed0db264e84eae16fe449cc13f3, type: 3}
+  - key: cake
+    sprite: {fileID: 21300000, guid: 74bbcbcbc63279b4198984d90c630caf, type: 3}
+  - key: chair
+    sprite: {fileID: 21300000, guid: 8fea40511fc13614b97d02dcf97d0548, type: 3}
+  - key: chaise
+    sprite: {fileID: 21300000, guid: bb62ddbcd820de943a957cfe084589b2, type: 3}
+  - key: clock
+    sprite: {fileID: 21300000, guid: 3f62fa2e235ede545861edc253658d30, type: 3}
+  - key: coatrack
+    sprite: {fileID: 21300000, guid: 7d15a757d5ecd734ca13ae1504b9d29f, type: 3}
+  - key: computer
+    sprite: {fileID: 21300000, guid: 236585da14361b6458a62ebefa0d157d, type: 3}
+  - key: crate
+    sprite: {fileID: 21300000, guid: f5b825b67bde9a041867c2d1defe66a3, type: 3}
+  - key: deckchair
+    sprite: {fileID: 21300000, guid: 6ef13142458598847bf798af53174e1a, type: 3}
+  - key: doghouse
+    sprite: {fileID: 21300000, guid: dffbcd52dd0a22b4485be9ba33e9e2d3, type: 3}
+  - key: doormat
+    sprite: {fileID: 21300000, guid: e8c64e305dd904248a8bfba87cef1311, type: 3}
+  - key: dresser
+    sprite: {fileID: 21300000, guid: 8c22ec3cf9f84aa4b8f7f18815b6ce6c, type: 3}
+  - key: drums
+    sprite: {fileID: 21300000, guid: 9eb338171f8b36645b3b1661a931a601, type: 3}
+  - key: easel
+    sprite: {fileID: 21300000, guid: d17823004189c7d4f93bc1ef4107ad0a, type: 3}
+  - key: fan
+    sprite: {fileID: 21300000, guid: 53d2b01f14c8b8840858f308b756fcb9, type: 3}
+  - key: fireplace
+    sprite: {fileID: 21300000, guid: 9ea2af5aba64c294eb817caa56b74515, type: 3}
+  - key: flamingo
+    sprite: {fileID: 21300000, guid: c5bd72d3da211c343af001d8eb28383f, type: 3}
+  - key: flowers
+    sprite: {fileID: 21300000, guid: 77dc370c0309c0a4cb058175496c9493, type: 3}
+  - key: fountain
+    sprite: {fileID: 21300000, guid: 8b490e684bd1ae648a94d6a83b313758, type: 3}
+  - key: fridge
+    sprite: {fileID: 21300000, guid: 1c2a5985e1d580f49b879877b3be3fd5, type: 3}
+  - key: gifts
+    sprite: {fileID: 21300000, guid: 9345971b8c73d5b489ac59eb1b3c659b, type: 3}
+  - key: globe
+    sprite: {fileID: 21300000, guid: ba5892fa175638549b0bd460f7a8f4a4, type: 3}
+  - key: gnome
+    sprite: {fileID: 21300000, guid: 12600f31e66e50546aa6bc736c66eb72, type: 3}
+  - key: gramophone
+    sprite: {fileID: 21300000, guid: 02a493e6d68c1074caa1dda0b2ef02d9, type: 3}
+  - key: grill
+    sprite: {fileID: 21300000, guid: af118825dc76bf04aa9c1a8f8a068a44, type: 3}
+  - key: guitar
+    sprite: {fileID: 21300000, guid: e650cde257bfd65418af9225753df238, type: 3}
+  - key: hammock
+    sprite: {fileID: 21300000, guid: efcd0c3268063b54fb76dbfa5a0549eb, type: 3}
+  - key: hutch
+    sprite: {fileID: 21300000, guid: 5fc825c7038a77247b2aafb668a6d37e, type: 3}
+  - key: kiddiepool
+    sprite: {fileID: 21300000, guid: c35006ba6c9f8254a885f93a15185a57, type: 3}
+  - key: lamp
+    sprite: {fileID: 21300000, guid: 78d6cc1b63b1f2c4fb9855516f50c7b7, type: 3}
+  - key: lamppost
+    sprite: {fileID: 21300000, guid: ea0ad9320000bf245b98f9c17c990f7b, type: 3}
+  - key: lounger
+    sprite: {fileID: 21300000, guid: 2299e86ba7917a145b70e60a7282e5dd, type: 3}
+  - key: mailbox
+    sprite: {fileID: 21300000, guid: c63f10f1fd9a2214eab7430c67d08076, type: 3}
+  - key: mirror
+    sprite: {fileID: 21300000, guid: c947877c116b29a4a994c2c725f18806, type: 3}
+  - key: mower
+    sprite: {fileID: 21300000, guid: f506d8a8799aee14385088b3cb409b85, type: 3}
+  - key: petbed
+    sprite: {fileID: 21300000, guid: 01a388c6a3dedcf4a9e1be5fc4b0ab2a, type: 3}
+  - key: piano
+    sprite: {fileID: 21300000, guid: f0bb227d784be0341b57aa666ca7c225, type: 3}
+  - key: picnic
+    sprite: {fileID: 21300000, guid: 16f53cae63fbcc5408b242333ae37894, type: 3}
+  - key: plant
+    sprite: {fileID: 21300000, guid: 5a09b57eebdbbe044aecab21c0d6bb32, type: 3}
+  - key: playmat
+    sprite: {fileID: 21300000, guid: 5089da37e6aa2724086a5d6eb5df6343, type: 3}
+  - key: pooltable
+    sprite: {fileID: 21300000, guid: 0341814ef620bea489e90b8b8f2fc9de, type: 3}
+  - key: pouf
+    sprite: {fileID: 21300000, guid: 0c05d954deaf94640999410374a478e8, type: 3}
+  - key: rock
+    sprite: {fileID: 21300000, guid: 25b1e4cad5f3fe541b8ebbb3afeec972, type: 3}
+  - key: rocker
+    sprite: {fileID: 21300000, guid: cf0209fc7dce24143b8add468bd7765a, type: 3}
+  - key: rockinghorse
+    sprite: {fileID: 21300000, guid: 7a599516d3646ef41bcce209d0cc9e98, type: 3}
+  - key: rug
+    sprite: {fileID: 21300000, guid: 87c4349eefb214e40903f7bf6dadd7a1, type: 3}
+  - key: safe
+    sprite: {fileID: 21300000, guid: eb9a3a487073d0e4fb1af33e77f7536c, type: 3}
+  - key: sink
+    sprite: {fileID: 21300000, guid: cd9cf9274b482904198877c133a0d4c7, type: 3}
+  - key: sofa
+    sprite: {fileID: 21300000, guid: bc7ef1fb9876d4b458c7c745d9f3888d, type: 3}
+  - key: statue
+    sprite: {fileID: 21300000, guid: 8791c6479c82b6147bd16003d86c4de1, type: 3}
+  - key: stool
+    sprite: {fileID: 21300000, guid: e0bf945ae864afc49933178c69de1999, type: 3}
+  - key: stove
+    sprite: {fileID: 21300000, guid: 814bf650add31644dbbb5d2074f07723, type: 3}
+  - key: swing
+    sprite: {fileID: 21300000, guid: dfec9ffd4313a3f4d8e848bb5b84a61a, type: 3}
+  - key: table
+    sprite: {fileID: 21300000, guid: 51098d50b4cde52498e3f204de976c75, type: 3}
+  - key: tent
+    sprite: {fileID: 21300000, guid: 233ec157925303f4e9981ae3a52e501e, type: 3}
+  - key: toychest
+    sprite: {fileID: 21300000, guid: 2437987e3b886fc49848b1793460fd8b, type: 3}
+  - key: treadmill
+    sprite: {fileID: 21300000, guid: 47e978eaeaf87da4a9e4b67fec2bcef4, type: 3}
+  - key: tree
+    sprite: {fileID: 21300000, guid: 64d445b460f68174b912330bb8af90c6, type: 3}
+  - key: tv
+    sprite: {fileID: 21300000, guid: a110971abd7e5b74698cdb12a91bb3a9, type: 3}
+  - key: wardrobe
+    sprite: {fileID: 21300000, guid: b6a9bffc12c226446a6871b33c8dfaa6, type: 3}
+  - key: washer
+    sprite: {fileID: 21300000, guid: a8de3a449eeb30748ac245328149b5e2, type: 3}
+  - key: well
+    sprite: {fileID: 21300000, guid: 762c3b2138b648245b221f418b7ce30b, type: 3}
+  - key: winerack
+    sprite: {fileID: 21300000, guid: b1822135c7144c24eb2a83f1308de4d2, type: 3}
+  - key: workbench
+    sprite: {fileID: 21300000, guid: 26309187ebea5104daa55423702abde3, type: 3}
+  - key: yogamat
+    sprite: {fileID: 21300000, guid: d44728152f9183143b1f5a9422a1ced2, type: 3}
+  icons:
+  - key: alert
+    sprite: {fileID: 21300000, guid: 43ff4fbe7560d2c469a72eadb2697fcd, type: 3}
+  - key: back
+    sprite: {fileID: 21300000, guid: b6904346197d9844292194d29200ac63, type: 3}
+  - key: badge
+    sprite: {fileID: 21300000, guid: c1aa14f4d5b82db498ad7bc36dea0b85, type: 3}
+  - key: bag
+    sprite: {fileID: 21300000, guid: ddd3c74ac1d894c41908fe02e1e1b56c, type: 3}
+  - key: bell
+    sprite: {fileID: 21300000, guid: e7a7f20ee84e8594dbc9bfcb7649f814, type: 3}
+  - key: book
+    sprite: {fileID: 21300000, guid: bd525ff822c662c4cb0db066c61f72ff, type: 3}
+  - key: bulb
+    sprite: {fileID: 21300000, guid: 3d38891b646e40c46a3ab45e772a5640, type: 3}
+  - key: cal
+    sprite: {fileID: 21300000, guid: 8f7ab3786da15e444a2df0e3d6163240, type: 3}
+  - key: cards
+    sprite: {fileID: 21300000, guid: 31c46cacce390db4385109c7d9ce48ff, type: 3}
+  - key: check
+    sprite: {fileID: 21300000, guid: baaae5c5d07c0cd46b30a816512fc728, type: 3}
+  - key: chevR
+    sprite: {fileID: 21300000, guid: 44395742e12a496468528399fa0ba3ac, type: 3}
+  - key: clock
+    sprite: {fileID: 21300000, guid: 8bb2d55bd4631f5469405114835dbfea, type: 3}
+  - key: close
+    sprite: {fileID: 21300000, guid: 2d8f66084de359243a324046045f2ed2, type: 3}
+  - key: coin
+    sprite: {fileID: 21300000, guid: efb4765f1a508774c872089536433cca, type: 3}
+  - key: crown
+    sprite: {fileID: 21300000, guid: 3dd4d10fececc8b42b4ce5e2c4346b52, type: 3}
+  - key: eraser
+    sprite: {fileID: 21300000, guid: 5a658fc2356649c43a80e1a50dddd3ee, type: 3}
+  - key: gear
+    sprite: {fileID: 21300000, guid: ca9f65b3cdd326543b4a2fd8200fbb5d, type: 3}
+  - key: globe
+    sprite: {fileID: 21300000, guid: 59b57b3c93d31e6429972aa7aa440697, type: 3}
+  - key: heart
+    sprite: {fileID: 21300000, guid: 4179623bd9fd2104e961f675d86c12e7, type: 3}
+  - key: home
+    sprite: {fileID: 21300000, guid: fe0511d08d9c6384583edaeae8c460f5, type: 3}
+  - key: infinity
+    sprite: {fileID: 21300000, guid: e8786e0c7c4cd4443bae22aa9b00e7f4, type: 3}
+  - key: info
+    sprite: {fileID: 21300000, guid: 873565ce71e8e1c42ad32ea6b3f64c8b, type: 3}
+  - key: lock
+    sprite: {fileID: 21300000, guid: be8852ef57154aa48bd9522d87344d3f, type: 3}
+  - key: magnifier
+    sprite: {fileID: 21300000, guid: a96e86f36efb5114e8cb8ad7fd9d571c, type: 3}
+  - key: noads
+    sprite: {fileID: 21300000, guid: 289399d7214ddae49ac4ad09fc69f069, type: 3}
+  - key: pencil
+    sprite: {fileID: 21300000, guid: b40845113b00e614db8e4bab041fecd6, type: 3}
+  - key: person
+    sprite: {fileID: 21300000, guid: 8f5ca55badbc81346bde59c970fe134b, type: 3}
+  - key: pin
+    sprite: {fileID: 21300000, guid: 7a9c245f268d2b64db40240bbc45cb72, type: 3}
+  - key: play
+    sprite: {fileID: 21300000, guid: 7962be758eb383f4f925a7c540e4c934, type: 3}
+  - key: question
+    sprite: {fileID: 21300000, guid: e560f1265f2750a41973cb50c7f4d038, type: 3}
+  - key: refresh
+    sprite: {fileID: 21300000, guid: 8bd77be3bc2e34d47848411cc0a2331a, type: 3}
+  - key: speaker
+    sprite: {fileID: 21300000, guid: 4581e873f25435a4eaed90cea46449a7, type: 3}
+  - key: star
+    sprite: {fileID: 21300000, guid: aae0773c2b3ddad4889ce6124c4cf9c5, type: 3}
+  - key: stats
+    sprite: {fileID: 21300000, guid: 77b230dcd1aba0d458b7dc024e511cb4, type: 3}
+  - key: tv
+    sprite: {fileID: 21300000, guid: 1b9d03cf607742a49a514b5890aee89e, type: 3}
+  - key: undo
+    sprite: {fileID: 21300000, guid: 7a68bc382ba9c4844a1396ced90c2e09, type: 3}
+  - key: vibrate
+    sprite: {fileID: 21300000, guid: a5e790e77add61c458e1fdb041072e98, type: 3}
+  - key: wifiOff
+    sprite: {fileID: 21300000, guid: 3324d5183b7e25a458e5bf92f3b1acfc, type: 3}
+  - key: xmark
+    sprite: {fileID: 21300000, guid: 88a628bd1d8212240aa660b2d153bb42, type: 3}
+  ui:
+  - key: btn_danger
+    sprite: {fileID: 21300000, guid: d1b9a9388e119464e88066a1d32e1f31, type: 3}
+  - key: btn_disabled
+    sprite: {fileID: 21300000, guid: d89bd3566b1e1de4499c3a7129898593, type: 3}
+  - key: btn_gold
+    sprite: {fileID: 21300000, guid: 7f0859824f3578d49aefefd42df7c127, type: 3}
+  - key: btn_primary
+    sprite: {fileID: 21300000, guid: 62fd59e5b5a070040967f7c4656a9dce, type: 3}
+  - key: btn_secondary
+    sprite: {fileID: 21300000, guid: e8ff154d67771d24eb447efd5adbf62f, type: 3}
+  - key: card
+    sprite: {fileID: 21300000, guid: 7b1525b3c6b481440a75a2d14634196b, type: 3}
+  - key: card_flat
+    sprite: {fileID: 21300000, guid: 50c30082094e1914680d763ae5e96544, type: 3}
+  - key: card_paper2
+    sprite: {fileID: 21300000, guid: 3a60d66d288ce6b498f68bf783dbc5a5, type: 3}
+  - key: card_sel
+    sprite: {fileID: 21300000, guid: ad456d2958d99624ebf9aa775f0a240a, type: 3}
+  - key: card_white
+    sprite: {fileID: 21300000, guid: 3b6254fdb8cda77449712ae2500e9e43, type: 3}
+  - key: circle_white
+    sprite: {fileID: 21300000, guid: 1d999352c33e3114ca91e266b7d9f105, type: 3}
+  - key: fade
+    sprite: {fileID: 21300000, guid: 029933641a375fa43a8a9864ff30507a, type: 3}
+  - key: frame_white
+    sprite: {fileID: 21300000, guid: 33f98c54142fa8d4f9f8a10fb16a3e80, type: 3}
+  - key: fx_curl
+    sprite: {fileID: 21300000, guid: e5c531e910966f8439850940928f73e0, type: 3}
+  - key: fx_rays
+    sprite: {fileID: 21300000, guid: 570b00e265359dd438b56968d000e83f, type: 3}
+  - key: fx_slip
+    sprite: {fileID: 21300000, guid: 29f28602273cfec4695e89a39459b975, type: 3}
+  - key: fx_star
+    sprite: {fileID: 21300000, guid: 789b16355e340c64da9f630b452a73b8, type: 3}
+  - key: hand
+    sprite: {fileID: 21300000, guid: 9b50645bd35dc564699c4e50995e346a, type: 3}
+  - key: pill_white
+    sprite: {fileID: 21300000, guid: 88c91922f8664bd4ab770cbb5acb88cf, type: 3}
+  - key: popup
+    sprite: {fileID: 21300000, guid: 071ae67503a6eca499b879a410edba8a, type: 3}
+  - key: ring_white
+    sprite: {fileID: 21300000, guid: e3e17ede75b17dd429bcb74b535070c5, type: 3}
+  - key: round_white
+    sprite: {fileID: 21300000, guid: c37f47d7f07ef984c85937e559f6b1be, type: 3}
+  - key: sheet
+    sprite: {fileID: 21300000, guid: b36276dd09f7c8f49bfad6edd1ea8bfd, type: 3}
+  - key: tag
+    sprite: {fileID: 21300000, guid: b6ebdbba38e4b5f4fa1b493034f89e5d, type: 3}
+  covers:
+  - key: deadcove
+    sprite: {fileID: 21300000, guid: ab2b9a610ccc54b47b672977301a08ba, type: 3}
+  - key: nextdoor
+    sprite: {fileID: 21300000, guid: 7dba6257e24c57d4695bdeeb1a8748a0, type: 3}
+  - key: story2
+    sprite: {fileID: 21300000, guid: 2f9071286900b064c9ef5f172355c7b8, type: 3}
+  - key: story3
+    sprite: {fileID: 21300000, guid: 0e5fa5bcdc3dbe8409a0cb94b4f212ea, type: 3}

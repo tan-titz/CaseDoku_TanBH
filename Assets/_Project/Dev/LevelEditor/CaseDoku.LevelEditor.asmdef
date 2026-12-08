@@ -1,0 +1,24 @@
+{
+    "name": "CaseDoku.LevelEditor",
+    "rootNamespace": "CaseDoku.LevelEditor",
+    "references": [
+        "CaseDoku.Core",
+        "CaseDoku.LevelGen",
+        "CaseDoku.UI",
+        "CaseDoku.Game",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "UNITY_EDITOR"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

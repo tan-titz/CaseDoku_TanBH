@@ -1,0 +1,66 @@
+{
+ "Stories": [
+  {
+   "StoryId": "nextdoor",
+   "Name": {
+    "en": "Next Door",
+    "vi": "Nhà Bên"
+   },
+   "Cover": "nextdoor",
+   "Order": 1,
+   "UnlockCasesRequired": 0,
+   "IsExclusive": false,
+   "ProductId": "",
+   "Chapters": [
+    {
+     "UnlockCases": 10,
+     "Title": {
+      "en": "Chapter 1: The Friendliest Street",
+      "vi": "Chương 1: Con phố thân thiện nhất"
+     },
+     "Text": {
+      "en": "Welcome to Maple Lane, voted Friendliest Street three years running. Nobody locks their door, everybody waves, and since spring someone has been \"tragically misplaced\" at almost every house party. The local police have run out of chalk, so they called you.\n\nGus the Mayor says it is all a coincidence. Nana Pearl blames the new bakery. Fizz swears he was nowhere near the whoopee cushion. Ten cases in, one thing is clear: everyone on Maple Lane is hiding something, and most of it is cake.",
+      "vi": "Chào mừng tới phố Maple, ba năm liền được bầu là Con Phố Thân Thiện Nhất. Ở đây chẳng ai khóa cửa, ai gặp cũng vẫy tay, và từ mùa xuân tới giờ, bữa tiệc nào cũng có người \"vô tình bị thất lạc\". Cảnh sát địa phương đã hết sạch phấn vẽ, nên họ gọi bạn.\n\nThị trưởng Gus bảo tất cả chỉ là trùng hợp. Bà Nana đổ tại tiệm bánh mới mở. Fizz thề là cậu chẳng hề lại gần cái gối xì hơi. Sau mười vụ, chỉ một điều rõ ràng: ai ở phố Maple cũng đang giấu gì đó, và phần lớn là bánh ngọt."
+     }
+    },
+    {
+     "UnlockCases": 20,
+     "Title": {
+      "en": "Chapter 2: The Great Bake-Off",
+      "vi": "Chương 2: Hội thi bánh"
+     },
+     "Text": {
+      "en": "The case files do not add up. Every victim was holding a ticket stub from the same place: the Maple Lane Annual Bake-Off. Ivy the Baker has won it eleven years in a row. Max the Chef has come second eleven years in a row. Mona the Critic judged all eleven, and Sid found the score sheets on a laptop that was \"definitely not hacked\".\n\nSomeone on this street would do anything to win. Next stop: the bake-off tent, and a very suspicious lemon drizzle.",
+      "vi": "Hồ sơ không khớp. Nạn nhân nào cũng cầm một cuống vé từ cùng một nơi: Hội thi Làm bánh thường niên phố Maple. Thợ bánh Ivy thắng mười một năm liền. Đầu bếp Max về nhì mười một năm liền. Nhà phê bình Mona chấm cả mười một lần, còn Sid tìm thấy bảng điểm trên một chiếc laptop \"tuyệt đối không bị hack\".\n\nCó người trên phố này sẵn sàng làm mọi thứ để thắng. Điểm đến tiếp theo: lều thi bánh, và một chiếc bánh chanh rất đáng ngờ."
+     }
+    }
+   ]
+  },
+  {
+   "StoryId": "story2",
+   "Name": {
+    "en": "Lighthouse Harbor",
+    "vi": "Bến Hải Đăng"
+   },
+   "Cover": "story2",
+   "Order": 2,
+   "UnlockCasesRequired": 20,
+   "IsExclusive": false,
+   "ProductId": "story_story2",
+   "ComingSoon": true
+  },
+  {
+   "StoryId": "story3",
+   "Name": {
+    "en": "Hollow Manor",
+    "vi": "Dinh Thự Vắng"
+   },
+   "Cover": "story3",
+   "Order": 3,
+   "UnlockCasesRequired": 20,
+   "IsExclusive": false,
+   "ProductId": "story_story3",
+   "ComingSoon": true
+  }
+ ]
+}

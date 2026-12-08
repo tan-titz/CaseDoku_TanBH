@@ -1,0 +1,341 @@
+key,en,vi
+# Game screen (S04)
+game.submit,SUBMIT,NỘP
+game.hard_case,HARD CASE,VỤ KHÓ
+game.tool.place,Place,Đặt
+game.tool.pencil,Pencil,Bút chì
+game.tool.mark,Mark,Đánh X
+game.tool.eraser,Eraser,Tẩy
+game.victim_tag,VICTIM,NẠN NHÂN
+# Leave dialog (S17)
+game.leave.title,Leave the case?,Rời vụ án?
+game.leave.body,Your board and timer will be lost.,Bàn chơi và đồng hồ sẽ mất.
+game.leave.ok,LEAVE,RỜI ĐI
+game.leave.cancel,KEEP PLAYING,CHƠI TIẾP
+game.leave.body_heart,"Your board and timer will be lost, and leaving costs 1 heart.","Bàn chơi và đồng hồ sẽ mất, và rời đi sẽ mất 1 tim."
+game.leave.ok_heart,LEAVE (-1 HEART),RỜI ĐI (-1 TIM)
+# Replay dialog (from the in-game menu)
+game.replay.title,Replay the case?,Chơi lại vụ án?
+game.replay.body_heart,"Your board and timer start over, and replaying costs 1 heart.","Bàn chơi và đồng hồ làm lại từ đầu, và chơi lại sẽ mất 1 tim."
+game.replay.ok_heart,REPLAY (-1 HEART),CHƠI LẠI (-1 TIM)
+# In-game menu (S14-G, gear in the top bar)
+game.menu.sound_play,SOUND & PLAY,ÂM THANH & CHƠI
+game.menu.help,HELP,TRỢ GIÚP
+game.menu.this_case,THIS CASE,VỤ ÁN NÀY
+game.menu.replay,Replay,Chơi lại
+game.menu.home,Home,Trang chủ
+game.menu.resume,RESUME,CHƠI TIẾP
+game.menu.case_line,Case #{0}  ·  {1}  ·  Clock paused at {2},Vụ #{0}  ·  {1}  ·  Dừng giờ ở {2}
+game.menu.daily_line,Daily  ·  {0}  ·  Clock paused at {1},Daily  ·  {0}  ·  Dừng giờ ở {1}
+game.menu.heart_note,"With suspects placed, Replay or Home costs <b><color=#C8473A>1 heart</color></b>.","Đã đặt người: Chơi lại hoặc Trang chủ sẽ mất <b><color=#C8473A>1 tim</color></b>."
+# Result screens (S09 Failed / S10 Solved)
+result.solved,SOLVED,ĐÃ PHÁ ÁN
+result.failed,FAILED,THẤT BẠI
+result.continue,CONTINUE,TIẾP TỤC
+result.try_again,TRY AGAIN,THỬ LẠI
+result.murderer_tag,MURDERER,HUNG THỦ
+result.case_closed,CASE CLOSED,ĐÃ KHÉP HỒ SƠ
+result.case_info,CASE {0} · {1},VỤ {0} · {1}
+result.xp_level,{0} mode,Độ khó {0}
+result.xp_time,Time {0},Thời gian {0}
+result.xp_solved,Case solved,Phá án
+result.xp_replay,Already solved,Đã phá trước đó
+result.xp_value,{0} XP,{0} XP
+result.rank_bar,{0} · {1} / {2} XP,{0} · {1} / {2} XP
+result.rank_bar_max,{0} · {1} XP,{0} · {1} XP
+result.rules_broken,Rules broken:,Luật bị vi phạm:
+# Plot (S19, S20)
+plot.title,{0} · THE PLOT,{0} · CỐT TRUYỆN
+plot.locked,Solve {0} cases to unlock,Phá {0} vụ để mở khóa
+plot.none,The plot of this story is on its way.,Cốt truyện của câu chuyện này sắp có.
+plot.close,CLOSE,ĐÓNG
+plot.new,NEW,MỚI
+newstory.title,NEW STORY UNLOCKED!,MỞ CÂU CHUYỆN MỚI!
+newstory.cases,{0} new cases,{0} vụ mới
+newstory.stamp,NEW CASE FILE,HỒ SƠ MỚI
+newstory.play,PLAY NOW,CHƠI NGAY
+newstory.later,Later,Để sau
+# Collection (S16, S22)
+collection.title,SUSPECT COLLECTION,BỘ SƯU TẬP NGHI PHẠM
+collection.count,{0} / {1},{0} / {1}
+collection.all,All,Tất cả
+collection.daily,Daily,Hằng ngày
+collection.locked,???,???
+collection.back,Back,Quay lại
+newsuspect.title,NEW SUSPECT!,NGHI PHẠM MỚI!
+newsuspect.number,NO. {0},SỐ {0}
+newsuspect.collection,COLLECTION,BỘ SƯU TẬP
+newsuspect.ok,OK,OK
+# Stats (S12)
+stats.overview,OVERVIEW,TỔNG QUAN
+stats.cases,cases solved,vụ đã phá
+stats.days,days played,ngày đã chơi
+stats.rank,rank,hạng
+stats.xp,XP,XP
+stats.streak,PLAY STREAK,CHUỖI NGÀY CHƠI
+stats.current,CURRENT,HIỆN TẠI
+stats.best,MAX,CAO NHẤT
+stats.activity,PLAY ACTIVITY,HOẠT ĐỘNG
+stats.performance,PERFORMANCE,TIẾN ĐỘ
+stats.progress,{0}/{1},{0}/{1}
+stats.day0,M,T2
+stats.day1,T,T3
+stats.day2,W,T4
+stats.day3,T,T5
+stats.day4,F,T6
+stats.day5,S,T7
+stats.day6,S,CN
+# Ranks (S10 bar, S23, Stats)
+rank.unranked,Unranked,Chưa xếp hạng
+rank.rookie,Rookie,Tân binh
+rank.detective,Detective,Thám tử
+rank.inspector,Inspector,Thanh tra
+rank.chief,Chief Inspector,Chánh thanh tra
+rank.legend,Legend,Huyền thoại
+rankup.title,RANK UP!,LÊN HẠNG!
+rankup.next,Next: {0} at {1} XP,Tiếp theo: {0} ở {1} XP
+rankup.top,The highest rank,Hạng cao nhất
+rankup.ok,OK,OK
+# Rules (Failed list)
+rule.row,Only one person per row.,Mỗi hàng chỉ có một người.
+rule.column,Only one person per column.,Mỗi cột chỉ có một người.
+rule.blocked,Nobody can stand on a blocking object.,Không ai đứng được trên đồ vật chặn ô.
+rule.victim,There must be exactly one other person in the Victim's room.,Phòng của nạn nhân phải có đúng một người khác.
+# Difficulty
+difficulty.easy,Easy,Dễ
+difficulty.medium,Medium,Vừa
+difficulty.hard,Hard,Khó
+# Bottom bar
+nav.stats,Stats,Thống kê
+nav.story,Story,Câu chuyện
+nav.home,Home,Nhà
+nav.daily,Daily,Hằng ngày
+nav.shop,Shop,Cửa hàng
+common.coming_soon,Coming soon,Sắp ra mắt
+# Home (S01)
+home.tagline,EVERY ROOM HAS A SECRET,PHÒNG NÀO CŨNG CÓ BÍ MẬT
+home.case_file,CASE FILE #{0},HỒ SƠ #{0}
+home.unsolved,UNSOLVED,CHƯA PHÁ
+home.suspects,SUSPECTS,NGHI PHẠM
+home.open_case,OPEN CASE,MỞ HỒ SƠ
+home.case_meta,{0} · {1}×{1},{0} · {1}×{1}
+home.all_solved,Every open case is solved. New cases are on the way.,Bạn đã phá hết các vụ đang mở. Vụ mới sắp tới.
+home.how_to_play,How to play,Cách chơi
+home.collection,Collection,Sưu tập
+home.no_ads,No Ads,Bỏ QC
+# Story and case select (S02 / S03)
+story.locked,Beat {0} {1} cases to unlock,Phá {0} vụ của {1} để mở khóa
+story.no_cases,No cases yet.,Chưa có vụ nào.
+story.coming_soon,A new story · coming soon,Truyện mới · sắp ra mắt
+story.coming_soon_stamp,COMING SOON,SẮP RA MẮT
+caseselect.next,NEXT,TIẾP
+# Settings (S14)
+settings.title,SETTINGS,CÀI ĐẶT
+settings.preferences,PREFERENCES,TÙY CHỈNH
+settings.language,Language,Ngôn ngữ
+settings.language_value,English,Tiếng Việt
+settings.sound,Sound effects,Âm thanh
+settings.haptics,Haptics,Rung
+settings.automark,Auto-mark ruled-out cells,Tự đánh X ô bị loại
+settings.learn,LEARN,HỌC CHƠI
+settings.how_to_play,How to play,Cách chơi
+settings.about,ABOUT,THÔNG TIN
+settings.version,Version,Phiên bản
+settings.upgrade,UPGRADE,NÂNG CẤP
+settings.remove_ads,Remove ads,Bỏ quảng cáo
+settings.restore,Restore purchases,Khôi phục giao dịch
+settings.owned,Owned,Đã mua
+settings.restored,Restored,Đã khôi phục
+settings.restore_failed,Try again,Thử lại
+# How to play (S05)
+howto.title,HOW TO PLAY,CÁCH CHƠI
+howto.1.title,One person per row and column,"Mỗi hàng, mỗi cột một người"
+howto.1.body,"Every row and every column holds <color=#C8473A><b>exactly one</b></color> person, the victim included. Place someone and the rest of their row and column is out.","Mỗi hàng và mỗi cột có <color=#C8473A><b>đúng một</b></color> người, tính cả nạn nhân. Đặt một người là cả hàng, cả cột đó hết chỗ."
+howto.2.title,Beside means side by side,Cạnh là sát cạnh
+howto.2.body,"<color=#C8473A><b>Beside</b></color> means the cell just above, below, left or right. <color=#C8473A><b>Diagonals do not count.</b></color>","<color=#C8473A><b>Cạnh</b></color> là ô ngay trên, dưới, trái hoặc phải. <color=#C8473A><b>Ô chéo không tính.</b></color>"
+howto.3.title,Walls block beside,Tường chặn chữ cạnh
+howto.3.body,"A cell on the other side of a wall is <color=#C8473A><b>not beside</b></color>, even when it touches.","Ô bên kia bức tường <color=#C8473A><b>không tính là cạnh</b></color>, dù nằm sát nhau."
+howto.4.title,With and alone,Cùng phòng và một mình
+howto.4.body,"<color=#C8473A><b>With</b></color> means in the same room, not necessarily side by side. <color=#C8473A><b>Alone</b></color> means nobody else is in that room.","<color=#C8473A><b>Cùng phòng</b></color> là ở chung một phòng, không cần đứng sát nhau. <color=#C8473A><b>Một mình</b></color> là trong phòng không còn ai khác."
+howto.5.title,Furniture,Đồ đạc
+howto.5.body,"Rugs and doormats are <color=#C8473A><b>floor</b></color>. Chairs, sofas, beds and benches are <color=#C8473A><b>seats</b></color>: people can sit there. Anything else <color=#C8473A><b>blocks its cell</b></color>.","Thảm là <color=#C8473A><b>sàn</b></color>. Ghế, sofa, giường, ghế băng là <color=#C8473A><b>chỗ ngồi</b></color>: đặt người lên được. Đồ khác <color=#C8473A><b>chặn ô</b></color>."
+howto.6.title,Find the murderer,Tìm hung thủ
+howto.6.body,"The victim is already on the board. When every clue fits, <color=#C8473A><b>only one layout is left</b></color>, and the murderer is <color=#C8473A><b>the only other person in the victim’s room</b></color>.","Nạn nhân đã nằm sẵn trên bàn. Khi mọi manh mối đều đúng thì <color=#C8473A><b>chỉ còn một cách xếp</b></color>, và hung thủ là <color=#C8473A><b>người duy nhất ở cùng phòng với nạn nhân</b></color>."
+howto.7.title,"Above, below, left, right","Trên, dưới, trái, phải"
+howto.7.body,"<color=#C8473A><b>Above Bram</b></color> means in <color=#C8473A><b>any row higher up</b></color>, not only the row just above. Below, left and right work the same way.","<color=#C8473A><b>Phía trên Bram</b></color> là ở <color=#C8473A><b>bất kỳ hàng nào cao hơn</b></color>, không chỉ hàng ngay trên. Dưới, trái, phải cũng vậy."
+howto.8.title,Row and column numbers,"Số hàng, số cột"
+howto.8.body,"<color=#C8473A><b>Row 1</b></color> is the top row and <color=#C8473A><b>column 1</b></color> the left one. Here Dot is in row 2, column 3.","<color=#C8473A><b>Hàng 1</b></color> là hàng trên cùng, <color=#C8473A><b>cột 1</b></color> là cột bên trái. Ở đây Dot ở hàng 2, cột 3."
+howto.9.title,Corners and outer walls,Góc phòng và tường ngoài
+howto.9.body,"A <color=#C8473A><b>corner of the room</b></color> has a wall on two sides, and the board’s edge counts as a wall. An <color=#C8473A><b>outer wall</b></color> is the edge of the board only.","<color=#C8473A><b>Góc phòng</b></color> là ô có tường ở hai phía, mép bàn cũng tính là tường. <color=#C8473A><b>Tường ngoài</b></color> chỉ là mép bàn."
+howto.10.title,The victim counts,Nạn nhân cũng là một người
+howto.10.body,"When a clue counts people in a room, <color=#C8473A><b>the victim counts too</b></color>: this Kitchen has 2 people, so Dot was with exactly one other person.","Câu nào đếm người trong phòng thì <color=#C8473A><b>tính cả nạn nhân</b></color>: Bếp này có 2 người, nên Dot ở cùng đúng một người khác."
+howto.11.title,Indoors and outdoors,Trong nhà và ngoài trời
+howto.11.body,"Gardens, courtyards, jetties and pools are <color=#C8473A><b>outdoors</b></color>. Every other room is <color=#C8473A><b>indoors</b></color>.","Vườn, sân trong, cầu tàu và hồ bơi là <color=#C8473A><b>ngoài trời</b></color>. Mọi phòng khác là <color=#C8473A><b>trong nhà</b></color>."
+howto.12.title,Case tools,Công cụ
+howto.12.body,<color=#C8473A><b>Place</b></color> puts someone in a cell. <color=#C8473A><b>Pencil</b></color> notes who might be there. <color=#C8473A><b>Mark</b></color> rules a cell out. <color=#C8473A><b>Eraser</b></color> clears a cell. Or <color=#C8473A><b>drag a chip</b></color> straight onto a cell.,<color=#C8473A><b>Đặt</b></color> đưa một người vào ô. <color=#C8473A><b>Bút chì</b></color> ghi ai có thể ở đó. <color=#C8473A><b>Đánh X</b></color> loại một ô. <color=#C8473A><b>Tẩy</b></color> xóa sạch một ô. Hoặc <color=#C8473A><b>kéo chip</b></color> thả thẳng vào ô.
+howto.floor,Floor,Sàn
+howto.seat,Seat,Chỗ ngồi
+howto.block,Blocked,Chặn ô
+# Loading (S00)
+loading.status,Opening case files…,Đang mở hồ sơ…
+# Hearts (header, S08, Failed)
+header.heart_next,+1 in {0},+1 sau {0}
+hearts.title,HEARTS,TIM
+hearts.title_out,OUT OF HEARTS,HẾT TIM
+hearts.next,Next heart in {0},Tim tiếp theo sau {0}
+hearts.full_in,Full in {0},Đầy sau {0}
+hearts.full,Your hearts are full,Tim đã đầy
+hearts.ad,+1 HEART,+1 TIM
+hearts.ads_left,{0}/{1} today,{0}/{1} hôm nay
+hearts.close,Close,Đóng
+hints.title,NO HINTS LEFT,HẾT HINT
+hints.body,"Get one hint now, or stock up for later.","Nhận 1 hint ngay, hoặc mua sẵn để dành."
+hints.or_buy,Or buy hints,Hoặc mua hint
+hints.word,HINTS,HINT
+hearts.refill,Refill hearts,Nạp đầy tim
+hearts.unlimited_1h,Unlimited 1 hour,Tim vô hạn 1 giờ
+hearts.unlimited_24h,Unlimited 24 hours,Tim vô hạn 24 giờ
+hints.ad,1 HINT,1 HINT
+hints.ad_note,Watch an ad,Xem quảng cáo
+hints.not_now,Not now,Để sau
+result.heart_lost,-1 heart,-1 tim
+result.hearts_left,{0} hearts left,Còn {0} tim
+# Test ad (until the ad SDK)
+ad.title,TEST AD,QUẢNG CÁO THỬ
+ad.rewarded,Rewarded · {0},Có thưởng · {0}
+ad.interstitial,Between cases · {0},Xen giữa màn · {0}
+ad.note,Stands in for a real ad until the ad SDK is added.,Thay cho quảng cáo thật tới khi gắn SDK quảng cáo.
+ad.close,Close,Đóng
+ad.skip,Skip (no reward),Bỏ qua (không thưởng)
+# Shop (S11)
+shop.remove_ads,Remove ads,Bỏ QC
+shop.stories,STORIES,CÂU CHUYỆN
+shop.exclusive,EXCLUSIVE,ĐỘC QUYỀN
+shop.unlock,Unlock {0},Mở khóa {0}
+shop.hint_packs,HINT PACKS,GÓI HINT
+shop.hint_ad,Watch an ad to get 2 hints,Xem quảng cáo nhận 2 hint
+shop.hints,HINTS,HINT
+shop.popular,POPULAR,PHỔ BIẾN
+shop.best_value,BEST VALUE,HỜI NHẤT
+shop.hearts,HEARTS,TIM
+shop.refill,Refill,Nạp đầy
+shop.hour,1 hour,1 giờ
+shop.day,24 hours,24 giờ
+shop.starter,STARTER PACK,GÓI KHỞI ĐẦU
+shop.starter_tag,ONE TIME,CHỈ 1 LẦN
+shop.starter_once,Hints plus unlimited hearts. One per player.,Hint kèm tim vô hạn. Mỗi người mua 1 lần.
+shop.unlimited_hearts,UNLIMITED HEARTS,TIM VÔ HẠN
+# Daily (S13 tab, S01 card, S21 reward)
+daily.title,DAILY CHALLENGE,THỬ THÁCH NGÀY
+daily.today,Today: {0} · {1}×{1},Hôm nay: {0} · {1}×{1}
+daily.play,PLAY,CHƠI
+daily.streak,DAILY STREAK,CHUỖI NGÀY
+daily.day,Day {0},Ngày {0}
+daily.today_tag,TODAY,HÔM NAY
+daily.tile_unlimited,{0}h,{0} giờ
+daily.done_next,Done for today. Next in {0},Xong hôm nay. Thử thách mới sau {0}
+daily.done,DONE,XONG
+daily.day_streak,day streak,ngày liên tiếp
+daily.streak_line,Streak {0}/{1} · +{2} hints,Chuỗi {0}/{1} · +{2} hint
+daily.everyone,Everyone,Mọi người
+daily.board_heading,TODAY · SOLVE TIME,HÔM NAY · THỜI GIAN GIẢI
+daily.board_you,You,Bạn
+daily.board_online,Fastest solvers of today's Daily.,Những người giải nhanh nhất hôm nay.
+daily.board_empty,No times yet today. Be the first!,Hôm nay chưa ai giải. Hãy là người đầu tiên!
+daily.board_offline,Your time today. The online leaderboard is coming soon.,Thời gian của bạn hôm nay. Bảng xếp hạng online sắp ra mắt.
+daily.board_offline_none,Solve today's Daily to set your time. The online leaderboard is coming soon.,Giải thử thách hôm nay để có thời gian. Bảng xếp hạng online sắp ra mắt.
+daily.board_failed,Couldn't load the leaderboard.,Không tải được bảng xếp hạng.
+daily.none,No Daily case today,Hôm nay chưa có thử thách
+daily.reward_title,DAILY COMPLETE!,XONG THỬ THÁCH!
+daily.reward_day,Day {0} of {1},Ngày {0}/{1}
+daily.reward_hints,+{0} hints,+{0} hint
+daily.reward_unlimited,Unlimited {0}h,Tim vô hạn {0} giờ
+daily.reward_next,Come back tomorrow for day {0}.,Mai quay lại để nhận quà ngày {0}.
+daily.reward_cycle,Streak {0} · a new cycle starts tomorrow,Chuỗi {0} · mai bắt đầu vòng mới
+daily.claim,CLAIM,NHẬN
+daily.date,"{0}, {1} {2}","{0}, {2}/{3}"
+daily.short_date,{0} {1},{1}/{2}
+result.daily_info,{0} · {1},{0} · {1}
+weekday.0,Sunday,Chủ Nhật
+weekday.1,Monday,Thứ Hai
+weekday.2,Tuesday,Thứ Ba
+weekday.3,Wednesday,Thứ Tư
+weekday.4,Thursday,Thứ Năm
+weekday.5,Friday,Thứ Sáu
+weekday.6,Saturday,Thứ Bảy
+month.1,Jan,Th1
+month.2,Feb,Th2
+month.3,Mar,Th3
+month.4,Apr,Th4
+month.5,May,Th5
+month.6,Jun,Th6
+month.7,Jul,Th7
+month.8,Aug,Th8
+month.9,Sep,Th9
+month.10,Oct,Th10
+month.11,Nov,Th11
+month.12,Dec,Th12
+common.ok,OK,OK
+ad.not_available,Ad not available,Chưa có quảng cáo
+ad.none_title,No ad right now,Chưa có quảng cáo
+ad.none_body,There is no ad to watch right now. Please try again in a moment.,Lúc này chưa có quảng cáo để xem. Bạn thử lại sau ít phút nhé.
+buy.failed_title,Purchase failed,Mua không thành công
+buy.failed_body,You were not charged. Please try again.,Bạn chưa bị trừ tiền. Hãy thử lại.
+buy.declined_body,Your payment was declined. You were not charged.,Thanh toán bị từ chối. Bạn chưa bị trừ tiền.
+buy.invalid_body,"We could not verify this purchase, so it was not completed.",Không xác minh được giao dịch này nên giao dịch chưa hoàn tất.
+buy.pending_title,Purchase pending,Đang chờ duyệt
+buy.pending_body,Your purchase is waiting for approval. It will arrive as soon as it is confirmed.,Giao dịch đang chờ duyệt. Món hàng sẽ tới ngay khi được xác nhận.
+buy.owned_title,Already yours,Đã sở hữu
+buy.owned_body,"You already own this, so it has been restored.",Bạn đã sở hữu món này nên game đã khôi phục lại.
+buy.store_title,Store unavailable,Cửa hàng chưa sẵn sàng
+buy.store_body,Can't reach the store right now. Check your connection and try again.,Chưa kết nối được cửa hàng. Kiểm tra mạng rồi thử lại nhé.
+buy.busy_title,Please wait,Vui lòng chờ
+buy.busy_body,Another purchase is still in progress.,Một giao dịch khác vẫn đang xử lý.
+buy.unavailable_title,Not available,Chưa mua được
+buy.unavailable_body,This item can't be bought right now.,Món này hiện chưa mua được.
+settings.tutorial,Tutorial,Hướng dẫn
+tutorial.header,How to play,Cách chơi
+tutorial.counter,{0} / {1},{0} / {1}
+tutorial.next,NEXT,TIẾP
+tutorial.done,DONE,XONG
+tutorial.1.title,A murder to solve,Một vụ án cần phá
+tutorial.1.body,Someone killed the <b>Victim</b>! Each person gives a clue about where they were. Place everyone correctly and unmask the <b>Murderer</b>.,Có người đã giết <b>Nạn nhân</b>! Mỗi người cho một manh mối về chỗ họ đứng. Đặt mọi người vào đúng ô để lật mặt <b>Hung thủ</b>.
+tutorial.1.clue,<b>Lou</b> was beside a <i>plant</i>.,<b>Lou</b> đứng cạnh <i>chậu cây</i>.
+tutorial.2.title,"One each, no sharing","Mỗi hàng, mỗi cột một người"
+tutorial.2.body,"Everyone stood somewhere different: <b>no two share a row or a column</b>, and the victim counts too.","Mỗi người đứng một chỗ: <b>không ai chung hàng hay chung cột</b>, tính cả nạn nhân."
+tutorial.3.title,Beside is not diagonal,Cạnh không tính chéo
+tutorial.3.body,"Beside the plant means the cell directly <b>above, below, left or right</b> of it, never diagonal.","Cạnh chậu cây là ô ngay <b>trên, dưới, trái hoặc phải</b> của nó, không bao giờ là ô chéo."
+tutorial.4.title,Walls block beside,Tường chặn chữ cạnh
+tutorial.4.body,"A cell on the other side of a wall <b>is not beside</b>, even when it touches.","Ô bên kia bức tường <b>không tính là cạnh</b>, dù nằm sát nhau."
+tutorial.5.title,"Rugs, seats and furniture","Thảm, chỗ ngồi và đồ đạc"
+tutorial.5.body,"Rugs and doormats are <b>floor</b>. Chairs, sofas, beds and benches are <b>seats</b>: someone can sit there. Other furniture <b>blocks its cell</b>.","Thảm là <b>sàn</b>. Ghế, sofa, giường, ghế băng là <b>chỗ ngồi</b>: đặt người lên được. Đồ khác <b>chặn ô</b>."
+tutorial.6.title,One solution,Chỉ một lời giải
+tutorial.6.body,"When every clue fits, <b>only one layout remains</b>. The murderer is the one sharing the victim’s room.",Khi mọi manh mối đều đúng thì <b>chỉ còn một cách xếp</b>. Hung thủ là người ở cùng phòng với nạn nhân.
+tutorial.7.title,The clue notebook,Sổ manh mối
+tutorial.7.body,Tap someone’s chip and <b>their clues light up</b>. A clue is crossed out once everyone it names is on the board. <b>Crossed out does not mean right</b>: check before you submit.,Bấm chip của một người thì <b>manh mối của họ sáng lên</b>. Câu được gạch khi mọi người trong câu đã lên bàn. <b>Gạch rồi chưa chắc đã đúng</b>: tự kiểm lại trước khi nộp.
+tutorial.7.row1,<b>Victim</b> was alone with someone.,<b>Nạn nhân</b> ở riêng với một người.
+tutorial.7.row2,<b>Dot</b> was in the <b>Library</b>.,<b>Dot</b> ở trong <b>Thư viện</b>.
+tutorial.7.row3,<b>Bram</b> was with <b>Fizz</b>.,<b>Bram</b> ở cùng phòng với <b>Fizz</b>.
+tutorial.8.title,Use the case tools,Dùng công cụ
+tutorial.8.body,<b>Place</b> puts someone in a cell. <b>Pencil</b> notes who might be there. <b>Mark</b> crosses a cell out. <b>Eraser</b> clears a cell. Or <b>drag a chip</b> straight onto a cell.,<b>Đặt</b> đưa một người vào ô. <b>Bút chì</b> ghi ai có thể ở đó. <b>Đánh X</b> loại một ô. <b>Tẩy</b> xóa sạch một ô. Hoặc <b>kéo chip</b> thả thẳng vào ô.
+tutorial.9.title,Hearts,Tim
+tutorial.9.body,"A wrong Submit costs <b>1 heart</b>, and so does leaving a case once someone is on the board. Hearts refill <b>one every 15 minutes</b>.","Nộp sai mất <b>1 tim</b>, thoát giữa ván khi bàn đã có người cũng vậy. Tim hồi <b>1 tim mỗi 15 phút</b>."
+tutorial.9.refill,+1 in 14:59,+1 sau 14:59
+# Guided first case (F01)
+guide.tap,Tap to continue,Chạm để tiếp tục
+guide.victim,"A neighbour was found here, on the rug. The murderer is someone in this house!","Một người hàng xóm được tìm thấy ở đây, trên tấm thảm. Hung thủ là một người trong nhà này!"
+guide.notebook,Each suspect left one clue about where they were. <b>Every clue is true.</b>,Mỗi nghi phạm để lại một manh mối về chỗ họ đứng. <b>Mọi manh mối đều đúng.</b>
+guide.bram.chip,Let's start with <b>Bram</b>. Tap Bram's chip.,Bắt đầu với <b>Bram</b>. Bấm vào chip của Bram.
+guide.bram.clue,<b>Bram</b> was sitting on the sofa. There is only one sofa in the house.,<b>Bram</b> ngồi trên sofa. Cả nhà chỉ có một chiếc sofa.
+guide.bram.cell,So Bram is on that sofa. Tap it to place Bram.,Vậy Bram ở đúng chiếc sofa đó. Chạm vào để đặt Bram.
+guide.rows,No two people share a row or a column. The <b>X</b>'s mark the cells now ruled out.,Không ai đứng chung hàng hay chung cột. Dấu <b>X</b> đánh dấu các ô đã bị loại.
+guide.fizz.chip,"Next, <b>Fizz</b>. Tap Fizz's chip.",Tiếp theo là <b>Fizz</b>. Bấm vào chip của Fizz.
+guide.fizz.cell,"Fizz was on the bed, and there is only one bed. Tap it.","Fizz ngồi trên giường, mà nhà chỉ có một chiếc giường. Chạm vào nó."
+guide.dot.chip,Now <b>Dot</b>. Tap Dot's chip.,Giờ đến <b>Dot</b>. Bấm vào chip của Dot.
+guide.dot.clue,"Dot was beside the fridge. <b>Beside</b> means just above, below, left or right, never diagonal.","Dot đứng cạnh tủ lạnh. <b>Cạnh</b> là ô ngay trên, dưới, trái hoặc phải, không tính ô chéo."
+guide.dot.cell,Only one cell beside the fridge has no X. Tap it.,Cạnh tủ lạnh chỉ còn một ô không bị X. Chạm vào ô đó.
+guide.nana.chip,Last one: <b>Nana</b>. Tap Nana's chip.,Người cuối: <b>Nana</b>. Bấm vào chip của Nana.
+guide.nana.cell,"Nana was with Dot, so in the Kitchen. Only one Kitchen cell is left. Tap it.","Nana ở cùng phòng với Dot, tức là trong Bếp. Bếp chỉ còn một ô trống. Chạm vào ô đó."
+guide.alone,The victim was alone with someone: the <b>murderer</b> is the only other person in the victim's room.,Nạn nhân ở riêng với một người: <b>hung thủ</b> là người duy nhất ở cùng phòng với nạn nhân.
+guide.murderer,Only Bram is in the Parlor with the victim. <b>Bram is the murderer!</b>,Chỉ có Bram ở Phòng khách cùng nạn nhân. <b>Bram là hung thủ!</b>
+guide.submit,Everyone is in place. Tap <b>SUBMIT</b> to close the case.,Mọi người đã vào chỗ. Bấm <b>NỘP</b> để khép lại vụ án.

@@ -1,0 +1,29 @@
+{
+    "name": "CaseDoku.UnityIap",
+    "rootNamespace": "CaseDoku.UnityIap",
+    "references": [
+        "CaseDoku.Core",
+        "Unity.Purchasing",
+        "Unity.Purchasing.Stores",
+        "Unity.Purchasing.SecurityCore",
+        "Unity.Purchasing.Security",
+        "Unity.Purchasing.SecurityStub"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "CASEDOKU_UNITY_IAP"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.purchasing",
+            "expression": "5.0.0",
+            "define": "CASEDOKU_UNITY_IAP"
+        }
+    ],
+    "noEngineReferences": false
+}

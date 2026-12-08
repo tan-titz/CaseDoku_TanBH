@@ -1,0 +1,32 @@
+{
+  "note": "Story 1 (Next Door) item pack 2, generated 2026-12-02 with Figma AI (gemini-3.1-flash-image). Raw 1024 on chroma bg in items2_raw/, keyed 512 RGBA in items2/ (tools/chroma_key.py). Not in Unity yet. Type = suggested CellType for Catalog.cs; rooms = Themes.cs room kinds to add it to. Figma page 'Story 1 · Item pack 2'.",
+  "items": [
+    {"id": "cake",         "type": "Block", "en": "party cake",        "vi": "bánh kem",         "rooms": ["Kitchen", "Dining Room"]},
+    {"id": "buffet",       "type": "Block", "en": "buffet table",      "vi": "bàn tiệc",         "rooms": ["Dining Room", "Courtyard", "Pool"]},
+    {"id": "balloons",     "type": "Block", "en": "balloons",          "vi": "chùm bóng bay",    "rooms": ["Parlor", "Lounge", "Hall"]},
+    {"id": "gifts",        "type": "Block", "en": "pile of presents",  "vi": "đống quà",         "rooms": ["Parlor", "Lounge", "Nursery"]},
+    {"id": "gramophone",   "type": "Block", "en": "gramophone",        "vi": "máy hát",          "rooms": ["Parlor", "Music Room", "Lounge"]},
+    {"id": "coatrack",     "type": "Block", "en": "coat rack",         "vi": "cây treo áo",      "rooms": ["Hall"]},
+    {"id": "mirror",       "type": "Block", "en": "standing mirror",   "vi": "gương đứng",       "rooms": ["Bedroom", "Hall"]},
+    {"id": "sink",         "type": "Block", "en": "sink",              "vi": "bồn rửa",          "rooms": ["Bathroom", "Laundry"]},
+    {"id": "hutch",        "type": "Block", "en": "china cabinet",     "vi": "tủ chén",          "rooms": ["Dining Room", "Kitchen"]},
+    {"id": "easel",        "type": "Block", "en": "easel",             "vi": "giá vẽ",           "rooms": ["Gallery", "Attic", "Sunroom"]},
+    {"id": "globe",        "type": "Block", "en": "globe",             "vi": "quả địa cầu",      "rooms": ["Study", "Library", "Office"]},
+    {"id": "safe",         "type": "Block", "en": "safe",              "vi": "két sắt",          "rooms": ["Office", "Study"]},
+    {"id": "winerack",     "type": "Block", "en": "wine rack",         "vi": "kệ rượu",          "rooms": ["Cellar", "Dining Room"]},
+    {"id": "fireplace",    "type": "Block", "en": "fireplace",         "vi": "lò sưởi",          "rooms": ["Parlor", "Library", "Hall"]},
+    {"id": "birdbath",     "type": "Block", "en": "birdbath",          "vi": "bồn tắm chim",     "rooms": ["Garden", "Courtyard"]},
+    {"id": "mailbox",      "type": "Block", "en": "mailbox",           "vi": "hòm thư",          "rooms": ["Garden"]},
+    {"id": "doghouse",     "type": "Block", "en": "dog house",         "vi": "chuồng chó",       "rooms": ["Garden"]},
+    {"id": "birdcage",     "type": "Block", "en": "birdcage",          "vi": "lồng chim",        "rooms": ["Sunroom", "Parlor"]},
+    {"id": "bicycle",      "type": "Block", "en": "bicycle",           "vi": "xe đạp",           "rooms": ["Garage"]},
+    {"id": "flamingo",     "type": "Seat",  "en": "flamingo float",    "vi": "phao hồng hạc",    "rooms": ["Pool"]},
+    {"id": "hammock",      "type": "Seat",  "en": "hammock",           "vi": "võng",             "rooms": ["Garden", "Pool", "Sunroom"]},
+    {"id": "deckchair",    "type": "Seat",  "en": "deck chair",        "vi": "ghế xếp",          "rooms": ["Pool", "Jetty", "Garden"]},
+    {"id": "rockinghorse", "type": "Seat",  "en": "rocking horse",     "vi": "ngựa bập bênh",    "rooms": ["Nursery", "Attic"]},
+    {"id": "chaise",       "type": "Seat",  "en": "chaise longue",     "vi": "ghế dài",          "rooms": ["Library", "Gallery", "Bedroom"]},
+    {"id": "petbed",       "type": "Floor", "en": "pet bed",           "vi": "ổ thú cưng",       "rooms": ["Hall", "Parlor", "Laundry"]},
+    {"id": "playmat",      "type": "Floor", "en": "play mat",          "vi": "thảm xốp",         "rooms": ["Nursery", "Home Gym"]},
+    {"id": "kiddiepool",   "type": "Floor", "en": "paddling pool",     "vi": "bể bơi phao",      "rooms": ["Garden", "Pool"]}
+  ]
+}

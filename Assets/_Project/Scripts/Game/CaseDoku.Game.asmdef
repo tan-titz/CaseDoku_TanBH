@@ -1,0 +1,21 @@
+{
+    "name": "CaseDoku.Game",
+    "rootNamespace": "CaseDoku.Game",
+    "references": [
+        "CaseDoku.Core",
+        "CaseDoku.UI",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "DOTween.Modules",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

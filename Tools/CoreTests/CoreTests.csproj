@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Tests for CaseDoku.Core and the generator, compiled straight from the Unity sources (Core has no engine references).
+       Rules/, App/, LevelEditor/: the code, on frozen case copies in Fixtures/. ShippedData/: the game's real data files.
+       Run from the repo root: dotnet test Tools/CoreTests   (code only: with the test filter FullyQualifiedName!~ShippedData) -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Assets/_Project/Scripts/Core/**/*.cs" />
+    <Compile Include="../../Assets/_Project/Dev/LevelGen/**/*.cs" />
+    <!-- Frozen case copies for the unit tests (Support/TestData.cs). -->
+    <None Include="Fixtures/*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+</Project>
