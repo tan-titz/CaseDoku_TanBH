@@ -30,6 +30,7 @@ namespace CaseDoku.Core
         public List<AdCount> AdCounts = new List<AdCount>(); // rewarded ads watched today, per placement (AdsService)
         public int SubmitsSinceInterstitial;                 // A04 (AdsService)
         public bool TutorialSeen;                            // the guided first case is solved (F01; version 3)
+        public bool MoveTipSeen;                             // the one-time "drag people on the board" tip was shown
         public SavedBoard Unfinished = new SavedBoard();     // the case open when the app went away (ResumeService)
         public List<CaseTries> Tries = new List<CaseTries>(); // times each case was started afresh, for analytics (CaseProgressService)
         public string DailyTimeDay = "";   // local date of DailyTimeSeconds (OfflineLeaderboardService)

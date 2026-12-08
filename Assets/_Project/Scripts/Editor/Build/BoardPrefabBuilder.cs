@@ -78,6 +78,7 @@ public static class BoardPrefabBuilder
 
         Wire(view, "_floor", floor);
         Wire(view, "_hover", hover.gameObject);
+        Wire(view, "_hoverFrame", hoverFrame);
         Wire(view, "_rug", rug);
         Wire(view, "_item", item);
         Wire(view, "_mark", mark);

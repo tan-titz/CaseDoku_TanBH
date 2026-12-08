@@ -185,9 +185,11 @@ public static class UiKit
         group.interactable = false;
 
         TextMeshProUGUI text = AddText("Text", pill.transform, FontRole.BodyBold, 30, T.colors.surface, TextAlignmentOptions.Center);
+        var textSize = text.gameObject.AddComponent<LayoutElement>(); // ToastView caps a long line's width
         var view = pill.gameObject.AddComponent<ToastView>();
         Wire(view, "_group", group);
         Wire(view, "_text", text);
+        Wire(view, "_textSize", textSize);
         pill.gameObject.SetActive(false);
         return view;
     }

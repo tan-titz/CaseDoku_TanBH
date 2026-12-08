@@ -94,6 +94,33 @@ namespace CaseDoku.Tests
         }
 
         [Fact]
+        public void DraggingSomeoneOnTheBoardMovesThemOrSwapsWithAnotherSuspect()
+        {
+            PuzzleState s = NewGame();
+            var a = new Pos(0, 3);
+            var b = new Pos(4, 4);
+            Assert.Equal(ActionResult.Nothing, s.Move("dot", b));          // not on the board yet
+            s.Place("dot", a);
+            Assert.Equal(ActionResult.Nothing, s.Move("dot", a));          // dropped where they stand
+            Assert.Equal(ActionResult.Done, s.Move("dot", b));             // to a free cell
+            Assert.Equal("dot", s.PersonAt(b));
+            Assert.Null(s.PersonAt(a));
+
+            s.Place("nana", a);
+            Assert.Equal(ActionResult.Swapped, s.Move("dot", a));          // onto nana: they trade cells
+            Assert.Equal("dot", s.PersonAt(a));
+            Assert.Equal("nana", s.PersonAt(b));
+            s.Undo();                                                      // one step back undoes the whole swap
+            Assert.Equal("nana", s.PersonAt(a));
+            Assert.Equal("dot", s.PersonAt(b));
+
+            Assert.Equal(ActionResult.Occupied, s.Move("dot", new Pos(2, 1))); // the victim never moves
+            Assert.Equal(ActionResult.Blocked, s.Move("dot", new Pos(0, 2)));  // fridge
+            Assert.Equal(ActionResult.Nothing, s.Move("basil", a));            // nor can the victim be dragged
+            Assert.Equal("basil", s.PersonAt(new Pos(2, 1)));
+        }
+
+        [Fact]
         public void UndoRestoresTheBoard()
         {
             PuzzleState s = NewGame();

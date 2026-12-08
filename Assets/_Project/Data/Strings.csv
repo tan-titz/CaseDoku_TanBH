@@ -7,6 +7,7 @@ game.tool.pencil,Pencil,Bút chì
 game.tool.mark,Mark,Đánh X
 game.tool.eraser,Eraser,Tẩy
 game.eraser_on,Eraser is on,Đang ở chế độ Tẩy
+game.move_tip,"Tip: drag someone on the board to move them, or drop them on another person to swap.","Mẹo: kéo người trên bàn để dời chỗ, thả lên người khác để đổi chỗ."
 game.victim_tag,VICTIM,NẠN NHÂN
 # Leave dialog (S17)
 game.leave.title,Leave the case?,Rời vụ án?
@@ -173,7 +174,7 @@ howto.10.body,"When a clue counts people in a room, <color=#C8473A><b>the victim
 howto.11.title,Indoors and outdoors,Trong nhà và ngoài trời
 howto.11.body,"Gardens, courtyards, jetties and pools are <color=#C8473A><b>outdoors</b></color>. Every other room is <color=#C8473A><b>indoors</b></color>.","Vườn, sân trong, cầu tàu và hồ bơi là <color=#C8473A><b>ngoài trời</b></color>. Mọi phòng khác là <color=#C8473A><b>trong nhà</b></color>."
 howto.12.title,Case tools,Công cụ
-howto.12.body,<color=#C8473A><b>Place</b></color> puts someone in a cell. <color=#C8473A><b>Pencil</b></color> notes who might be there. <color=#C8473A><b>Mark</b></color> rules a cell out. <color=#C8473A><b>Eraser</b></color> clears a cell. Or <color=#C8473A><b>drag a chip</b></color> straight onto a cell.,<color=#C8473A><b>Đặt</b></color> đưa một người vào ô. <color=#C8473A><b>Bút chì</b></color> ghi ai có thể ở đó. <color=#C8473A><b>Đánh X</b></color> loại một ô. <color=#C8473A><b>Tẩy</b></color> xóa sạch một ô. Hoặc <color=#C8473A><b>kéo chip</b></color> thả thẳng vào ô.
+howto.12.body,"<color=#C8473A><b>Place</b></color> puts someone in a cell. <color=#C8473A><b>Pencil</b></color> notes who might be there. <color=#C8473A><b>Mark</b></color> rules a cell out. <color=#C8473A><b>Eraser</b></color> clears a cell. <color=#C8473A><b>Drag a chip</b></color> onto a cell, or <color=#C8473A><b>drag someone on the board</b></color> to move them; drop them on another person to swap.","<color=#C8473A><b>Đặt</b></color> đưa một người vào ô. <color=#C8473A><b>Bút chì</b></color> ghi ai có thể ở đó. <color=#C8473A><b>Đánh X</b></color> loại một ô. <color=#C8473A><b>Tẩy</b></color> xóa sạch một ô. <color=#C8473A><b>Kéo chip</b></color> thả vào ô, hoặc <color=#C8473A><b>kéo người trên bàn</b></color> để dời chỗ; thả lên người khác là đổi chỗ."
 howto.floor,Floor,Sàn
 howto.seat,Seat,Chỗ ngồi
 howto.block,Blocked,Chặn ô
@@ -318,7 +319,7 @@ tutorial.7.row1,<b>Victim</b> was alone with someone.,<b>Nạn nhân</b> ở ri�
 tutorial.7.row2,<b>Dot</b> was in the <b>Library</b>.,<b>Dot</b> ở trong <b>Thư viện</b>.
 tutorial.7.row3,<b>Bram</b> was with <b>Fizz</b>.,<b>Bram</b> ở cùng phòng với <b>Fizz</b>.
 tutorial.8.title,Use the case tools,Dùng công cụ
-tutorial.8.body,<b>Place</b> puts someone in a cell. <b>Pencil</b> notes who might be there. <b>Mark</b> crosses a cell out. <b>Eraser</b> clears a cell. Or <b>drag a chip</b> straight onto a cell.,<b>Đặt</b> đưa một người vào ô. <b>Bút chì</b> ghi ai có thể ở đó. <b>Đánh X</b> loại một ô. <b>Tẩy</b> xóa sạch một ô. Hoặc <b>kéo chip</b> thả thẳng vào ô.
+tutorial.8.body,"<b>Place</b> puts someone in a cell. <b>Pencil</b> notes who might be there. <b>Mark</b> crosses a cell out. <b>Eraser</b> clears a cell. <b>Drag a chip</b> onto a cell, or <b>drag someone on the board</b> to move them; drop them on another person to swap.","<b>Đặt</b> đưa một người vào ô. <b>Bút chì</b> ghi ai có thể ở đó. <b>Đánh X</b> loại một ô. <b>Tẩy</b> xóa sạch một ô. <b>Kéo chip</b> thả vào ô, hoặc <b>kéo người trên bàn</b> để dời chỗ; thả lên người khác là đổi chỗ."
 tutorial.9.title,Hearts,Tim
 tutorial.9.body,"A wrong Submit costs <b>1 heart</b>, and so does leaving a case once someone is on the board. Hearts refill <b>one every 15 minutes</b>.","Nộp sai mất <b>1 tim</b>, thoát giữa ván khi bàn đã có người cũng vậy. Tim hồi <b>1 tim mỗi 15 phút</b>."
 tutorial.9.refill,+1 in 14:59,+1 sau 14:59

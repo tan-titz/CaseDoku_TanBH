@@ -12,7 +12,8 @@ namespace CaseDoku.Core
         Occupied,   // Place on a cell that already holds someone (no overwrite, G-rule)
         Blocked,    // Place on a blocking object (L04)
         Removed,    // Place on the selected person's own cell took them back off (G20)
-        EmptyCell   // Eraser on a blank cell: nothing there to erase (the screen says the Eraser is on)
+        EmptyCell,  // Eraser on a blank cell: nothing there to erase (the screen says the Eraser is on)
+        Swapped     // a person dragged on the board onto another suspect: the two traded cells
     }
 
     // One play-through of a case: placements, pencil notes, player X marks and undo.
@@ -125,6 +126,22 @@ namespace CaseDoku.Core
             _marks.Remove(p);
             Changed?.Invoke();
             return ActionResult.Done;
+        }
+
+        // A person dragged across the board (G33, board drag). To a free cell it is a Place that moves them. Onto another
+        // suspect the two trade cells: both stay on the board, so nobody is overwritten (G21 still holds for Place).
+        // Onto the victim or an object it is refused like Place. One undo step either way.
+        public ActionResult Move(string id, Pos to)
+        {
+            if (id == null || id == VictimId || !Placement.TryGet(id, out Pos from) || from.Equals(to)) return ActionResult.Nothing;
+            string there = PersonAt(to);
+            if (there == null) return Place(id, to);
+            if (there == VictimId) return ActionResult.Occupied;
+            Save();
+            Placement.Set(id, to);
+            Placement.Set(there, from);
+            Changed?.Invoke();
+            return ActionResult.Swapped;
         }
 
         public ActionResult ToggleNote(string id, Pos p)

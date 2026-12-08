@@ -22,14 +22,20 @@ namespace CaseDoku.Game
 
     // One board cell. Layers bottom to top (Art_Style §5): floor, rug, item, X, notes, person, room tag.
     // Children are laid out with fractional anchors by the scene builder, so the cell scales with any board size.
-    public class CellView : MonoBehaviour, IPointerClickHandler
+    // On the game screen a person the player placed can be dragged off the cell to move them, or onto someone else to
+    // swap (G33); every other press stays a tap. Still boards (result screens) pass no drag and only take taps.
+    public class CellView : MonoBehaviour, IPointerClickHandler, IPointerDownHandler, IInitializePotentialDragHandler,
+        IBeginDragHandler, IDragHandler, IEndDragHandler
     {
+        private const float LiftedAlpha = 0.3f; // the person picked up: a faint copy stays until the drop
+
         private const int NoteSlots = 4;
         private static readonly int[] PlainOrder = { 0, 1, 2, 3 };    // slots: 0 1 / 2 3
         private static readonly int[] LabelledOrder = { 2, 3, 1, 0 };
 
         [SerializeField] private Image _floor;
         [SerializeField] private GameObject _hover;   // a chip dragged over this cell would land here
+        [SerializeField] private Image _hoverFrame;   // ink; yellow when the drop would swap two people
         [SerializeField] private Image _rug;
         [SerializeField] private Image _item;
         [SerializeField] private Image _mark;
@@ -43,8 +49,10 @@ namespace CaseDoku.Game
         [SerializeField] private TextMeshProUGUI _roomName;
         [SerializeField] private CanvasGroup _roomGroup;
 
+        private readonly DragRelay _relay = new DragRelay();
         private Pos _pos;
         private Action<Pos> _onTap;
+        private ITokenDrag _drag;
         private bool _hasRoomLabel;
         private Tween _shake;
         private string _shownPerson;
@@ -58,10 +66,12 @@ namespace CaseDoku.Game
         // shows, hides and dims it.
         public RectTransform RoomTag => (RectTransform)_roomTag.transform;
 
-        public void Setup(Pos pos, float size, Action<Pos> onTap)
+        public void Setup(Pos pos, float size, Action<Pos> onTap, ITokenDrag drag = null)
         {
             _pos = pos;
             _onTap = onTap;
+            _drag = drag;
+            _relay.Press();
             _personName.fontSize = Mathf.Max(16f, Mathf.Round(size * 0.15f));
             // Room names read on a phone: 26 on the 7x7 board up to 34 on 5x5 (S04-T, 2026-11-05).
             _roomName.fontSize = Mathf.Clamp(Mathf.Round(size * 0.18f), 26f, 34f);
@@ -168,10 +178,15 @@ namespace CaseDoku.Game
             UiFx.PopIn(_murdererTag.transform, delay + 0.15f, 0.35f);
         }
 
-        public void SetHover(bool on)
+        public void SetHover(bool on, bool swap = false)
         {
-            if (_hover != null && _hover.activeSelf != on) _hover.SetActive(on);
+            if (_hover == null) return;
+            if (_hover.activeSelf != on) _hover.SetActive(on);
+            if (on && _hoverFrame != null) _hoverFrame.color = swap ? Theme.Current.colors.sel : Theme.Current.colors.ink;
         }
+
+        // The person here is being dragged: only a faint copy is left behind until the drop.
+        public void SetLifted(bool lifted) => _person.color = new Color(1f, 1f, 1f, lifted ? LiftedAlpha : 1f);
 
         // A tap that changed the cell: it dips like a pressed key.
         public void Press() => UiFx.Press(transform);
@@ -198,7 +213,32 @@ namespace CaseDoku.Game
             _shake = transform.DOPunchPosition(new Vector3(10f, 0f, 0f), 0.3f, 12).LinkTo(this);
         }
 
-        public void OnPointerClick(PointerEventData eventData) => _onTap?.Invoke(_pos);
+        public void OnPointerClick(PointerEventData eventData)
+        {
+            if (!_relay.SwallowClick) _onTap?.Invoke(_pos); // a drag that ends back on this cell is not a tap
+        }
+
+        public void OnPointerDown(PointerEventData e) => _relay.Press();
+
+        // Decided on press: a cell nobody can be picked up from hands the drag to whatever is above it (nothing on the
+        // game screen), so a tap whose finger slides a little still counts as a tap.
+        public void OnInitializePotentialDrag(PointerEventData e)
+        {
+            if (_drag == null || !_drag.CanDragCell(_pos))
+                e.pointerDrag = transform.parent != null ? ExecuteEvents.GetEventHandler<IDragHandler>(transform.parent.gameObject) : null;
+        }
+
+        public void OnBeginDrag(PointerEventData e) => _relay.Begin(e, () => _drag != null && _drag.BeginCellDrag(_pos, e));
+
+        public void OnDrag(PointerEventData e)
+        {
+            if (_relay.Owns(e)) _drag.DragToken(e);
+        }
+
+        public void OnEndDrag(PointerEventData e)
+        {
+            if (_relay.Owns(e)) _drag.EndTokenDrag(e);
+        }
 
         private static void Show(Image image, Sprite sprite)
         {

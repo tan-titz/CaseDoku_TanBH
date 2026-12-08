@@ -19,12 +19,13 @@ namespace CaseDoku.Game
     // Opening it with a GameScreenParam starts a fresh board; opening it again without one (after Failed) keeps the board
     // and the hints shown so far. A fresh case opens with an intro (step 9b): a HARD CASE stamp for Hard cases, then the
     // board grows in a wave and the chips and clue lines pop in; the case clock starts when it ends, and any tap skips it.
-    // Chips can be tapped (select, then tap a cell) or dragged straight onto a cell (G33).
+    // Chips can be tapped (select, then tap a cell) or dragged straight onto a cell, and people already on the board can
+    // be dragged to another cell or onto someone else to swap (G33).
     // A guided case (F01) shows its steps over the screen once the intro ends; every tap that is not the step's
     // action is ignored, so it cannot be failed or left, and it is not kept when the app goes away.
-    // One class in four files: this one (fields, case start, taps, hints, layout, Submit, render), .Drag (chip drag),
+    // One class in four files: this one (fields, case start, taps, hints, layout, Submit, render), .Drag (drags),
     // .Menu (gear menu, leave, replay) and .Guide (guided case). What a Submit records is SubmitService's (Core).
-    public partial class GameScreenWindow : UIBaseWindow, IChipDrag
+    public partial class GameScreenWindow : UIBaseWindow, ITokenDrag
     {
         // Layout (S04-T, 2026-11-05). The screen is 1080 wide and at least 1920 tall; a taller phone (up to 2.2:1, 2376)
         // gets the roomier spacing of the Figma frame, and whatever height is left goes to the clue notebook.
@@ -105,6 +106,7 @@ namespace CaseDoku.Game
         private Transform _undoIcon;
 
         private const float HardSealAngle = -6f;
+        private const float TipHold = 3.5f; // the one-time move tip is a full sentence
 
         protected override void OnInit()
         {
@@ -121,6 +123,7 @@ namespace CaseDoku.Game
             _undoIcon = _undo.transform.Find("Icon");
             _submit.OnClicked(Submit);
             _board.CellTapped += OnCellTapped;
+            _board.Drag = this; // people on the board can be picked up (before the first Build)
             for (int i = 0; i < _tools.Length; i++)
             {
                 var tool = (Tool)i;
@@ -372,10 +375,22 @@ namespace CaseDoku.Game
 
         private void ApplyAt(Tool tool, Pos p, string characterId)
         {
+            // Moving someone already on the board the long way (their chip, then a cell): once, a tip says they can be
+            // dragged instead.
+            bool moving = tool == Tool.Place && characterId != null &&
+                          _state.Placement.TryGet(characterId, out Pos was) && !was.Equals(p);
             // A placed person's auto-mark X's ripple out along the row and column from where they land.
             _board.RippleFrom = tool == Tool.Place ? p : (Pos?)null;
             ActionResult result = _state.Apply(tool, p, characterId);
             _board.RippleFrom = null;
+            ShowResult(result, p, tool, characterId);
+            if (moving && result == ActionResult.Done && !Guided && Services.TakeMoveTip())
+                _toast.Show(Strings.Get("game.move_tip"), TipHold);
+        }
+
+        // How the board answers a tap or a drop: a shake for a refused cell, a press and a sound for a change.
+        private void ShowResult(ActionResult result, Pos p, Tool tool, string characterId = null)
+        {
             switch (result)
             {
                 case ActionResult.Occupied:
@@ -384,6 +399,7 @@ namespace CaseDoku.Game
                     SoundPlayer.Play(Sfx.Wrong);
                     break;
                 case ActionResult.Done:
+                case ActionResult.Swapped:
                     _board.Press(p);
                     SoundPlayer.Play(tool == Tool.Place ? Sfx.Place : Sfx.Mark);
                     break;

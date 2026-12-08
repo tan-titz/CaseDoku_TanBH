@@ -24,8 +24,13 @@ namespace CaseDoku.Game
         private Board _board;
         private float _pad, _cs;
         private Pos? _hover;
+        private bool _hoverSwap;
+        private Pos? _lifted;
 
         public event Action<Pos> CellTapped;
+
+        // Where a drag that starts on a cell goes (the game screen); set before Build. Null: cells only take taps.
+        public ITokenDrag Drag { get; set; }
 
         // A live board animates its changes; result screens show a still board.
         public bool Animated { get; set; }
@@ -47,6 +52,7 @@ namespace CaseDoku.Game
             _pad = pad;
             _cs = cs;
             _hover = null;
+            _lifted = null;
             _cells = new CellView[n, n];
 
             var labelled = new HashSet<int>();
@@ -59,7 +65,7 @@ namespace CaseDoku.Game
                 RoomData room = board.Room(board.RoomOf(p));
                 // The room name sits in the top-left corner of the room's first cell (L01).
                 string label = labelled.Add(room.RoomId) ? room.Name.Get(Locale.Current) : null;
-                cell.Setup(p, cs, OnCellTapped);
+                cell.Setup(p, cs, OnCellTapped, Drag);
                 cell.SetStatic(theme.Floor(room.Floor), board.ObjectAt(p), label);
                 _cells[p.Row, p.Col] = cell;
             }
@@ -138,13 +144,23 @@ namespace CaseDoku.Game
             return true;
         }
 
-        // Lights the drop target under a dragged chip (null: none).
-        public void Hover(Pos? p)
+        // Lights the drop target under a dragged token (null: none); yellow when the drop would swap two people.
+        public void Hover(Pos? p, bool swap = false)
         {
-            if (Nullable.Equals(_hover, p)) return;
+            if (Nullable.Equals(_hover, p) && _hoverSwap == swap) return;
             if (_hover is Pos old) _cells[old.Row, old.Col].SetHover(false);
             _hover = p;
-            if (p is Pos now) _cells[now.Row, now.Col].SetHover(true);
+            _hoverSwap = swap;
+            if (p is Pos now) _cells[now.Row, now.Col].SetHover(true, swap);
+        }
+
+        // Fades the person picked up off this cell while they are dragged (null: nobody).
+        public void Lift(Pos? p)
+        {
+            if (Nullable.Equals(_lifted, p)) return;
+            if (_lifted is Pos old) _cells[old.Row, old.Col].SetLifted(false);
+            _lifted = p;
+            if (p is Pos now) _cells[now.Row, now.Col].SetLifted(true);
         }
 
         public void Press(Pos p) => _cells[p.Row, p.Col].Press();

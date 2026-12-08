@@ -220,5 +220,15 @@ namespace CaseDoku.Core
             Progress.Save();
             GameEvents.GuideFinished();
         }
+
+        // The tip that people on the board can be dragged (and swapped) is shown once, the first time the player moves
+        // someone the long way (their chip, then a cell). True only that first time; the save remembers it.
+        public bool TakeMoveTip()
+        {
+            if (Progress.Data.MoveTipSeen) return false;
+            Progress.Data.MoveTipSeen = true;
+            Progress.Save();
+            return true;
+        }
     }
 }
