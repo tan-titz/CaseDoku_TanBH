@@ -131,8 +131,9 @@ __pycache__/
 /[Aa]ssets/[Aa]ddressableAssetsData/Android/
 /[Aa]ssets/[Aa]ddressableAssetsData/Android.meta
 
-# Firebase config and the files Firebase generates from it (each developer uses their own project)
-/[Aa]ssets/google-services.json*
+# Firebase config and the files Firebase generates from it (each developer uses their own project).
+# Assets/google-services.json in this repo is a PLACEHOLDER with fake values (see README); it is tracked on purpose.
+# Do not commit a real one over it.
 /[Aa]ssets/GoogleService-Info.plist*
 /[Aa]ssets/StreamingAssets/google-services-desktop.json*
 /[Aa]ssets/Plugins/Android/FirebaseApp.androidlib/

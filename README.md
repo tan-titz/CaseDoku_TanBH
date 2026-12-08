@@ -1,5 +1,15 @@
 # CaseDoku
 
+> [!IMPORTANT]
+> **Lưu ý trước khi xem mã nguồn: file cấu hình và key trong repo này là GIẢ ĐỊNH.**
+>
+> - **`Assets/google-services.json` là file giả định (placeholder).** Mọi giá trị trong đó (project id, app id, API key) đều là giá trị giả: không trỏ tới project Firebase nào và **không dùng được**. File này chỉ để thể hiện đúng cấu trúc và vị trí file mà Firebase cần trong project Unity.
+> - **`Assets/_Project/Scripts/LevelPlay/LevelPlayKeys.cs` để trống key quảng cáo.** Game sẽ tự dùng quảng cáo thử.
+> - **Vì sao:** đây là repo công khai. File cấu hình Firebase và key quảng cáo thật là thông tin riêng của tài khoản, nên được giữ ngoài repo. Code tích hợp và SDK vẫn có đầy đủ.
+> - **Bản APK nộp kèm** được build từ bản có cấu hình và key thật, nên quảng cáo và analytics chạy thật trên bản đó.
+>
+> Muốn chạy với Firebase thật: tạo project Firebase riêng, tải `google-services.json` của project đó và chép đè lên file giả (xem `Docs/Ads_Analytics_Setup.md`). Không commit file thật lên repo.
+
 Game giải đố suy luận cho điện thoại (Android, màn hình dọc), làm bằng Unity. Mỗi vụ án là một bàn cờ chia phòng. Người chơi đọc manh mối và xếp mỗi nghi phạm vào một ô, sao cho mỗi hàng và mỗi cột có đúng một người. Kẻ đứng một mình cùng nạn nhân là hung thủ. Game có hai ngôn ngữ: tiếng Anh và tiếng Việt.
 
 ## Nội dung
@@ -37,7 +47,7 @@ Chạy **CaseDoku > Build > Android APK**. File ra nằm ở `Builds/Android/`. 
 Mã nguồn công khai **không chứa key**. Code tích hợp và SDK vẫn có đủ, nên game vẫn chạy bình thường:
 
 - **Quảng cáo**: `Assets/_Project/Scripts/LevelPlay/LevelPlayKeys.cs` để trống. Khi chưa có key, game hiện quảng cáo thử (popup đếm ngược, banner xám), kể cả trên điện thoại.
-- **Analytics**: không có `google-services.json`. Trong Editor, sự kiện được in ra Console. Trên máy, Firebase không có project để gửi tới, nên không có sự kiện nào được gửi đi.
+- **Analytics**: `Assets/google-services.json` là file giả định (xem lưu ý đầu trang). Trong Editor, sự kiện được in ra Console. Trên máy, cấu hình giả không trỏ tới project Firebase nào, nên không có sự kiện nào được gửi đi.
 
 Muốn bật quảng cáo thật và analytics, xem `Docs/Ads_Analytics_Setup.md`. Bản APK nộp kèm được build với key thật.
 

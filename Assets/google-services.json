@@ -1,0 +1,30 @@
+{
+  "_note": "FILE GIA DINH (PLACEHOLDER). Moi gia tri trong file nay la gia, khong tro toi project Firebase nao va khong dung duoc. File that da duoc bo ra khoi repo cong khai de khong lo cau hinh rieng. Xem muc dau tien cua README.md.",
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "casedoku-placeholder",
+    "storage_bucket": "casedoku-placeholder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
+        "android_client_info": {
+          "package_name": "com.buggycats.casedoku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "PLACEHOLDER-NOT-A-REAL-API-KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
