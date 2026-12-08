@@ -11,7 +11,8 @@ namespace CaseDoku.Core
         Nothing,    // the tap changed nothing
         Occupied,   // Place on a cell that already holds someone (no overwrite, G-rule)
         Blocked,    // Place on a blocking object (L04)
-        Removed     // Place on the selected person's own cell took them back off (G20)
+        Removed,    // Place on the selected person's own cell took them back off (G20)
+        EmptyCell   // Eraser on a blank cell: nothing there to erase (the screen says the Eraser is on)
     }
 
     // One play-through of a case: placements, pencil notes, player X marks and undo.
@@ -84,6 +85,10 @@ namespace CaseDoku.Core
             return n.FindAll(id => !IsPlaced(id));
         }
 
+        // A floor cell with nothing on it: no person, no X (the player's or auto-mark's) and no pencil notes.
+        public bool IsBlank(Pos p) =>
+            Board.CanStand(p) && PersonAt(p) == null && !_marks.Contains(p) && !_notes.ContainsKey(p) && !HasAutoMark(p);
+
         // Auto X: empty standable cells in the row or column of a placed person. Computed, not stored,
         // so removing that person clears exactly the X marks they caused.
         public bool HasAutoMark(Pos p)
@@ -152,12 +157,14 @@ namespace CaseDoku.Core
             return ActionResult.Done;
         }
 
-        // Removes the person on the cell, or else its X mark and notes.
+        // Removes the person on the cell, or else its X mark and notes. A blank cell says so (EmptyCell); anything else
+        // it cannot touch (the victim, an object, an auto X) is Nothing.
         public ActionResult Erase(Pos p)
         {
             string who = PersonAt(p);
             if (who == VictimId) return ActionResult.Nothing;
-            if (who == null && !_marks.Contains(p) && !_notes.ContainsKey(p)) return ActionResult.Nothing;
+            if (who == null && !_marks.Contains(p) && !_notes.ContainsKey(p))
+                return IsBlank(p) ? ActionResult.EmptyCell : ActionResult.Nothing;
             Save();
             if (who != null) Placement.Remove(who);
             else

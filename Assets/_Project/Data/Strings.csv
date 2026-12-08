@@ -6,6 +6,7 @@ game.tool.place,Place,Đặt
 game.tool.pencil,Pencil,Bút chì
 game.tool.mark,Mark,Đánh X
 game.tool.eraser,Eraser,Tẩy
+game.eraser_on,Eraser is on,Đang ở chế độ Tẩy
 game.victim_tag,VICTIM,NẠN NHÂN
 # Leave dialog (S17)
 game.leave.title,Leave the case?,Rời vụ án?

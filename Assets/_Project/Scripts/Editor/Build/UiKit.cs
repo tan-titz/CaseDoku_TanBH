@@ -159,6 +159,39 @@ public static class UiKit
         return rect.gameObject.AddComponent<BurstView>();
     }
 
+    // A dark pill with one line of light text, centred at the top edge of its parent with its bottom `lift` above it.
+    // The pill grows with the text (padding 40 x 14); taps go through it. Hidden until ToastView.Show.
+    public static ToastView AddToast(Transform parent, float lift)
+    {
+        Color dark = T.colors.ink;
+        dark.a = 0.92f;
+        Image pill = AddImage("Toast", parent, dark, T.Ui("pill_white"));
+        RectTransform rect = pill.rectTransform;
+        rect.anchorMin = rect.anchorMax = new Vector2(0.5f, 1f);
+        rect.pivot = new Vector2(0.5f, 0f);
+        rect.anchoredPosition = new Vector2(0f, lift);
+        rect.sizeDelta = new Vector2(400f, 64f);
+        var row = pill.gameObject.AddComponent<HorizontalLayoutGroup>();
+        row.padding = new RectOffset(40, 40, 14, 14);
+        row.childAlignment = TextAnchor.MiddleCenter;
+        row.childControlWidth = row.childControlHeight = true;
+        row.childForceExpandWidth = row.childForceExpandHeight = false;
+        var fit = pill.gameObject.AddComponent<ContentSizeFitter>();
+        fit.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
+        fit.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+        var group = pill.gameObject.AddComponent<CanvasGroup>();
+        group.alpha = 0f;
+        group.blocksRaycasts = false;
+        group.interactable = false;
+
+        TextMeshProUGUI text = AddText("Text", pill.transform, FontRole.BodyBold, 30, T.colors.surface, TextAlignmentOptions.Center);
+        var view = pill.gameObject.AddComponent<ToastView>();
+        Wire(view, "_group", group);
+        Wire(view, "_text", text);
+        pill.gameObject.SetActive(false);
+        return view;
+    }
+
     // A rubber-stamp word in an outlined box, slightly rotated (UNSOLVED, CASE CLOSED...).
     public static Image Stamp(Transform parent, string name, float x, float y, float w, float h, string key, Color color, float angle)
     {

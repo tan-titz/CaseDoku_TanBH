@@ -70,6 +70,30 @@ namespace CaseDoku.Tests
         }
 
         [Fact]
+        public void ErasingABlankCellSaysSoAndChangesNothing()
+        {
+            PuzzleState s = NewGame();
+            var blank = new Pos(4, 4);                                 // not in the victim's row or column
+            Assert.True(s.IsBlank(blank));
+            Assert.Equal(ActionResult.EmptyCell, s.Erase(blank));
+            Assert.False(s.CanUndo);                                   // no undo step for a tap that did nothing
+
+            s.ToggleMark(blank);                                       // the player's X: erased as usual
+            Assert.False(s.IsBlank(blank));
+            Assert.Equal(ActionResult.Done, s.Erase(blank));
+            s.ToggleNote("dot", blank);                                // pencil notes: the same
+            Assert.Equal(ActionResult.Done, s.Erase(blank));
+            Assert.True(s.IsBlank(blank));
+
+            Assert.Equal(ActionResult.Nothing, s.Erase(new Pos(0, 2))); // fridge: not a blank cell
+            Assert.False(s.IsBlank(new Pos(0, 2)));
+            s.Place("dot", new Pos(0, 3));
+            Assert.False(s.IsBlank(new Pos(0, 4)));                    // auto X from dot's row
+            Assert.Equal(ActionResult.Nothing, s.Erase(new Pos(0, 4)));
+            Assert.Equal(ActionResult.Nothing, s.Apply(Tool.Eraser, new Pos(2, 1), "dot")); // the victim
+        }
+
+        [Fact]
         public void UndoRestoresTheBoard()
         {
             PuzzleState s = NewGame();

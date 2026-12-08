@@ -99,6 +99,9 @@ public static class GameScreenBuilder
         Stretch((RectTransform)scroll.transform, 14, 14, 14, 10);
         AddScrollHint(scroll, T.colors.surface, 70, 48); // clues hidden below the notebook's edge
 
+        // Short notes on the board, just above its bottom edge and the tools ("Eraser is on" when the Eraser taps a blank cell).
+        ToastView toast = AddToast(lower, 46f);
+
         Button submit = BottomButton(root, "Submit", 20, "btn_disabled", "game.submit", T.colors.surface, out TextMeshProUGUI submitLabel);
 
         // Hard case intro: dimmed screen, a paper slip with a HARD CASE stamp (step 9b). Tapping skips it.
@@ -164,6 +167,7 @@ public static class GameScreenBuilder
         Wire(window, "_hardIntro", hardGroup);
         Wire(window, "_hardSeal", seal);
         Wire(window, "_hardSkip", hardSkip);
+        Wire(window, "_toast", toast);
         Wire(window, "_guideView", guide);
         return SavePrefab<GameScreenWindow>(root.gameObject, "GameScreenWindow");
     }

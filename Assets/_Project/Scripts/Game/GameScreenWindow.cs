@@ -84,6 +84,7 @@ namespace CaseDoku.Game
         [SerializeField] private CanvasGroup _hardIntro;   // dim + HARD CASE stamp before a Hard case
         [SerializeField] private RectTransform _hardSeal;
         [SerializeField] private Button _hardSkip;
+        [SerializeField] private ToastView _toast;          // short notes over the board ("Eraser is on")
 
         [Header("Guided case")]
         [SerializeField] private GuideView _guideView;
@@ -127,6 +128,7 @@ namespace CaseDoku.Game
                 {
                     if (Guided) return;
                     _tool = tool;
+                    if (tool != Tool.Eraser) _toast.Hide(); // the note about the Eraser no longer applies
                     Render();
                 }, Sfx.Tool);
             }
@@ -134,6 +136,7 @@ namespace CaseDoku.Game
             _hardSkip.OnClicked(SkipIntro);
             _guideView.Continued += OnGuideContinue;
             _guideView.Hide();
+            _toast.Hide();
             _board.Animated = true;
             _hardIntro.gameObject.SetActive(false);
         }
@@ -165,6 +168,7 @@ namespace CaseDoku.Game
             _live = false;
             CancelDrag();
             _guideView.Hide();
+            _toast.Hide();
         }
 
         // The window's height follows the phone (and its safe area); lay the screen out again when it changes.
@@ -209,6 +213,7 @@ namespace CaseDoku.Game
             _guide = guide;
             _guideShown = false;
             _guideView.Hide();
+            _toast.Hide();
             // The guide explains the X's that auto-mark draws, so they are on whatever the setting says.
             _state = new PuzzleState(data) { AutoMark = guide != null || Services.Settings.AutoMark };
             if (saved != null) _state.Restore(saved);
@@ -385,6 +390,11 @@ namespace CaseDoku.Game
                 case ActionResult.Removed:
                     _board.Press(p);
                     SoundPlayer.Play(Sfx.Unmark);
+                    break;
+                case ActionResult.EmptyCell:
+                    // A blank cell tapped with the Eraser while a suspect is picked: the player most likely meant to
+                    // place them, so say which tool is on.
+                    if (characterId != null && characterId != _state.VictimId) _toast.Show(Strings.Get("game.eraser_on"));
                     break;
             }
         }
