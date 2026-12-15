@@ -5,20 +5,28 @@
  "CaseNumber": 27,
  "GridSize": 5,
  "Teaser": {
-  "en": "The cake had three layers. The mystery in the pool has more.",
-  "vi": "Chiếc bánh có ba tầng. Bí ẩn ở hồ bơi còn nhiều tầng hơn."
+  "en": "Olga swept the courtyard every morning. This morning, nobody swept it.",
+  "vi": "Cô Olga quét sân trong mỗi sáng. Sáng nay, không ai quét nữa."
  },
  "Rooms": [
   {
    "RoomId": 1,
-   "Floor": "4",
+   "Floor": "Y",
    "Name": {
-    "en": "Pool",
-    "vi": "Hồ bơi"
+    "en": "Courtyard",
+    "vi": "Sân trong"
    }
   },
   {
    "RoomId": 2,
+   "Floor": "G",
+   "Name": {
+    "en": "Gallery",
+    "vi": "Phòng tranh"
+   }
+  },
+  {
+   "RoomId": 3,
    "Floor": "Q",
    "Name": {
     "en": "Laundry",
@@ -26,19 +34,11 @@
    }
   },
   {
-   "RoomId": 3,
-   "Floor": "C",
-   "Name": {
-    "en": "Cellar",
-    "vi": "Hầm rượu"
-   }
-  },
-  {
    "RoomId": 4,
-   "Floor": "L",
+   "Floor": "K",
    "Name": {
-    "en": "Library",
-    "vi": "Thư viện"
+    "en": "Kitchen",
+    "vi": "Bếp"
    }
   }
  ],
@@ -53,13 +53,13 @@
    "Row": 0,
    "Col": 1,
    "RoomId": 3,
-   "ObjectId": "rug"
+   "ObjectId": "petbed"
   },
   {
    "Row": 0,
    "Col": 2,
    "RoomId": 3,
-   "ObjectId": "barrel"
+   "ObjectId": "sink"
   },
   {
    "Row": 0,
@@ -71,7 +71,7 @@
    "Row": 0,
    "Col": 4,
    "RoomId": 4,
-   "ObjectId": "bookshelf"
+   "ObjectId": "cake"
   },
   {
    "Row": 1,
@@ -83,7 +83,7 @@
    "Row": 1,
    "Col": 1,
    "RoomId": 3,
-   "ObjectId": "rug"
+   "ObjectId": "petbed"
   },
   {
    "Row": 1,
@@ -107,7 +107,7 @@
    "Row": 2,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "lounger"
+   "ObjectId": "bench"
   },
   {
    "Row": 2,
@@ -125,13 +125,13 @@
    "Row": 2,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": "stool"
+   "ObjectId": "chaise"
   },
   {
    "Row": 2,
    "Col": 4,
    "RoomId": 2,
-   "ObjectId": "washer"
+   "ObjectId": "statue"
   },
   {
    "Row": 3,
@@ -155,7 +155,7 @@
    "Row": 3,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": "stool"
+   "ObjectId": "chaise"
   },
   {
    "Row": 3,
@@ -167,25 +167,25 @@
    "Row": 4,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "lounger"
+   "ObjectId": "bench"
   },
   {
    "Row": 4,
    "Col": 1,
    "RoomId": 1,
-   "ObjectId": "flowers"
+   "ObjectId": "birdbath"
   },
   {
    "Row": 4,
    "Col": 2,
    "RoomId": 2,
-   "ObjectId": "plant"
+   "ObjectId": "easel"
   },
   {
    "Row": 4,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": "stool"
+   "ObjectId": "chaise"
   },
   {
    "Row": 4,
@@ -196,62 +196,62 @@
  ],
  "Suspects": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "olga",
    "IsVictim": true
+  },
+  {
+   "CharacterId": "hank",
+   "IsVictim": false
   },
   {
    "CharacterId": "gus",
    "IsVictim": false
   },
   {
-   "CharacterId": "max",
+   "CharacterId": "bram",
    "IsVictim": false
   },
   {
-   "CharacterId": "sid",
-   "IsVictim": false
-  },
-  {
-   "CharacterId": "nana",
+   "CharacterId": "pip",
    "IsVictim": false
   }
  ],
  "Solution": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "olga",
    "Row": 3,
    "Col": 1
   },
   {
-   "CharacterId": "gus",
+   "CharacterId": "hank",
    "Row": 0,
    "Col": 3
   },
   {
-   "CharacterId": "max",
+   "CharacterId": "gus",
    "Row": 4,
    "Col": 4
   },
   {
-   "CharacterId": "sid",
+   "CharacterId": "bram",
    "Row": 2,
    "Col": 0
   },
   {
-   "CharacterId": "nana",
+   "CharacterId": "pip",
    "Row": 1,
    "Col": 2
   }
  ],
- "MurdererId": "sid",
+ "MurdererId": "bram",
  "Clues": [
   {
    "ClueId": "c1",
    "Parts": [
     {
-     "Type": "VictimAlone",
-     "Subject": "",
-     "Target": "",
+     "Type": "BesideObject",
+     "Subject": "gus",
+     "Target": "chaise",
      "Axis": "",
      "Count": 0,
      "Say": 0
@@ -262,12 +262,12 @@
    "ClueId": "c2",
    "Parts": [
     {
-     "Type": "Outdoors",
-     "Subject": "gus",
-     "Target": "Indoors",
+     "Type": "OnSeat",
+     "Subject": "bram",
+     "Target": "bench",
      "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 3
     }
    ]
   },
@@ -275,12 +275,12 @@
    "ClueId": "c3",
    "Parts": [
     {
-     "Type": "BesideObject",
-     "Subject": "max",
-     "Target": "stool",
+     "Type": "Outdoors",
+     "Subject": "hank",
+     "Target": "Indoors",
      "Axis": "",
      "Count": 0,
-     "Say": 1
+     "Say": 3
     }
    ]
   },
@@ -288,12 +288,12 @@
    "ClueId": "c4",
    "Parts": [
     {
-     "Type": "OnSeat",
-     "Subject": "sid",
-     "Target": "lounger",
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
      "Axis": "",
      "Count": 0,
-     "Say": 1
+     "Say": 2
     }
    ]
   },
@@ -302,11 +302,11 @@
    "Parts": [
     {
      "Type": "NotInRoom",
-     "Subject": "nana",
+     "Subject": "pip",
      "Target": "4",
      "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 1
     }
    ]
   }
@@ -317,7 +317,7 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "nana",
+     "Subject": "pip",
      "Target": "2",
      "Axis": "",
      "Count": 0,
@@ -330,7 +330,7 @@
    "Parts": [
     {
      "Type": "InRoom",
-     "Subject": "gus",
+     "Subject": "hank",
      "Target": "4",
      "Axis": "",
      "Count": 0,
@@ -343,7 +343,7 @@
    "Parts": [
     {
      "Type": "InRow",
-     "Subject": "max",
+     "Subject": "gus",
      "Target": "4",
      "Axis": "",
      "Count": 0,

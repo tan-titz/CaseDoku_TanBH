@@ -5,24 +5,24 @@
  "CaseNumber": 11,
  "GridSize": 6,
  "Teaser": {
-  "en": "The cook never left the dining room.",
-  "vi": "Người đầu bếp không bao giờ rời phòng ăn."
+  "en": "Tess brought forty jars of jam to the bake-off. She was found on the chaise in the lounge, still sticky.",
+  "vi": "Tess mang bốn mươi hũ mứt tới hội thi. Người ta thấy cô trên ghế dài ở phòng nghỉ, tay vẫn còn dính mứt."
  },
  "Rooms": [
   {
    "RoomId": 1,
-   "Floor": "S",
+   "Floor": "D",
    "Name": {
-    "en": "Study",
-    "vi": "Thư phòng"
+    "en": "Dining Room",
+    "vi": "Phòng ăn"
    }
   },
   {
    "RoomId": 2,
-   "Floor": "K",
+   "Floor": "G",
    "Name": {
-    "en": "Kitchen",
-    "vi": "Bếp"
+    "en": "Gallery",
+    "vi": "Phòng tranh"
    }
   },
   {
@@ -35,14 +35,6 @@
   },
   {
    "RoomId": 4,
-   "Floor": "D",
-   "Name": {
-    "en": "Dining",
-    "vi": "Phòng ăn"
-   }
-  },
-  {
-   "RoomId": 5,
    "Floor": "U",
    "Name": {
     "en": "Lounge",
@@ -50,11 +42,11 @@
    }
   },
   {
-   "RoomId": 6,
-   "Floor": "W",
+   "RoomId": 5,
+   "Floor": "Y",
    "Name": {
-    "en": "Bathroom",
-    "vi": "Phòng tắm"
+    "en": "Courtyard",
+    "vi": "Sân trong"
    }
   }
  ],
@@ -63,37 +55,37 @@
    "Row": 0,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "computer"
+   "ObjectId": "chair"
   },
   {
    "Row": 0,
    "Col": 1,
    "RoomId": 1,
-   "ObjectId": "chair"
+   "ObjectId": ""
   },
   {
    "Row": 0,
    "Col": 2,
    "RoomId": 1,
-   "ObjectId": ""
+   "ObjectId": "table"
   },
   {
    "Row": 0,
    "Col": 3,
-   "RoomId": 2,
+   "RoomId": 1,
    "ObjectId": ""
   },
   {
    "Row": 0,
    "Col": 4,
    "RoomId": 2,
-   "ObjectId": ""
+   "ObjectId": "easel"
   },
   {
    "Row": 0,
    "Col": 5,
    "RoomId": 2,
-   "ObjectId": "fridge"
+   "ObjectId": ""
   },
   {
    "Row": 1,
@@ -105,19 +97,19 @@
    "Row": 1,
    "Col": 1,
    "RoomId": 1,
-   "ObjectId": ""
+   "ObjectId": "rug"
   },
   {
    "Row": 1,
    "Col": 2,
-   "RoomId": 3,
+   "RoomId": 1,
    "ObjectId": ""
   },
   {
    "Row": 1,
    "Col": 3,
-   "RoomId": 2,
-   "ObjectId": "plant"
+   "RoomId": 1,
+   "ObjectId": "table"
   },
   {
    "Row": 1,
@@ -129,7 +121,7 @@
    "Row": 1,
    "Col": 5,
    "RoomId": 2,
-   "ObjectId": ""
+   "ObjectId": "chaise"
   },
   {
    "Row": 2,
@@ -141,210 +133,211 @@
    "Row": 2,
    "Col": 1,
    "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 5,
+   "RoomId": 2,
+   "ObjectId": "lamp"
+  },
+  {
+   "Row": 3,
+   "Col": 0,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 1,
+   "RoomId": 3,
+   "ObjectId": "table"
+  },
+  {
+   "Row": 3,
+   "Col": 2,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 3,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": "chaise"
+  },
+  {
+   "Row": 3,
+   "Col": 4,
+   "RoomId": 2,
    "ObjectId": "rug"
   },
   {
-   "Row": 2,
-   "Col": 2,
-   "RoomId": 3,
-   "ObjectId": ""
-  },
-  {
-   "Row": 2,
-   "Col": 3,
-   "RoomId": 4,
-   "ObjectId": ""
-  },
-  {
-   "Row": 2,
-   "Col": 4,
-   "RoomId": 4,
-   "ObjectId": ""
-  },
-  {
-   "Row": 2,
-   "Col": 5,
-   "RoomId": 4,
-   "ObjectId": ""
-  },
-  {
-   "Row": 3,
-   "Col": 0,
-   "RoomId": 3,
-   "ObjectId": ""
-  },
-  {
-   "Row": 3,
-   "Col": 1,
-   "RoomId": 3,
-   "ObjectId": ""
-  },
-  {
-   "Row": 3,
-   "Col": 2,
-   "RoomId": 5,
-   "ObjectId": ""
-  },
-  {
-   "Row": 3,
-   "Col": 3,
-   "RoomId": 4,
-   "ObjectId": "plant"
-  },
-  {
-   "Row": 3,
-   "Col": 4,
-   "RoomId": 4,
-   "ObjectId": ""
-  },
-  {
    "Row": 3,
    "Col": 5,
-   "RoomId": 6,
+   "RoomId": 2,
    "ObjectId": ""
   },
   {
    "Row": 4,
    "Col": 0,
-   "RoomId": 5,
-   "ObjectId": ""
+   "RoomId": 4,
+   "ObjectId": "chaise"
   },
   {
    "Row": 4,
    "Col": 1,
-   "RoomId": 5,
-   "ObjectId": "sofa"
+   "RoomId": 4,
+   "ObjectId": ""
   },
   {
    "Row": 4,
    "Col": 2,
-   "RoomId": 5,
-   "ObjectId": ""
-  },
-  {
-   "Row": 4,
-   "Col": 3,
-   "RoomId": 5,
-   "ObjectId": ""
-  },
-  {
-   "Row": 4,
-   "Col": 4,
-   "RoomId": 6,
-   "ObjectId": ""
-  },
-  {
-   "Row": 4,
-   "Col": 5,
-   "RoomId": 6,
-   "ObjectId": ""
-  },
-  {
-   "Row": 5,
-   "Col": 0,
-   "RoomId": 5,
-   "ObjectId": "fan"
-  },
-  {
-   "Row": 5,
-   "Col": 1,
-   "RoomId": 5,
-   "ObjectId": ""
-  },
-  {
-   "Row": 5,
-   "Col": 2,
-   "RoomId": 5,
+   "RoomId": 4,
    "ObjectId": "rug"
   },
   {
+   "Row": 4,
+   "Col": 3,
+   "RoomId": 5,
+   "ObjectId": "fountain"
+  },
+  {
+   "Row": 4,
+   "Col": 4,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 4,
+   "Col": 5,
+   "RoomId": 5,
+   "ObjectId": "birdbath"
+  },
+  {
+   "Row": 5,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 5,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": "table"
+  },
+  {
+   "Row": 5,
+   "Col": 2,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
    "Row": 5,
    "Col": 3,
-   "RoomId": 6,
+   "RoomId": 5,
    "ObjectId": ""
   },
   {
    "Row": 5,
    "Col": 4,
-   "RoomId": 6,
-   "ObjectId": ""
+   "RoomId": 5,
+   "ObjectId": "chair"
   },
   {
    "Row": 5,
    "Col": 5,
-   "RoomId": 6,
-   "ObjectId": "plant"
+   "RoomId": 5,
+   "ObjectId": "buffet"
   }
  ],
  "Suspects": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "tess",
    "IsVictim": true
   },
   {
-   "CharacterId": "rosa",
+   "CharacterId": "bram",
    "IsVictim": false
   },
   {
-   "CharacterId": "lou",
+   "CharacterId": "june",
    "IsVictim": false
   },
   {
-   "CharacterId": "gus",
+   "CharacterId": "dot",
    "IsVictim": false
   },
   {
-   "CharacterId": "ivy",
+   "CharacterId": "nana",
    "IsVictim": false
   },
   {
-   "CharacterId": "otto",
+   "CharacterId": "max",
    "IsVictim": false
   }
  ],
  "Solution": [
   {
-   "CharacterId": "victim",
-   "Row": 3,
-   "Col": 4
-  },
-  {
-   "CharacterId": "rosa",
-   "Row": 0,
-   "Col": 1
-  },
-  {
-   "CharacterId": "lou",
-   "Row": 1,
-   "Col": 5
-  },
-  {
-   "CharacterId": "gus",
-   "Row": 2,
-   "Col": 3
-  },
-  {
-   "CharacterId": "ivy",
+   "CharacterId": "tess",
    "Row": 4,
    "Col": 0
   },
   {
-   "CharacterId": "otto",
+   "CharacterId": "bram",
    "Row": 5,
    "Col": 2
+  },
+  {
+   "CharacterId": "june",
+   "Row": 2,
+   "Col": 3
+  },
+  {
+   "CharacterId": "dot",
+   "Row": 0,
+   "Col": 1
+  },
+  {
+   "CharacterId": "nana",
+   "Row": 3,
+   "Col": 4
+  },
+  {
+   "CharacterId": "max",
+   "Row": 1,
+   "Col": 5
   }
  ],
- "MurdererId": "gus",
+ "MurdererId": "bram",
  "Clues": [
   {
    "ClueId": "c1",
    "Parts": [
     {
-     "Type": "VictimAlone",
-     "Subject": "",
-     "Target": "",
+     "Type": "BesideObject",
+     "Subject": "bram",
+     "Target": "rug",
      "Axis": "",
-     "Count": 0
+     "Count": 0,
+     "Say": 3
     }
    ]
   },
@@ -352,11 +345,12 @@
    "ClueId": "c2",
    "Parts": [
     {
-     "Type": "OnSeat",
-     "Subject": "rosa",
-     "Target": "chair",
+     "Type": "OnFloor",
+     "Subject": "nana",
+     "Target": "rug",
      "Axis": "",
-     "Count": 0
+     "Count": 0,
+     "Say": 2
     }
    ]
   },
@@ -364,18 +358,12 @@
    "ClueId": "c3",
    "Parts": [
     {
-     "Type": "SameLineObject",
-     "Subject": "lou",
-     "Target": "fridge",
-     "Axis": "Col",
-     "Count": 0
-    },
-    {
-     "Type": "InRoom",
-     "Subject": "lou",
-     "Target": "2",
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
      "Axis": "",
-     "Count": 0
+     "Count": 0,
+     "Say": 1
     }
    ]
   },
@@ -383,11 +371,12 @@
    "ClueId": "c4",
    "Parts": [
     {
-     "Type": "OnFloor",
-     "Subject": "otto",
-     "Target": "rug",
+     "Type": "OnSeat",
+     "Subject": "max",
+     "Target": "chaise",
      "Axis": "",
-     "Count": 0
+     "Count": 0,
+     "Say": 3
     }
    ]
   },
@@ -395,11 +384,12 @@
    "ClueId": "c5",
    "Parts": [
     {
-     "Type": "WithPerson",
-     "Subject": "ivy",
-     "Target": "otto",
+     "Type": "Alone",
+     "Subject": "june",
+     "Target": "",
      "Axis": "",
-     "Count": 0
+     "Count": 0,
+     "Say": 3
     }
    ]
   },
@@ -407,23 +397,12 @@
    "ClueId": "c6",
    "Parts": [
     {
-     "Type": "RoomCount",
-     "Subject": "",
-     "Target": "3",
+     "Type": "BesideObject",
+     "Subject": "dot",
+     "Target": "chair",
      "Axis": "",
-     "Count": 0
-    }
-   ]
-  },
-  {
-   "ClueId": "c7",
-   "Parts": [
-    {
-     "Type": "SameLineObject",
-     "Subject": "gus",
-     "Target": "plant",
-     "Axis": "Col",
-     "Count": 0
+     "Count": 0,
+     "Say": 2
     }
    ]
   }
@@ -435,7 +414,7 @@
     {
      "Type": "RoomCount",
      "Subject": "",
-     "Target": "6",
+     "Target": "5",
      "Axis": "",
      "Count": 0
     }
@@ -446,8 +425,8 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "rosa",
-     "Target": "1",
+     "Subject": "june",
+     "Target": "3",
      "Axis": "",
      "Count": 0
     }
@@ -458,8 +437,8 @@
    "Parts": [
     {
      "Type": "InRow",
-     "Subject": "lou",
-     "Target": "1",
+     "Subject": "dot",
+     "Target": "0",
      "Axis": "",
      "Count": 0
     }
@@ -469,9 +448,9 @@
    "ClueId": "h4",
    "Parts": [
     {
-     "Type": "InCol",
-     "Subject": "ivy",
-     "Target": "0",
+     "Type": "InRoom",
+     "Subject": "nana",
+     "Target": "2",
      "Axis": "",
      "Count": 0
     }
@@ -481,9 +460,9 @@
    "ClueId": "h5",
    "Parts": [
     {
-     "Type": "InRoom",
-     "Subject": "otto",
-     "Target": "5",
+     "Type": "WithPerson",
+     "Subject": "max",
+     "Target": "nana",
      "Axis": "",
      "Count": 0
     }

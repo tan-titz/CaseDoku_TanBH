@@ -5,20 +5,12 @@
  "CaseNumber": 24,
  "GridSize": 6,
  "Teaser": {
-  "en": "The cake had three layers. The mystery in the music room has more.",
-  "vi": "Chiếc bánh có ba tầng. Bí ẩn ở phòng nhạc còn nhiều tầng hơn."
+  "en": "Ollie fixed every oven before the big bake. Nobody could fix what happened in the bedroom.",
+  "vi": "Anh Ollie sửa xong mọi lò nướng trước buổi thi. Không ai sửa được chuyện xảy ra trong phòng ngủ."
  },
  "Rooms": [
   {
    "RoomId": 1,
-   "Floor": "H",
-   "Name": {
-    "en": "Hall",
-    "vi": "Sảnh"
-   }
-  },
-  {
-   "RoomId": 2,
    "Floor": "1",
    "Name": {
     "en": "Home Gym",
@@ -26,27 +18,35 @@
    }
   },
   {
-   "RoomId": 3,
-   "Floor": "3",
+   "RoomId": 2,
+   "Floor": "G",
    "Name": {
-    "en": "Attic",
-    "vi": "Gác mái"
+    "en": "Gallery",
+    "vi": "Phòng tranh"
+   }
+  },
+  {
+   "RoomId": 3,
+   "Floor": "U",
+   "Name": {
+    "en": "Lounge",
+    "vi": "Phòng nghỉ"
    }
   },
   {
    "RoomId": 4,
-   "Floor": "L",
+   "Floor": "Q",
    "Name": {
-    "en": "Library",
-    "vi": "Thư viện"
+    "en": "Laundry",
+    "vi": "Phòng giặt"
    }
   },
   {
    "RoomId": 5,
-   "Floor": "2",
+   "Floor": "B",
    "Name": {
-    "en": "Music Room",
-    "vi": "Phòng nhạc"
+    "en": "Bedroom",
+    "vi": "Phòng ngủ"
    }
   }
  ],
@@ -55,7 +55,7 @@
    "Row": 0,
    "Col": 0,
    "RoomId": 2,
-   "ObjectId": "pouf"
+   "ObjectId": "chaise"
   },
   {
    "Row": 0,
@@ -67,7 +67,7 @@
    "Row": 0,
    "Col": 2,
    "RoomId": 2,
-   "ObjectId": "fan"
+   "ObjectId": "easel"
   },
   {
    "Row": 0,
@@ -85,7 +85,7 @@
    "Row": 0,
    "Col": 5,
    "RoomId": 3,
-   "ObjectId": "dresser"
+   "ObjectId": "gifts"
   },
   {
    "Row": 1,
@@ -97,69 +97,69 @@
    "Row": 1,
    "Col": 1,
    "RoomId": 2,
+   "ObjectId": "statue"
+  },
+  {
+   "Row": 1,
+   "Col": 2,
+   "RoomId": 2,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 3,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 4,
+   "RoomId": 3,
+   "ObjectId": ""
+  },
+  {
+   "Row": 1,
+   "Col": 5,
+   "RoomId": 3,
+   "ObjectId": "gifts"
+  },
+  {
+   "Row": 2,
+   "Col": 0,
+   "RoomId": 4,
+   "ObjectId": "stool"
+  },
+  {
+   "Row": 2,
+   "Col": 1,
+   "RoomId": 4,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 2,
+   "RoomId": 5,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 3,
+   "RoomId": 5,
+   "ObjectId": "mirror"
+  },
+  {
+   "Row": 2,
+   "Col": 4,
+   "RoomId": 1,
+   "ObjectId": ""
+  },
+  {
+   "Row": 2,
+   "Col": 5,
+   "RoomId": 1,
    "ObjectId": "treadmill"
   },
   {
-   "Row": 1,
-   "Col": 2,
-   "RoomId": 2,
-   "ObjectId": ""
-  },
-  {
-   "Row": 1,
-   "Col": 3,
-   "RoomId": 3,
-   "ObjectId": ""
-  },
-  {
-   "Row": 1,
-   "Col": 4,
-   "RoomId": 3,
-   "ObjectId": ""
-  },
-  {
-   "Row": 1,
-   "Col": 5,
-   "RoomId": 3,
-   "ObjectId": "dresser"
-  },
-  {
-   "Row": 2,
-   "Col": 0,
-   "RoomId": 4,
-   "ObjectId": "armchair"
-  },
-  {
-   "Row": 2,
-   "Col": 1,
-   "RoomId": 4,
-   "ObjectId": ""
-  },
-  {
-   "Row": 2,
-   "Col": 2,
-   "RoomId": 5,
-   "ObjectId": ""
-  },
-  {
-   "Row": 2,
-   "Col": 3,
-   "RoomId": 5,
-   "ObjectId": "drums"
-  },
-  {
-   "Row": 2,
-   "Col": 4,
-   "RoomId": 1,
-   "ObjectId": ""
-  },
-  {
-   "Row": 2,
-   "Col": 5,
-   "RoomId": 1,
-   "ObjectId": "table"
-  },
-  {
    "Row": 3,
    "Col": 0,
    "RoomId": 4,
@@ -169,7 +169,7 @@
    "Row": 3,
    "Col": 1,
    "RoomId": 4,
-   "ObjectId": "armchair"
+   "ObjectId": "stool"
   },
   {
    "Row": 3,
@@ -205,13 +205,13 @@
    "Row": 4,
    "Col": 1,
    "RoomId": 4,
-   "ObjectId": "lamp"
+   "ObjectId": "washer"
   },
   {
    "Row": 4,
    "Col": 2,
    "RoomId": 5,
-   "ObjectId": "pouf"
+   "ObjectId": "chaise"
   },
   {
    "Row": 4,
@@ -235,7 +235,7 @@
    "Row": 5,
    "Col": 0,
    "RoomId": 4,
-   "ObjectId": "bookshelf"
+   "ObjectId": "sink"
   },
   {
    "Row": 5,
@@ -265,149 +265,71 @@
    "Row": 5,
    "Col": 5,
    "RoomId": 1,
-   "ObjectId": "clock"
+   "ObjectId": "plant"
   }
  ],
  "Suspects": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "ollie",
    "IsVictim": true
   },
   {
-   "CharacterId": "lou",
+   "CharacterId": "otto",
    "IsVictim": false
   },
   {
-   "CharacterId": "max",
+   "CharacterId": "bram",
    "IsVictim": false
   },
   {
-   "CharacterId": "ivy",
+   "CharacterId": "sid",
    "IsVictim": false
   },
   {
-   "CharacterId": "fizz",
+   "CharacterId": "bea",
    "IsVictim": false
   },
   {
-   "CharacterId": "gus",
+   "CharacterId": "dot",
    "IsVictim": false
   }
  ],
  "Solution": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "ollie",
    "Row": 4,
    "Col": 2
   },
   {
-   "CharacterId": "lou",
+   "CharacterId": "otto",
    "Row": 5,
    "Col": 3
   },
   {
-   "CharacterId": "max",
+   "CharacterId": "bram",
    "Row": 0,
    "Col": 1
   },
   {
-   "CharacterId": "ivy",
+   "CharacterId": "sid",
    "Row": 2,
    "Col": 0
   },
   {
-   "CharacterId": "fizz",
+   "CharacterId": "bea",
    "Row": 1,
    "Col": 4
   },
   {
-   "CharacterId": "gus",
+   "CharacterId": "dot",
    "Row": 3,
    "Col": 5
   }
  ],
- "MurdererId": "lou",
+ "MurdererId": "otto",
  "Clues": [
   {
    "ClueId": "c1",
-   "Parts": [
-    {
-     "Type": "VictimAlone",
-     "Subject": "",
-     "Target": "",
-     "Axis": "",
-     "Count": 0,
-     "Say": 1
-    }
-   ]
-  },
-  {
-   "ClueId": "c2",
-   "Parts": [
-    {
-     "Type": "OnFloor",
-     "Subject": "lou",
-     "Target": "rug",
-     "Axis": "",
-     "Count": 0,
-     "Say": 0
-    }
-   ]
-  },
-  {
-   "ClueId": "c3",
-   "Parts": [
-    {
-     "Type": "BesideObject",
-     "Subject": "max",
-     "Target": "pouf",
-     "Axis": "",
-     "Count": 0,
-     "Say": 1
-    }
-   ]
-  },
-  {
-   "ClueId": "c4",
-   "Parts": [
-    {
-     "Type": "OnSeat",
-     "Subject": "ivy",
-     "Target": "armchair",
-     "Axis": "",
-     "Count": 0,
-     "Say": 1
-    }
-   ]
-  },
-  {
-   "ClueId": "c5",
-   "Parts": [
-    {
-     "Type": "NotInRoom",
-     "Subject": "fizz",
-     "Target": "1",
-     "Axis": "",
-     "Count": 0,
-     "Say": 0
-    }
-   ]
-  },
-  {
-   "ClueId": "c6",
-   "Parts": [
-    {
-     "Type": "SameLineObject",
-     "Subject": "gus",
-     "Target": "armchair",
-     "Axis": "Row",
-     "Count": 0,
-     "Say": 2
-    }
-   ]
-  },
-  {
-   "ClueId": "c7",
    "Parts": [
     {
      "Type": "RoomCount",
@@ -415,7 +337,85 @@
      "Target": "1",
      "Axis": "",
      "Count": 1,
+     "Say": 3
+    }
+   ]
+  },
+  {
+   "ClueId": "c2",
+   "Parts": [
+    {
+     "Type": "SameLineObject",
+     "Subject": "dot",
+     "Target": "stool",
+     "Axis": "Row",
+     "Count": 0,
      "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c3",
+   "Parts": [
+    {
+     "Type": "NotInRoom",
+     "Subject": "bea",
+     "Target": "1",
+     "Axis": "",
+     "Count": 0,
+     "Say": 2
+    }
+   ]
+  },
+  {
+   "ClueId": "c4",
+   "Parts": [
+    {
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
+     "Count": 0,
+     "Say": 3
+    }
+   ]
+  },
+  {
+   "ClueId": "c5",
+   "Parts": [
+    {
+     "Type": "BesideObject",
+     "Subject": "bram",
+     "Target": "chaise",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c6",
+   "Parts": [
+    {
+     "Type": "OnFloor",
+     "Subject": "otto",
+     "Target": "rug",
+     "Axis": "",
+     "Count": 0,
+     "Say": 1
+    }
+   ]
+  },
+  {
+   "ClueId": "c7",
+   "Parts": [
+    {
+     "Type": "OnSeat",
+     "Subject": "sid",
+     "Target": "stool",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
     }
    ]
   }
@@ -426,7 +426,7 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "gus",
+     "Subject": "dot",
      "Target": "5",
      "Axis": "",
      "Count": 0,
@@ -439,7 +439,7 @@
    "Parts": [
     {
      "Type": "InRow",
-     "Subject": "max",
+     "Subject": "bram",
      "Target": "0",
      "Axis": "",
      "Count": 0,
@@ -452,7 +452,7 @@
    "Parts": [
     {
      "Type": "InRoom",
-     "Subject": "ivy",
+     "Subject": "sid",
      "Target": "4",
      "Axis": "",
      "Count": 0,
@@ -465,7 +465,7 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "fizz",
+     "Subject": "bea",
      "Target": "4",
      "Axis": "",
      "Count": 0,

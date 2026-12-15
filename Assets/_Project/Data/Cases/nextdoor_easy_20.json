@@ -5,40 +5,40 @@
  "CaseNumber": 20,
  "GridSize": 5,
  "Teaser": {
-  "en": "Board game night in the bedroom. Someone lost for good.",
-  "vi": "Đêm chơi cờ ở phòng ngủ. Có người thua một ván không thể gỡ."
+  "en": "Iris drove the number 9 bus for thirty years. Her last stop was the hall.",
+  "vi": "Bác Iris lái xe buýt số 9 suốt ba mươi năm. Trạm dừng cuối cùng của bác là sảnh."
  },
  "Rooms": [
   {
    "RoomId": 1,
-   "Floor": "B",
+   "Floor": "3",
    "Name": {
-    "en": "Bedroom",
-    "vi": "Phòng ngủ"
+    "en": "Attic",
+    "vi": "Gác mái"
    }
   },
   {
    "RoomId": 2,
-   "Floor": "C",
+   "Floor": "R",
    "Name": {
-    "en": "Cellar",
-    "vi": "Hầm rượu"
+    "en": "Garage",
+    "vi": "Nhà xe"
    }
   },
   {
    "RoomId": 3,
-   "Floor": "1",
+   "Floor": "4",
    "Name": {
-    "en": "Home Gym",
-    "vi": "Phòng tập"
+    "en": "Pool",
+    "vi": "Hồ bơi"
    }
   },
   {
    "RoomId": 4,
-   "Floor": "S",
+   "Floor": "H",
    "Name": {
-    "en": "Study",
-    "vi": "Thư phòng"
+    "en": "Hall",
+    "vi": "Sảnh"
    }
   }
  ],
@@ -47,31 +47,31 @@
    "Row": 0,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "bed"
+   "ObjectId": "mirror"
   },
   {
    "Row": 0,
    "Col": 1,
    "RoomId": 1,
-   "ObjectId": "rug"
+   "ObjectId": "crate"
   },
   {
    "Row": 0,
    "Col": 2,
    "RoomId": 1,
-   "ObjectId": ""
+   "ObjectId": "rockinghorse"
   },
   {
    "Row": 0,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": "barrel"
+   "ObjectId": ""
   },
   {
    "Row": 0,
    "Col": 4,
    "RoomId": 2,
-   "ObjectId": "barrel"
+   "ObjectId": "bicycle"
   },
   {
    "Row": 1,
@@ -89,13 +89,13 @@
    "Row": 1,
    "Col": 2,
    "RoomId": 1,
-   "ObjectId": "rug"
+   "ObjectId": ""
   },
   {
    "Row": 1,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": "rug"
+   "ObjectId": ""
   },
   {
    "Row": 1,
@@ -107,25 +107,25 @@
    "Row": 2,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": ""
+   "ObjectId": "rockinghorse"
   },
   {
    "Row": 2,
    "Col": 1,
    "RoomId": 1,
-   "ObjectId": ""
+   "ObjectId": "crate"
   },
   {
    "Row": 2,
    "Col": 2,
    "RoomId": 1,
-   "ObjectId": "rug"
+   "ObjectId": ""
   },
   {
    "Row": 2,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": ""
+   "ObjectId": "crate"
   },
   {
    "Row": 2,
@@ -148,14 +148,14 @@
   {
    "Row": 3,
    "Col": 2,
-   "RoomId": 4,
+   "RoomId": 3,
    "ObjectId": ""
   },
   {
    "Row": 3,
    "Col": 3,
    "RoomId": 4,
-   "ObjectId": "computer"
+   "ObjectId": ""
   },
   {
    "Row": 3,
@@ -173,13 +173,13 @@
    "Row": 4,
    "Col": 1,
    "RoomId": 3,
-   "ObjectId": "treadmill"
+   "ObjectId": "crate"
   },
   {
    "Row": 4,
    "Col": 2,
-   "RoomId": 4,
-   "ObjectId": ""
+   "RoomId": 3,
+   "ObjectId": "buffet"
   },
   {
    "Row": 4,
@@ -191,70 +191,70 @@
    "Row": 4,
    "Col": 4,
    "RoomId": 4,
-   "ObjectId": "computer"
+   "ObjectId": "mirror"
   }
  ],
  "Suspects": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "iris",
    "IsVictim": true
-  },
-  {
-   "CharacterId": "hank",
-   "IsVictim": false
-  },
-  {
-   "CharacterId": "ivy",
-   "IsVictim": false
   },
   {
    "CharacterId": "bram",
    "IsVictim": false
   },
   {
-   "CharacterId": "june",
+   "CharacterId": "theo",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "bea",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "omar",
    "IsVictim": false
   }
  ],
  "Solution": [
   {
-   "CharacterId": "victim",
-   "Row": 1,
-   "Col": 0
+   "CharacterId": "iris",
+   "Row": 4,
+   "Col": 3
   },
   {
-   "CharacterId": "hank",
-   "Row": 3,
+   "CharacterId": "bram",
+   "Row": 1,
    "Col": 1
   },
   {
-   "CharacterId": "ivy",
+   "CharacterId": "theo",
+   "Row": 3,
+   "Col": 4
+  },
+  {
+   "CharacterId": "bea",
    "Row": 0,
    "Col": 2
   },
   {
-   "CharacterId": "bram",
+   "CharacterId": "omar",
    "Row": 2,
-   "Col": 4
-  },
-  {
-   "CharacterId": "june",
-   "Row": 4,
-   "Col": 3
+   "Col": 0
   }
  ],
- "MurdererId": "ivy",
+ "MurdererId": "theo",
  "Clues": [
   {
    "ClueId": "c1",
    "Parts": [
     {
-     "Type": "VictimAlone",
-     "Subject": "",
-     "Target": "",
-     "Axis": "",
+     "Type": "ColOrder",
+     "Subject": "bram",
+     "Target": "bea",
+     "Axis": "Left",
      "Count": 0,
-     "Say": 2
+     "Say": 1
     }
    ]
   },
@@ -262,9 +262,9 @@
    "ClueId": "c2",
    "Parts": [
     {
-     "Type": "DifferentRooms",
-     "Subject": "hank",
-     "Target": "june",
+     "Type": "NotInRoom",
+     "Subject": "bea",
+     "Target": "2",
      "Axis": "",
      "Count": 0,
      "Say": 1
@@ -276,11 +276,11 @@
    "Parts": [
     {
      "Type": "BesideObject",
-     "Subject": "ivy",
-     "Target": "rug",
+     "Subject": "theo",
+     "Target": "mirror",
      "Axis": "",
      "Count": 0,
-     "Say": 0
+     "Say": 1
     }
    ]
   },
@@ -288,12 +288,12 @@
    "ClueId": "c4",
    "Parts": [
     {
-     "Type": "WithObject",
-     "Subject": "bram",
-     "Target": "rug",
-     "Axis": "",
+     "Type": "SameLineObject",
+     "Subject": "omar",
+     "Target": "mirror",
+     "Axis": "Col",
      "Count": 0,
-     "Say": 2
+     "Say": 1
     }
    ]
   },
@@ -301,10 +301,10 @@
    "ClueId": "c5",
    "Parts": [
     {
-     "Type": "SameLineObject",
-     "Subject": "june",
-     "Target": "computer",
-     "Axis": "Col",
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
      "Count": 0,
      "Say": 1
     }
@@ -316,9 +316,9 @@
    "ClueId": "h1",
    "Parts": [
     {
-     "Type": "InRoom",
-     "Subject": "hank",
-     "Target": "3",
+     "Type": "InRow",
+     "Subject": "bea",
+     "Target": "0",
      "Axis": "",
      "Count": 0,
      "Say": 0
@@ -329,9 +329,9 @@
    "ClueId": "h2",
    "Parts": [
     {
-     "Type": "InCol",
-     "Subject": "bram",
-     "Target": "4",
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "2",
      "Axis": "",
      "Count": 0,
      "Say": 0
@@ -342,9 +342,35 @@
    "ClueId": "h3",
    "Parts": [
     {
-     "Type": "InRow",
-     "Subject": "june",
-     "Target": "4",
+     "Type": "RoomCount",
+     "Subject": "",
+     "Target": "3",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h4",
+   "Parts": [
+    {
+     "Type": "InCol",
+     "Subject": "bram",
+     "Target": "1",
+     "Axis": "",
+     "Count": 0,
+     "Say": 0
+    }
+   ]
+  },
+  {
+   "ClueId": "h5",
+   "Parts": [
+    {
+     "Type": "WithPerson",
+     "Subject": "omar",
+     "Target": "bea",
      "Axis": "",
      "Count": 0,
      "Say": 0

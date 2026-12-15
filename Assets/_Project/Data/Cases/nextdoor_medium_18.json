@@ -5,48 +5,48 @@
  "CaseNumber": 18,
  "GridSize": 6,
  "Teaser": {
-  "en": "A welcome party for the new neighbour ended in the sunroom.",
-  "vi": "Tiệc chào hàng xóm mới kết thúc ở phòng kính."
+  "en": "Leo was hired to snap the winning cake. His last photo was taken in the garage.",
+  "vi": "Leo được thuê chụp ảnh chiếc bánh thắng giải. Bức ảnh cuối cùng của anh được chụp trong nhà xe."
  },
  "Rooms": [
   {
    "RoomId": 1,
-   "Floor": "V",
+   "Floor": "R",
    "Name": {
-    "en": "Sunroom",
-    "vi": "Phòng kính"
+    "en": "Garage",
+    "vi": "Nhà xe"
    }
   },
   {
    "RoomId": 2,
-   "Floor": "I",
+   "Floor": "D",
    "Name": {
-    "en": "Nursery",
-    "vi": "Phòng trẻ"
+    "en": "Dining Room",
+    "vi": "Phòng ăn"
    }
   },
   {
    "RoomId": 3,
-   "Floor": "2",
+   "Floor": "U",
    "Name": {
-    "en": "Music Room",
-    "vi": "Phòng nhạc"
+    "en": "Lounge",
+    "vi": "Phòng nghỉ"
    }
   },
   {
    "RoomId": 4,
-   "Floor": "J",
+   "Floor": "4",
    "Name": {
-    "en": "Jetty",
-    "vi": "Cầu tàu"
+    "en": "Pool",
+    "vi": "Hồ bơi"
    }
   },
   {
    "RoomId": 5,
-   "Floor": "3",
+   "Floor": "P",
    "Name": {
-    "en": "Attic",
-    "vi": "Gác mái"
+    "en": "Parlor",
+    "vi": "Phòng khách"
    }
   }
  ],
@@ -73,7 +73,7 @@
    "Row": 0,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": "toychest"
+   "ObjectId": "table"
   },
   {
    "Row": 0,
@@ -97,7 +97,7 @@
    "Row": 1,
    "Col": 1,
    "RoomId": 1,
-   "ObjectId": "flowers"
+   "ObjectId": "crate"
   },
   {
    "Row": 1,
@@ -121,13 +121,13 @@
    "Row": 1,
    "Col": 5,
    "RoomId": 2,
-   "ObjectId": "toychest"
+   "ObjectId": "table"
   },
   {
    "Row": 2,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "fan"
+   "ObjectId": "bicycle"
   },
   {
    "Row": 2,
@@ -139,7 +139,7 @@
    "Row": 2,
    "Col": 2,
    "RoomId": 1,
-   "ObjectId": "fan"
+   "ObjectId": "bicycle"
   },
   {
    "Row": 2,
@@ -157,13 +157,13 @@
    "Row": 2,
    "Col": 5,
    "RoomId": 3,
-   "ObjectId": "drums"
+   "ObjectId": "gifts"
   },
   {
    "Row": 3,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "flowers"
+   "ObjectId": "crate"
   },
   {
    "Row": 3,
@@ -193,7 +193,7 @@
    "Row": 3,
    "Col": 5,
    "RoomId": 3,
-   "ObjectId": "piano"
+   "ObjectId": "gramophone"
   },
   {
    "Row": 4,
@@ -211,7 +211,7 @@
    "Row": 4,
    "Col": 2,
    "RoomId": 4,
-   "ObjectId": "boat"
+   "ObjectId": "deckchair"
   },
   {
    "Row": 4,
@@ -223,7 +223,7 @@
    "Row": 4,
    "Col": 4,
    "RoomId": 5,
-   "ObjectId": "dresser"
+   "ObjectId": "balloons"
   },
   {
    "Row": 4,
@@ -241,19 +241,19 @@
    "Row": 5,
    "Col": 1,
    "RoomId": 4,
-   "ObjectId": "boat"
+   "ObjectId": "deckchair"
   },
   {
    "Row": 5,
    "Col": 2,
    "RoomId": 4,
-   "ObjectId": "boat"
+   "ObjectId": "deckchair"
   },
   {
    "Row": 5,
    "Col": 3,
    "RoomId": 4,
-   "ObjectId": "boat"
+   "ObjectId": "deckchair"
   },
   {
    "Row": 5,
@@ -270,74 +270,74 @@
  ],
  "Suspects": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "leo",
    "IsVictim": true
   },
   {
-   "CharacterId": "mona",
+   "CharacterId": "pip",
    "IsVictim": false
   },
   {
-   "CharacterId": "theo",
-   "IsVictim": false
-  },
-  {
-   "CharacterId": "lou",
-   "IsVictim": false
-  },
-  {
-   "CharacterId": "max",
+   "CharacterId": "omar",
    "IsVictim": false
   },
   {
    "CharacterId": "june",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "ivy",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "fizz",
    "IsVictim": false
   }
  ],
  "Solution": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "leo",
    "Row": 1,
    "Col": 2
   },
   {
-   "CharacterId": "mona",
+   "CharacterId": "pip",
    "Row": 2,
    "Col": 1
   },
   {
-   "CharacterId": "theo",
+   "CharacterId": "omar",
    "Row": 5,
    "Col": 3
   },
   {
-   "CharacterId": "lou",
+   "CharacterId": "june",
    "Row": 3,
    "Col": 4
   },
   {
-   "CharacterId": "max",
+   "CharacterId": "ivy",
    "Row": 0,
    "Col": 5
   },
   {
-   "CharacterId": "june",
+   "CharacterId": "fizz",
    "Row": 4,
    "Col": 0
   }
  ],
- "MurdererId": "mona",
+ "MurdererId": "pip",
  "Clues": [
   {
    "ClueId": "c1",
    "Parts": [
     {
-     "Type": "VictimAlone",
-     "Subject": "",
+     "Type": "WithOneOther",
+     "Subject": "fizz",
      "Target": "",
      "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 3
     }
    ]
   },
@@ -345,12 +345,12 @@
    "ClueId": "c2",
    "Parts": [
     {
-     "Type": "SameLineObject",
-     "Subject": "mona",
-     "Target": "boat",
-     "Axis": "Col",
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
      "Count": 0,
-     "Say": 0
+     "Say": 3
     }
    ]
   },
@@ -358,12 +358,12 @@
    "ClueId": "c3",
    "Parts": [
     {
-     "Type": "OnSeat",
-     "Subject": "theo",
-     "Target": "boat",
+     "Type": "WithObject",
+     "Subject": "ivy",
+     "Target": "rug",
      "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 0
     }
    ]
   },
@@ -372,8 +372,8 @@
    "Parts": [
     {
      "Type": "BesideObject",
-     "Subject": "lou",
-     "Target": "piano",
+     "Subject": "june",
+     "Target": "gramophone",
      "Axis": "",
      "Count": 0,
      "Say": 1
@@ -384,12 +384,12 @@
    "ClueId": "c5",
    "Parts": [
     {
-     "Type": "WithObject",
-     "Subject": "max",
-     "Target": "rug",
-     "Axis": "",
+     "Type": "SameLineObject",
+     "Subject": "pip",
+     "Target": "deckchair",
+     "Axis": "Col",
      "Count": 0,
-     "Say": 0
+     "Say": 2
     }
    ]
   },
@@ -397,12 +397,12 @@
    "ClueId": "c6",
    "Parts": [
     {
-     "Type": "WithOneOther",
-     "Subject": "june",
-     "Target": "",
+     "Type": "OnSeat",
+     "Subject": "omar",
+     "Target": "deckchair",
      "Axis": "",
      "Count": 0,
-     "Say": 0
+     "Say": 3
     }
    ]
   }
@@ -426,7 +426,7 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "lou",
+     "Subject": "june",
      "Target": "4",
      "Axis": "",
      "Count": 0,
@@ -439,7 +439,7 @@
    "Parts": [
     {
      "Type": "InRow",
-     "Subject": "max",
+     "Subject": "ivy",
      "Target": "0",
      "Axis": "",
      "Count": 0,
@@ -452,7 +452,7 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "june",
+     "Subject": "fizz",
      "Target": "0",
      "Axis": "",
      "Count": 0,
@@ -465,7 +465,7 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "theo",
+     "Subject": "omar",
      "Target": "3",
      "Axis": "",
      "Count": 0,

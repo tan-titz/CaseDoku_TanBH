@@ -5,40 +5,40 @@
  "CaseNumber": 25,
  "GridSize": 5,
  "Teaser": {
-  "en": "The doorbell rang twice. Then the study went silent.",
-  "vi": "Chuông cửa reo hai lần. Rồi thư phòng lặng ngắt."
+  "en": "Winnie ran the knitting club with an iron needle. The last stitch was dropped in the hall.",
+  "vi": "Bà Winnie điều hành hội đan len rất nghiêm. Mũi đan cuối cùng tuột ngay ở sảnh."
  },
  "Rooms": [
   {
    "RoomId": 1,
-   "Floor": "O",
+   "Floor": "D",
    "Name": {
-    "en": "Office",
-    "vi": "Văn phòng"
+    "en": "Dining Room",
+    "vi": "Phòng ăn"
    }
   },
   {
    "RoomId": 2,
-   "Floor": "U",
+   "Floor": "H",
    "Name": {
-    "en": "Lounge",
-    "vi": "Phòng nghỉ"
+    "en": "Hall",
+    "vi": "Sảnh"
    }
   },
   {
    "RoomId": 3,
-   "Floor": "Y",
+   "Floor": "V",
    "Name": {
-    "en": "Courtyard",
-    "vi": "Sân trong"
+    "en": "Sunroom",
+    "vi": "Phòng kính"
    }
   },
   {
    "RoomId": 4,
-   "Floor": "S",
+   "Floor": "I",
    "Name": {
-    "en": "Study",
-    "vi": "Thư phòng"
+    "en": "Nursery",
+    "vi": "Phòng trẻ"
    }
   }
  ],
@@ -47,37 +47,37 @@
    "Row": 0,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "computer"
+   "ObjectId": "table"
   },
   {
    "Row": 0,
    "Col": 1,
    "RoomId": 1,
-   "ObjectId": "plant"
+   "ObjectId": "rug"
   },
   {
    "Row": 0,
    "Col": 2,
    "RoomId": 1,
-   "ObjectId": "chair"
+   "ObjectId": ""
   },
   {
    "Row": 0,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": ""
+   "ObjectId": "petbed"
   },
   {
    "Row": 0,
    "Col": 4,
    "RoomId": 2,
-   "ObjectId": "tv"
+   "ObjectId": "balloons"
   },
   {
    "Row": 1,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": ""
+   "ObjectId": "table"
   },
   {
    "Row": 1,
@@ -107,13 +107,13 @@
    "Row": 2,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "chair"
+   "ObjectId": "table"
   },
   {
    "Row": 2,
    "Col": 1,
    "RoomId": 1,
-   "ObjectId": "plant"
+   "ObjectId": ""
   },
   {
    "Row": 2,
@@ -125,7 +125,7 @@
    "Row": 2,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": "plant"
+   "ObjectId": "armchair"
   },
   {
    "Row": 2,
@@ -143,19 +143,19 @@
    "Row": 3,
    "Col": 1,
    "RoomId": 3,
-   "ObjectId": ""
+   "ObjectId": "easel"
   },
   {
    "Row": 3,
    "Col": 2,
-   "RoomId": 3,
+   "RoomId": 4,
    "ObjectId": ""
   },
   {
    "Row": 3,
    "Col": 3,
    "RoomId": 4,
-   "ObjectId": ""
+   "ObjectId": "gifts"
   },
   {
    "Row": 3,
@@ -167,19 +167,19 @@
    "Row": 4,
    "Col": 0,
    "RoomId": 3,
-   "ObjectId": ""
+   "ObjectId": "armchair"
   },
   {
    "Row": 4,
    "Col": 1,
    "RoomId": 3,
-   "ObjectId": "plant"
+   "ObjectId": ""
   },
   {
    "Row": 4,
    "Col": 2,
-   "RoomId": 3,
-   "ObjectId": "fountain"
+   "RoomId": 4,
+   "ObjectId": "gifts"
   },
   {
    "Row": 4,
@@ -191,70 +191,70 @@
    "Row": 4,
    "Col": 4,
    "RoomId": 4,
-   "ObjectId": "computer"
+   "ObjectId": "rug"
   }
  ],
  "Suspects": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "winnie",
    "IsVictim": true
   },
   {
-   "CharacterId": "dot",
+   "CharacterId": "mona",
    "IsVictim": false
   },
   {
-   "CharacterId": "otto",
+   "CharacterId": "gus",
    "IsVictim": false
   },
   {
-   "CharacterId": "omar",
+   "CharacterId": "ivy",
    "IsVictim": false
   },
   {
-   "CharacterId": "pip",
+   "CharacterId": "lou",
    "IsVictim": false
   }
  ],
  "Solution": [
   {
-   "CharacterId": "victim",
-   "Row": 4,
+   "CharacterId": "winnie",
+   "Row": 0,
    "Col": 3
   },
   {
-   "CharacterId": "dot",
+   "CharacterId": "mona",
    "Row": 1,
    "Col": 1
   },
   {
-   "CharacterId": "otto",
-   "Row": 3,
-   "Col": 4
+   "CharacterId": "gus",
+   "Row": 4,
+   "Col": 0
   },
   {
-   "CharacterId": "omar",
-   "Row": 0,
+   "CharacterId": "ivy",
+   "Row": 3,
    "Col": 2
   },
   {
-   "CharacterId": "pip",
+   "CharacterId": "lou",
    "Row": 2,
-   "Col": 0
+   "Col": 4
   }
  ],
- "MurdererId": "otto",
+ "MurdererId": "lou",
  "Clues": [
   {
    "ClueId": "c1",
    "Parts": [
     {
-     "Type": "VictimAlone",
-     "Subject": "",
-     "Target": "",
+     "Type": "DifferentRooms",
+     "Subject": "ivy",
+     "Target": "gus",
      "Axis": "",
      "Count": 0,
-     "Say": 0
+     "Say": 1
     }
    ]
   },
@@ -262,12 +262,12 @@
    "ClueId": "c2",
    "Parts": [
     {
-     "Type": "ColOrder",
-     "Subject": "dot",
-     "Target": "omar",
-     "Axis": "Left",
+     "Type": "WithObject",
+     "Subject": "gus",
+     "Target": "easel",
+     "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 1
     }
    ]
   },
@@ -276,11 +276,11 @@
    "Parts": [
     {
      "Type": "BesideObject",
-     "Subject": "otto",
-     "Target": "computer",
+     "Subject": "mona",
+     "Target": "rug",
      "Axis": "",
      "Count": 0,
-     "Say": 1
+     "Say": 2
     }
    ]
   },
@@ -288,9 +288,9 @@
    "ClueId": "c4",
    "Parts": [
     {
-     "Type": "NotInRoom",
-     "Subject": "omar",
-     "Target": "2",
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
      "Axis": "",
      "Count": 0,
      "Say": 1
@@ -302,11 +302,11 @@
    "Parts": [
     {
      "Type": "SameLineObject",
-     "Subject": "pip",
-     "Target": "computer",
+     "Subject": "lou",
+     "Target": "rug",
      "Axis": "Col",
      "Count": 0,
-     "Say": 2
+     "Say": 3
     }
    ]
   }
@@ -316,9 +316,9 @@
    "ClueId": "h1",
    "Parts": [
     {
-     "Type": "InRow",
-     "Subject": "omar",
-     "Target": "0",
+     "Type": "InCol",
+     "Subject": "mona",
+     "Target": "1",
      "Axis": "",
      "Count": 0,
      "Say": 0
@@ -329,9 +329,9 @@
    "ClueId": "h2",
    "Parts": [
     {
-     "Type": "RoomCount",
-     "Subject": "",
-     "Target": "2",
+     "Type": "InRow",
+     "Subject": "gus",
+     "Target": "4",
      "Axis": "",
      "Count": 0,
      "Say": 0
@@ -342,35 +342,9 @@
    "ClueId": "h3",
    "Parts": [
     {
-     "Type": "RoomCount",
-     "Subject": "",
-     "Target": "3",
-     "Axis": "",
-     "Count": 0,
-     "Say": 0
-    }
-   ]
-  },
-  {
-   "ClueId": "h4",
-   "Parts": [
-    {
-     "Type": "InCol",
-     "Subject": "dot",
-     "Target": "1",
-     "Axis": "",
-     "Count": 0,
-     "Say": 0
-    }
-   ]
-  },
-  {
-   "ClueId": "h5",
-   "Parts": [
-    {
-     "Type": "WithPerson",
-     "Subject": "pip",
-     "Target": "omar",
+     "Type": "InRoom",
+     "Subject": "ivy",
+     "Target": "4",
      "Axis": "",
      "Count": 0,
      "Say": 0

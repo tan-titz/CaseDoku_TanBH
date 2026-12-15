@@ -30,6 +30,15 @@ CHARS = ["victim", "bram", "dot", "fizz", "nana", "otto", "lou",
 VICTIMS = ["basil", "tilly", "ned", "peg", "alf", "bess", "moe", "ruth", "walt", "edie",
            "clem", "fern", "kit", "gigi", "cy", "milo", "abe", "prue", "benny", "hazel",
            "rufus", "opal", "hugo", "vera", "ozzy", "lena", "gil", "ada", "felix", "dex"]
+# Victims of cases 11-20 (2026-12-13): rendered straight from the SVG by ArtSource/victims/render_victims.js and headless
+# Chrome with a transparent background into export/atlas_victim2.png (no Figma matte pair), 6 per row.
+VICTIMS2 = ["archie", "sonny", "mabel", "lenny", "doris", "polly", "frank", "gwen", "rocco", "iris",
+            "tess", "bruno", "olive", "nell", "percy", "wally", "daisy", "leo", "mags", "otis",
+            "cecil", "greta", "monty", "ingrid", "viktor", "rhoda", "jasper", "coco", "ezra", "lottie"]
+# Victims of cases 21-30 (2026-12-13): same route, render_victims.js 3 -> export/atlas_victim3.png.
+VICTIMS3 = ["nora", "boris", "lucy", "gordon", "winnie", "stan", "olga", "barney", "kitty", "hector",
+            "pearl", "fred", "ruby", "ollie", "dolly", "ernie", "flora", "cliff", "lulu", "barty",
+            "beatrix", "silas", "nadia", "rex", "maude", "lazlo", "celeste", "conrad", "vivi", "magnus"]
 FLOORS = list("HKOPBLCSWGUVDREFTMANYXZJ") + list("IQ1234")  # Nursery, Laundry, Home Gym, Music Room, Attic, Pool
 ICONS = ["back", "chevR", "undo", "clock", "heart", "info", "bulb", "pin", "pencil", "xmark",
          "close", "eraser", "check", "gear", "crown", "tv", "noads", "cards", "question", "stats",
@@ -186,52 +195,34 @@ def make_fx():
 
 
 def make_hand():
-    """Pointing hand for the guided first case (GuideView): a paper-white hand with an ink outline, the index
-    finger up, a stamp-red cuff and the skin's hard ink shadow. The fingertip is at the top centre of the finger
-    (GuideView puts the sprite's pivot there). Drawn 4x and scaled down."""
+    """Pointing hand for the guided first case (GuideView): a paper-cut sticker hand (cream paper, ink outline,
+    stamp-red cuff, white sticker border), index finger up. Source: ArtSource/gen/hand/hand_sticker_src.png, generated
+    on a plain white background (Figma "Tutorial hand · 4 mẫu", option D, 2026-12-11). The background is the white
+    region joined to the corners; the sticker border is a slightly darker paper white, so a 249 threshold keeps it.
+    Output is 336x448 (2x of the 168x224 rect GuideView shows it in), the hand centred and touching the top edge;
+    the fingertip lands at x 62, y 10 of the 168x224 rect (GuideView's pivot)."""
     from PIL import ImageFilter
-    s, W, H = 4, 168, 224
-    shapes = [  # (kind, box) in final pixels; fingers first, the palm covers their roots
-        ("rr", (52, 8, 84, 116, 16)),     # index finger
-        ("rr", (80, 74, 108, 126, 14)),   # middle
-        ("rr", (104, 82, 130, 132, 13)),  # ring
-        ("rr", (126, 94, 150, 138, 12)),  # little
-        ("rr", (48, 96, 148, 182, 30)),   # palm
-        ("el", (20, 100, 70, 146, 0)),    # thumb
-    ]
-
-    def box(b, grow=0):
-        x0, y0, x1, y1 = b[:4]
-        return [(x0 - grow) * s, (y0 - grow) * s, (x1 + grow) * s, (y1 + grow) * s]
-
-    def draw(d, kind, b, fill, grow=0):
-        if kind == "rr":
-            d.rounded_rectangle(box(b, grow), (b[4] + grow) * s, fill=fill)
-        else:
-            d.ellipse(box(b, grow), fill=fill)
-
-    stroke, shadow = 4, 7
-    img = Image.new("RGBA", (W * s, H * s), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    # Hard shadow: the whole outlined hand, offset straight down.
-    sh = Image.new("L", img.size, 0)
-    ds = ImageDraw.Draw(sh)
-    for kind, b in shapes:
-        draw(ds, kind, b, 255, stroke)
-    ds.rounded_rectangle(box((60, 170, 142, 208), stroke), 8 * s, fill=255)
-    img.paste(Image.new("RGBA", img.size, INK), (0, shadow * s), sh)
-    # Cuff, then each shape as ink outline + white fill, so every finger keeps its own outline over the next.
-    d.rounded_rectangle(box((60, 170, 142, 208), stroke), 8 * s, fill=INK)
-    d.rounded_rectangle(box((60, 170, 142, 208)), 6 * s, fill="#C8473A")
-    for kind, b in shapes:
-        draw(d, kind, b, INK, stroke)
-        draw(d, kind, b, "#FFFFFF")
-    # Knuckle creases and the line where the thumb meets the palm.
-    for x in (82, 106, 128):
-        d.line([(x * s, 98 * s), (x * s, 112 * s)], fill=INK, width=3 * s)
-    d.arc(box((40, 112, 78, 150)), 300, 30, fill=INK, width=3 * s)
-    img = img.resize((W, H), Image.LANCZOS)
-    img.save(OUT / "UI" / "ui_hand.png")
+    src = Image.open(GEN / "hand" / "hand_sticker_src.png").convert("RGB")
+    lum = np.asarray(src).astype(int).mean(2)
+    bg = Image.fromarray(((lum >= 249) * 255).astype(np.uint8)).copy()
+    w, h = bg.size
+    for c in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1)):
+        ImageDraw.floodfill(bg, c, 128)
+    fg = Image.fromarray(((np.asarray(bg) != 128) * 255).astype(np.uint8)).copy()
+    # Open then close, to drop paper-grain specks on the edge, then fill any hole left inside.
+    fg = fg.filter(ImageFilter.MinFilter(5)).filter(ImageFilter.MaxFilter(5))
+    fg = fg.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
+    ImageDraw.floodfill(fg, (0, 0), 128)
+    fg = Image.fromarray(((np.asarray(fg) != 128) * 255).astype(np.uint8))
+    mask = fg.filter(ImageFilter.GaussianBlur(1.2))
+    img = src.copy()
+    img.putalpha(mask)
+    img = img.crop(mask.getbbox())
+    cw, ch = img.size
+    tw = max(cw, round(ch * 0.75))
+    canvas = Image.new("RGBA", (tw, round(tw / 0.75)), (0, 0, 0, 0))
+    canvas.paste(img, ((tw - cw) // 2, 0))
+    canvas.resize((336, 448), Image.LANCZOS).save(OUT / "UI" / "ui_hand.png")
     return 1
 
 
@@ -260,6 +251,8 @@ def copy_fonts():
 if __name__ == "__main__":
     print("chars", slice_atlas("char", CHARS, 7, 256, "char_", "Characters"))
     print("victims", slice_atlas("victim", VICTIMS, 6, 256, "char_", "Characters"))
+    print("victims 11-20", slice_atlas("victim2", VICTIMS2, 6, 256, "char_", "Characters"))
+    print("victims 21-30", slice_atlas("victim3", VICTIMS3, 6, 256, "char_", "Characters"))
     print("floors", slice_atlas("floor", FLOORS, 8, 312, "floor_", "Floors"))
     print("icons", slice_atlas("icon", ICONS, 10, 96, "icon_", "Icons"))
     print("ui", make_ui())

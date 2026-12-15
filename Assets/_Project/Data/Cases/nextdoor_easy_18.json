@@ -5,40 +5,40 @@
  "CaseNumber": 18,
  "GridSize": 5,
  "Teaser": {
-  "en": "Someone came to borrow a cup of sugar and left a body in the office.",
-  "vi": "Có người sang mượn chén đường và để lại một cái xác ở văn phòng."
+  "en": "Gwen told the class to breathe in, breathe out. In the home gym, she stopped at breathe in.",
+  "vi": "Cô Gwen bảo cả lớp hít vào, thở ra. Ở phòng tập, cô dừng lại ở nhịp hít vào."
  },
  "Rooms": [
   {
    "RoomId": 1,
-   "Floor": "O",
+   "Floor": "1",
    "Name": {
-    "en": "Office",
-    "vi": "Văn phòng"
+    "en": "Home Gym",
+    "vi": "Phòng tập"
    }
   },
   {
    "RoomId": 2,
-   "Floor": "H",
+   "Floor": "W",
    "Name": {
-    "en": "Hall",
-    "vi": "Sảnh"
+    "en": "Bathroom",
+    "vi": "Phòng tắm"
    }
   },
   {
    "RoomId": 3,
-   "Floor": "B",
-   "Name": {
-    "en": "Bedroom",
-    "vi": "Phòng ngủ"
-   }
-  },
-  {
-   "RoomId": 4,
    "Floor": "I",
    "Name": {
     "en": "Nursery",
     "vi": "Phòng trẻ"
+   }
+  },
+  {
+   "RoomId": 4,
+   "Floor": "C",
+   "Name": {
+    "en": "Cellar",
+    "vi": "Hầm rượu"
    }
   }
  ],
@@ -53,7 +53,7 @@
    "Row": 0,
    "Col": 1,
    "RoomId": 3,
-   "ObjectId": "lamp"
+   "ObjectId": "gifts"
   },
   {
    "Row": 0,
@@ -71,7 +71,7 @@
    "Row": 0,
    "Col": 4,
    "RoomId": 4,
-   "ObjectId": "beanbag"
+   "ObjectId": "stool"
   },
   {
    "Row": 1,
@@ -83,19 +83,19 @@
    "Row": 1,
    "Col": 1,
    "RoomId": 3,
-   "ObjectId": "bed"
+   "ObjectId": "rockinghorse"
   },
   {
    "Row": 1,
    "Col": 2,
    "RoomId": 4,
-   "ObjectId": "toychest"
+   "ObjectId": "barrel"
   },
   {
    "Row": 1,
    "Col": 3,
    "RoomId": 4,
-   "ObjectId": "toychest"
+   "ObjectId": "barrel"
   },
   {
    "Row": 1,
@@ -125,19 +125,19 @@
    "Row": 2,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": "doormat"
+   "ObjectId": "rug"
   },
   {
    "Row": 2,
    "Col": 4,
    "RoomId": 2,
-   "ObjectId": "table"
+   "ObjectId": "bathtub"
   },
   {
    "Row": 3,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "computer"
+   "ObjectId": "plant"
   },
   {
    "Row": 3,
@@ -149,13 +149,13 @@
    "Row": 3,
    "Col": 2,
    "RoomId": 1,
-   "ObjectId": "computer"
+   "ObjectId": "plant"
   },
   {
    "Row": 3,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": "clock"
+   "ObjectId": "sink"
   },
   {
    "Row": 3,
@@ -179,7 +179,7 @@
    "Row": 4,
    "Col": 2,
    "RoomId": 1,
-   "ObjectId": "computer"
+   "ObjectId": "plant"
   },
   {
    "Row": 4,
@@ -196,65 +196,65 @@
  ],
  "Suspects": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "gwen",
    "IsVictim": true
+  },
+  {
+   "CharacterId": "rosa",
+   "IsVictim": false
   },
   {
    "CharacterId": "fizz",
    "IsVictim": false
   },
   {
-   "CharacterId": "mona",
+   "CharacterId": "bea",
    "IsVictim": false
   },
   {
-   "CharacterId": "max",
-   "IsVictim": false
-  },
-  {
-   "CharacterId": "theo",
+   "CharacterId": "wren",
    "IsVictim": false
   }
  ],
  "Solution": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "gwen",
    "Row": 2,
    "Col": 0
   },
   {
-   "CharacterId": "fizz",
+   "CharacterId": "rosa",
    "Row": 0,
    "Col": 2
   },
   {
-   "CharacterId": "mona",
+   "CharacterId": "fizz",
    "Row": 4,
    "Col": 3
   },
   {
-   "CharacterId": "max",
+   "CharacterId": "bea",
    "Row": 3,
    "Col": 1
   },
   {
-   "CharacterId": "theo",
+   "CharacterId": "wren",
    "Row": 1,
    "Col": 4
   }
  ],
- "MurdererId": "max",
+ "MurdererId": "bea",
  "Clues": [
   {
    "ClueId": "c1",
    "Parts": [
     {
-     "Type": "VictimAlone",
-     "Subject": "",
-     "Target": "",
+     "Type": "BesideObject",
+     "Subject": "bea",
+     "Target": "plant",
      "Axis": "",
      "Count": 0,
-     "Say": 1
+     "Say": 0
     }
    ]
   },
@@ -263,11 +263,11 @@
    "Parts": [
     {
      "Type": "ColOrder",
-     "Subject": "fizz",
-     "Target": "theo",
+     "Subject": "rosa",
+     "Target": "wren",
      "Axis": "Left",
      "Count": 0,
-     "Say": 1
+     "Say": 0
     }
    ]
   },
@@ -275,12 +275,12 @@
    "ClueId": "c3",
    "Parts": [
     {
-     "Type": "WithObject",
-     "Subject": "mona",
-     "Target": "doormat",
+     "Type": "WithOneOther",
+     "Subject": "wren",
+     "Target": "",
      "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 3
     }
    ]
   },
@@ -288,12 +288,12 @@
    "ClueId": "c4",
    "Parts": [
     {
-     "Type": "BesideObject",
-     "Subject": "max",
-     "Target": "computer",
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
      "Axis": "",
      "Count": 0,
-     "Say": 0
+     "Say": 3
     }
    ]
   },
@@ -301,12 +301,12 @@
    "ClueId": "c5",
    "Parts": [
     {
-     "Type": "WithOneOther",
-     "Subject": "theo",
-     "Target": "",
+     "Type": "WithObject",
+     "Subject": "fizz",
+     "Target": "rug",
      "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 0
     }
    ]
   }
@@ -330,7 +330,7 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "fizz",
+     "Subject": "rosa",
      "Target": "2",
      "Axis": "",
      "Count": 0,
@@ -343,7 +343,7 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "mona",
+     "Subject": "fizz",
      "Target": "3",
      "Axis": "",
      "Count": 0,
@@ -356,7 +356,7 @@
    "Parts": [
     {
      "Type": "InRow",
-     "Subject": "theo",
+     "Subject": "wren",
      "Target": "1",
      "Axis": "",
      "Count": 0,

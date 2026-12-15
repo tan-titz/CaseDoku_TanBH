@@ -5,40 +5,40 @@
  "CaseNumber": 17,
  "GridSize": 5,
  "Teaser": {
-  "en": "The study door was locked from the inside. Or was it?",
-  "vi": "Cửa thư phòng khóa từ bên trong. Thật vậy sao?"
+  "en": "Frank the barber gave the neighbours a trim. In the hall, someone gave him a much closer shave.",
+  "vi": "Bác thợ cắt tóc Frank tỉa tóc cho cả xóm. Ở sảnh, có người đã tỉa luôn cả bác."
  },
  "Rooms": [
   {
    "RoomId": 1,
-   "Floor": "S",
+   "Floor": "H",
    "Name": {
-    "en": "Study",
-    "vi": "Thư phòng"
+    "en": "Hall",
+    "vi": "Sảnh"
    }
   },
   {
    "RoomId": 2,
-   "Floor": "D",
+   "Floor": "P",
    "Name": {
-    "en": "Dining Room",
-    "vi": "Phòng ăn"
+    "en": "Parlor",
+    "vi": "Phòng khách"
    }
   },
   {
    "RoomId": 3,
-   "Floor": "2",
+   "Floor": "G",
    "Name": {
-    "en": "Music Room",
-    "vi": "Phòng nhạc"
+    "en": "Gallery",
+    "vi": "Phòng tranh"
    }
   },
   {
    "RoomId": 4,
-   "Floor": "L",
+   "Floor": "B",
    "Name": {
-    "en": "Library",
-    "vi": "Thư viện"
+    "en": "Bedroom",
+    "vi": "Phòng ngủ"
    }
   }
  ],
@@ -53,7 +53,7 @@
    "Row": 0,
    "Col": 1,
    "RoomId": 3,
-   "ObjectId": "drums"
+   "ObjectId": "easel"
   },
   {
    "Row": 0,
@@ -89,7 +89,7 @@
    "Row": 1,
    "Col": 2,
    "RoomId": 4,
-   "ObjectId": "bookshelf"
+   "ObjectId": "mirror"
   },
   {
    "Row": 1,
@@ -113,7 +113,7 @@
    "Row": 2,
    "Col": 1,
    "RoomId": 1,
-   "ObjectId": "chair"
+   "ObjectId": "armchair"
   },
   {
    "Row": 2,
@@ -143,7 +143,7 @@
    "Row": 3,
    "Col": 1,
    "RoomId": 1,
-   "ObjectId": "bookshelf"
+   "ObjectId": "mirror"
   },
   {
    "Row": 3,
@@ -161,13 +161,13 @@
    "Row": 3,
    "Col": 4,
    "RoomId": 2,
-   "ObjectId": "table"
+   "ObjectId": "gifts"
   },
   {
    "Row": 4,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "bookshelf"
+   "ObjectId": "mirror"
   },
   {
    "Row": 4,
@@ -179,36 +179,36 @@
    "Row": 4,
    "Col": 2,
    "RoomId": 1,
-   "ObjectId": "computer"
+   "ObjectId": "balloons"
   },
   {
    "Row": 4,
    "Col": 3,
    "RoomId": 2,
-   "ObjectId": "table"
+   "ObjectId": "gifts"
   },
   {
    "Row": 4,
    "Col": 4,
    "RoomId": 2,
-   "ObjectId": "chair"
+   "ObjectId": "armchair"
   }
  ],
  "Suspects": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "frank",
    "IsVictim": true
   },
   {
-   "CharacterId": "ivy",
-   "IsVictim": false
-  },
-  {
-   "CharacterId": "bram",
-   "IsVictim": false
-  },
-  {
    "CharacterId": "theo",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "omar",
+   "IsVictim": false
+  },
+  {
+   "CharacterId": "lou",
    "IsVictim": false
   },
   {
@@ -218,22 +218,22 @@
  ],
  "Solution": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "frank",
    "Row": 3,
    "Col": 0
   },
   {
-   "CharacterId": "ivy",
+   "CharacterId": "theo",
    "Row": 1,
    "Col": 1
   },
   {
-   "CharacterId": "bram",
+   "CharacterId": "omar",
    "Row": 2,
    "Col": 2
   },
   {
-   "CharacterId": "theo",
+   "CharacterId": "lou",
    "Row": 4,
    "Col": 4
   },
@@ -243,18 +243,18 @@
    "Col": 3
   }
  ],
- "MurdererId": "bram",
+ "MurdererId": "omar",
  "Clues": [
   {
    "ClueId": "c1",
    "Parts": [
     {
-     "Type": "VictimAlone",
-     "Subject": "",
-     "Target": "",
+     "Type": "OnFloor",
+     "Subject": "theo",
+     "Target": "rug",
      "Axis": "",
      "Count": 0,
-     "Say": 1
+     "Say": 3
     }
    ]
   },
@@ -262,12 +262,12 @@
    "ClueId": "c2",
    "Parts": [
     {
-     "Type": "OnFloor",
-     "Subject": "ivy",
-     "Target": "rug",
+     "Type": "OnSeat",
+     "Subject": "lou",
+     "Target": "armchair",
      "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 1
     }
    ]
   },
@@ -276,11 +276,11 @@
    "Parts": [
     {
      "Type": "SameLineObject",
-     "Subject": "bram",
-     "Target": "chair",
+     "Subject": "omar",
+     "Target": "armchair",
      "Axis": "Row",
      "Count": 0,
-     "Say": 2
+     "Say": 3
     }
    ]
   },
@@ -288,12 +288,12 @@
    "ClueId": "c4",
    "Parts": [
     {
-     "Type": "OnSeat",
-     "Subject": "theo",
-     "Target": "chair",
+     "Type": "WithObject",
+     "Subject": "otto",
+     "Target": "mirror",
      "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 3
     }
    ]
   },
@@ -301,12 +301,12 @@
    "ClueId": "c5",
    "Parts": [
     {
-     "Type": "WithObject",
-     "Subject": "otto",
-     "Target": "bookshelf",
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
      "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 3
     }
    ]
   }
@@ -317,7 +317,7 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "ivy",
+     "Subject": "theo",
      "Target": "1",
      "Axis": "",
      "Count": 0,
@@ -330,7 +330,7 @@
    "Parts": [
     {
      "Type": "InRow",
-     "Subject": "theo",
+     "Subject": "lou",
      "Target": "4",
      "Axis": "",
      "Count": 0,

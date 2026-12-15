@@ -30,12 +30,25 @@ namespace CaseDoku.UI
         Streak      // Daily done, streak up
     }
 
+    // Who wins when voices run out. A sound never takes a voice from one with a higher priority.
+    public enum SfxPriority
+    {
+        Ui,      // taps on menus and tools: many, short, fine to lose
+        Play,    // moves on the board: the player's own action, should be heard
+        Moment   // win, fail, rewards, purchase, unlock: the payoff, must never be cut
+    }
+
     // Plays sound effects and the music. Lives in the Main scene; call SoundPlayer.Play(Sfx.X) from anywhere.
     // Silent when the scene has no SoundPlayer or a sound has no clip.
     //
     // Each sound may have several clips (one is picked at random, never the same twice in a row) and a pitch
     // jitter, so a sound heard a hundred times in a case does not tire the ear. Voices come from a small pool,
     // so short sounds overlap instead of cutting each other off; the same sound twice within MinGap plays once.
+    //
+    // Priority (PriorityOf): when every voice is busy, the new sound takes the voice of the lowest-priority sound
+    // playing (the oldest among equals), or is dropped if all of them rank above it. One sound holds at most
+    // MaxSameSound voices, so tapping fast re-uses its own voices instead of filling the pool. While a Moment
+    // plays, Ui sounds are played quieter, so a reward or a win stays on top of tab taps.
     public class SoundPlayer : MonoBehaviour
     {
         [Serializable]
@@ -50,7 +63,9 @@ namespace CaseDoku.UI
         }
 
         private const int Voices = 8;
+        private const int MaxSameSound = 2;
         private const float MinGap = 0.05f;
+        private const float UiUnderMoment = 0.5f; // Ui sound volume while a Moment plays, times its normal volume
         private const float DuckLevel = 0.3f;     // music volume while ducked, times its normal volume
         private const float DuckFadeSpeed = 2f;   // volume per second
 
@@ -65,9 +80,13 @@ namespace CaseDoku.UI
         private readonly Dictionary<Sfx, float> _lastPlayed = new();
         private readonly Dictionary<Sfx, int> _lastClip = new();
         private AudioSource[] _voices;
+        private Sfx[] _voiceSound;          // what each voice is playing (valid while it plays)
+        private SfxPriority[] _voicePriority;
+        private float[] _voiceStart;
         private AudioSource _musicSource;
         private int _nextVoice;
         private float _duckUntil;
+        private float _momentUntil;
 
         // Follows the Sound setting; AppRoot keeps it in sync (the setting itself is saved in PlayerProgress).
         public static bool Muted
@@ -87,6 +106,9 @@ namespace CaseDoku.UI
 
             _voices = new AudioSource[Voices];
             for (int i = 0; i < Voices; i++) _voices[i] = NewSource(false);
+            _voiceSound = new Sfx[Voices];
+            _voicePriority = new SfxPriority[Voices];
+            _voiceStart = new float[Voices];
             _musicSource = NewSource(true);
             _musicSource.clip = _music;
             _musicSource.volume = _musicVolume;
@@ -140,13 +162,49 @@ namespace CaseDoku.UI
             AudioClip clip = PickClip(id, e.Clips);
             if (clip == null) return;
 
-            AudioSource voice = FreeVoice();
+            SfxPriority priority = PriorityOf(id);
+            int index = PickVoice(id, priority);
+            if (index < 0) return; // every voice is busy with something more important
+
+            AudioSource voice = _voices[index];
+            voice.Stop();
             voice.clip = clip;
-            voice.volume = e.Volume;
+            voice.volume = e.Volume * (priority == SfxPriority.Ui && now < _momentUntil ? UiUnderMoment : 1f);
             voice.pitch = 1f + UnityEngine.Random.Range(-e.PitchJitter, e.PitchJitter);
             voice.Play();
+            _voiceSound[index] = id;
+            _voicePriority[index] = priority;
+            _voiceStart[index] = now;
 
             if (e.DucksMusic) _duckUntil = Mathf.Max(_duckUntil, now + clip.length);
+            if (priority == SfxPriority.Moment) _momentUntil = Mathf.Max(_momentUntil, now + clip.length);
+        }
+
+        public static SfxPriority PriorityOf(Sfx id)
+        {
+            switch (id)
+            {
+                case Sfx.Click:
+                case Sfx.Chip:
+                case Sfx.Tool:
+                case Sfx.PopupOpen:
+                case Sfx.PopupClose:
+                case Sfx.CaseOpen:
+                    return SfxPriority.Ui;
+                case Sfx.Win:
+                case Sfx.Fail:
+                case Sfx.HardCase:
+                case Sfx.Reward:
+                case Sfx.RewardLand:
+                case Sfx.Gift:
+                case Sfx.Purchase:
+                case Sfx.Unlock:
+                case Sfx.NewChapter:
+                case Sfx.Streak:
+                    return SfxPriority.Moment;
+                default: // Mark, Unmark, Place, Wrong, Hint, Board
+                    return SfxPriority.Play;
+            }
         }
 
         // A random clip, never the one played last time (when there is a choice).
@@ -164,19 +222,37 @@ namespace CaseDoku.UI
             return clips[pick];
         }
 
-        // An idle voice if there is one, else the one that started longest ago.
-        private AudioSource FreeVoice()
+        // The voice for a new sound, or -1 to drop it:
+        // 1. the sound already holds MaxSameSound voices: restart its oldest one;
+        // 2. an idle voice;
+        // 3. the lowest-priority voice playing (the oldest among equals), if it does not rank above the new sound.
+        private int PickVoice(Sfx id, SfxPriority priority)
         {
+            int same = 0, oldestSame = -1;
             for (int i = 0; i < Voices; i++)
             {
-                AudioSource v = _voices[(_nextVoice + i) % Voices];
-                if (v.isPlaying) continue;
-                _nextVoice = (_nextVoice + i + 1) % Voices;
+                if (!_voices[i].isPlaying || _voiceSound[i] != id) continue;
+                same++;
+                if (oldestSame < 0 || _voiceStart[i] < _voiceStart[oldestSame]) oldestSame = i;
+            }
+            if (same >= MaxSameSound) return oldestSame;
+
+            for (int i = 0; i < Voices; i++)
+            {
+                int v = (_nextVoice + i) % Voices;
+                if (_voices[v].isPlaying) continue;
+                _nextVoice = (v + 1) % Voices;
                 return v;
             }
-            AudioSource oldest = _voices[_nextVoice];
-            _nextVoice = (_nextVoice + 1) % Voices;
-            return oldest;
+
+            int victim = -1;
+            for (int i = 0; i < Voices; i++)
+            {
+                if (victim < 0 || _voicePriority[i] < _voicePriority[victim]
+                    || (_voicePriority[i] == _voicePriority[victim] && _voiceStart[i] < _voiceStart[victim]))
+                    victim = i;
+            }
+            return _voicePriority[victim] > priority ? -1 : victim;
         }
 
         private void Update()

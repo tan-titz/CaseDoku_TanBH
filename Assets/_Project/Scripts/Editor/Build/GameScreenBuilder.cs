@@ -197,8 +197,8 @@ public static class GameScreenBuilder
         Button catcher = MakeButton(catcherImage, press: false);
 
         // The hand's parent sits on the hole's centre, turned so the finger points up and to the left; the art moves
-        // along the finger. The art's pivot is the fingertip (ui_hand is drawn by make_hand in export_unity_art.py:
-        // 168x224, fingertip at x 68, y 4).
+        // along the finger. The art's pivot is the fingertip (ui_hand comes from make_hand in export_unity_art.py:
+        // a 336x448 sticker shown in a 168x224 rect, fingertip at x 62, y 10 of that rect).
         RectTransform hand = AddRect("Hand", rect);
         Center(hand, new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero);
         hand.localRotation = Quaternion.Euler(0f, 0f, 20f);
@@ -206,7 +206,7 @@ public static class GameScreenBuilder
         RectTransform art = handArt.rectTransform;
         art.anchorMin = art.anchorMax = new Vector2(0.5f, 0.5f);
         art.sizeDelta = new Vector2(168f, 224f);
-        art.pivot = new Vector2(68f / 168f, 1f - 4f / 224f);
+        art.pivot = new Vector2(62f / 168f, 1f - 10f / 224f);
         art.anchoredPosition = Vector2.zero;
 
         Image bubble = AddImage("Bubble", rect, Color.white, T.Ui("card"));

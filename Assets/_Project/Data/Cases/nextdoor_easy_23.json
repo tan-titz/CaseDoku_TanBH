@@ -5,12 +5,28 @@
  "CaseNumber": 23,
  "GridSize": 5,
  "Teaser": {
-  "en": "Someone brought a cake to the parlor. Someone else brought trouble.",
-  "vi": "Có người mang bánh tới phòng khách. Có người khác mang theo rắc rối."
+  "en": "Lucy painted the nursery a soft yellow. She never saw it dry.",
+  "vi": "Cô Lucy sơn phòng trẻ màu vàng nhạt. Cô không kịp nhìn lớp sơn khô."
  },
  "Rooms": [
   {
    "RoomId": 1,
+   "Floor": "K",
+   "Name": {
+    "en": "Kitchen",
+    "vi": "Bếp"
+   }
+  },
+  {
+   "RoomId": 2,
+   "Floor": "I",
+   "Name": {
+    "en": "Nursery",
+    "vi": "Phòng trẻ"
+   }
+  },
+  {
+   "RoomId": 3,
    "Floor": "3",
    "Name": {
     "en": "Attic",
@@ -18,27 +34,11 @@
    }
   },
   {
-   "RoomId": 2,
-   "Floor": "P",
-   "Name": {
-    "en": "Parlor",
-    "vi": "Phòng khách"
-   }
-  },
-  {
-   "RoomId": 3,
-   "Floor": "H",
-   "Name": {
-    "en": "Hall",
-    "vi": "Sảnh"
-   }
-  },
-  {
    "RoomId": 4,
-   "Floor": "4",
+   "Floor": "E",
    "Name": {
-    "en": "Pool",
-    "vi": "Hồ bơi"
+    "en": "Garden",
+    "vi": "Vườn"
    }
   }
  ],
@@ -47,7 +47,7 @@
    "Row": 0,
    "Col": 0,
    "RoomId": 1,
-   "ObjectId": "dresser"
+   "ObjectId": "sink"
   },
   {
    "Row": 0,
@@ -59,7 +59,7 @@
    "Row": 0,
    "Col": 2,
    "RoomId": 1,
-   "ObjectId": "dresser"
+   "ObjectId": "sink"
   },
   {
    "Row": 0,
@@ -71,7 +71,7 @@
    "Row": 0,
    "Col": 4,
    "RoomId": 3,
-   "ObjectId": "clock"
+   "ObjectId": "easel"
   },
   {
    "Row": 1,
@@ -101,19 +101,19 @@
    "Row": 1,
    "Col": 4,
    "RoomId": 3,
-   "ObjectId": "armchair"
+   "ObjectId": "rockinghorse"
   },
   {
    "Row": 2,
    "Col": 0,
    "RoomId": 2,
-   "ObjectId": "piano"
+   "ObjectId": "toychest"
   },
   {
    "Row": 2,
    "Col": 1,
    "RoomId": 2,
-   "ObjectId": "armchair"
+   "ObjectId": "rockinghorse"
   },
   {
    "Row": 2,
@@ -137,13 +137,13 @@
    "Row": 3,
    "Col": 0,
    "RoomId": 2,
-   "ObjectId": "lamp"
+   "ObjectId": "gifts"
   },
   {
    "Row": 3,
    "Col": 1,
    "RoomId": 2,
-   "ObjectId": "lamp"
+   "ObjectId": "gifts"
   },
   {
    "Row": 3,
@@ -155,7 +155,7 @@
    "Row": 3,
    "Col": 3,
    "RoomId": 4,
-   "ObjectId": "lounger"
+   "ObjectId": "hammock"
   },
   {
    "Row": 3,
@@ -191,67 +191,67 @@
    "Row": 4,
    "Col": 4,
    "RoomId": 4,
-   "ObjectId": "lounger"
+   "ObjectId": "hammock"
   }
  ],
  "Suspects": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "lucy",
    "IsVictim": true
   },
   {
-   "CharacterId": "otto",
+   "CharacterId": "gus",
    "IsVictim": false
   },
   {
-   "CharacterId": "sid",
+   "CharacterId": "ivy",
    "IsVictim": false
   },
   {
-   "CharacterId": "rosa",
+   "CharacterId": "nana",
    "IsVictim": false
   },
   {
-   "CharacterId": "dot",
+   "CharacterId": "pip",
    "IsVictim": false
   }
  ],
  "Solution": [
   {
-   "CharacterId": "victim",
+   "CharacterId": "lucy",
    "Row": 4,
    "Col": 2
   },
   {
-   "CharacterId": "otto",
+   "CharacterId": "gus",
    "Row": 0,
    "Col": 3
   },
   {
-   "CharacterId": "sid",
+   "CharacterId": "ivy",
    "Row": 2,
    "Col": 1
   },
   {
-   "CharacterId": "rosa",
+   "CharacterId": "nana",
    "Row": 3,
    "Col": 4
   },
   {
-   "CharacterId": "dot",
+   "CharacterId": "pip",
    "Row": 1,
    "Col": 0
   }
  ],
- "MurdererId": "sid",
+ "MurdererId": "ivy",
  "Clues": [
   {
    "ClueId": "c1",
    "Parts": [
     {
-     "Type": "VictimAlone",
-     "Subject": "",
-     "Target": "",
+     "Type": "DifferentRooms",
+     "Subject": "gus",
+     "Target": "pip",
      "Axis": "",
      "Count": 0,
      "Say": 1
@@ -262,12 +262,12 @@
    "ClueId": "c2",
    "Parts": [
     {
-     "Type": "DifferentRooms",
-     "Subject": "otto",
-     "Target": "dot",
+     "Type": "OnSeat",
+     "Subject": "ivy",
+     "Target": "rockinghorse",
      "Axis": "",
      "Count": 0,
-     "Say": 2
+     "Say": 3
     }
    ]
   },
@@ -275,12 +275,12 @@
    "ClueId": "c3",
    "Parts": [
     {
-     "Type": "OnSeat",
-     "Subject": "sid",
-     "Target": "armchair",
+     "Type": "BesideObject",
+     "Subject": "pip",
+     "Target": "sink",
      "Axis": "",
      "Count": 0,
-     "Say": 1
+     "Say": 3
     }
    ]
   },
@@ -288,12 +288,12 @@
    "ClueId": "c4",
    "Parts": [
     {
-     "Type": "SameLineObject",
-     "Subject": "rosa",
-     "Target": "lounger",
-     "Axis": "Row",
+     "Type": "VictimAlone",
+     "Subject": "",
+     "Target": "",
+     "Axis": "",
      "Count": 0,
-     "Say": 0
+     "Say": 3
     }
    ]
   },
@@ -301,12 +301,12 @@
    "ClueId": "c5",
    "Parts": [
     {
-     "Type": "BesideObject",
-     "Subject": "dot",
-     "Target": "dresser",
-     "Axis": "",
+     "Type": "SameLineObject",
+     "Subject": "nana",
+     "Target": "hammock",
+     "Axis": "Row",
      "Count": 0,
-     "Say": 1
+     "Say": 3
     }
    ]
   }
@@ -317,7 +317,7 @@
    "Parts": [
     {
      "Type": "InCol",
-     "Subject": "dot",
+     "Subject": "pip",
      "Target": "0",
      "Axis": "",
      "Count": 0,
@@ -330,7 +330,7 @@
    "Parts": [
     {
      "Type": "InRow",
-     "Subject": "otto",
+     "Subject": "gus",
      "Target": "0",
      "Axis": "",
      "Count": 0,
@@ -343,7 +343,7 @@
    "Parts": [
     {
      "Type": "InRoom",
-     "Subject": "rosa",
+     "Subject": "nana",
      "Target": "4",
      "Axis": "",
      "Count": 0,
