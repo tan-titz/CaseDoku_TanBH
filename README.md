@@ -42,6 +42,8 @@ Prefab và scene đều do code sinh ra. Muốn đổi giao diện thì sửa bu
 
 Chạy **CaseDoku > Build > Android APK**. File ra nằm ở `Builds/Android/`. Package là `com.buggycats.casedoku`, ký bằng debug keystore.
 
+**Tải APK có sẵn:** [CaseDoku_20261215_1019.apk](https://github.com/tan-titz/CaseDoku_TanBH/releases/download/v2026.12.15/CaseDoku_20261215_1019.apk) (bản 15/12/2026, xem mục [Releases](https://github.com/tan-titz/CaseDoku_TanBH/releases)). Bản này build từ dự án gốc có cấu hình và key thật.
+
 ## Quảng cáo và analytics trong repo này
 
 Mã nguồn công khai **không chứa key**. Code tích hợp và SDK vẫn có đủ, nên game vẫn chạy bình thường:
